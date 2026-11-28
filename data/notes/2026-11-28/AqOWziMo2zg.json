@@ -1,0 +1,167 @@
+{
+ "market_relevance": 10,
+ "scope": "global",
+ "kind": "personal finance",
+ "summary": "The author reveals his entire brokerage portfolio through Fidelity screenshots, breaking down the performance, weightings, and individual stock positions. He highlights core holdings such as AMD, Meta, Amazon, and The Cheesecake Factory, while reviewing smaller positions and notable losses like Nike for tax-loss harvesting. He also shares performance data from previous years, showing substantial long-term gains driven largely by tech and AI equities. Furthermore, he examines broader market dynamics, semiconductor sector pullbacks, and how upcoming capital expenditure announcements from major tech companies will shape future market sentiment.",
+ "digest_it": "L'autore rivela l'intero portafoglio azionario tramite screenshot di Fidelity, analizzando le posizioni principali, le perdite su titoli come Nike per scopi fiscali e i guadagni storici del conto. Discute inoltre la ciclicità dei semiconduttori, l'andamento del settore AI e l'impatto dei prossimi annunci di spesa in conto capitale dei giganti tecnologici sul sentiment di mercato.",
+ "author_tone": "bullish",
+ "tone_evidence": "He expresses confidence in long-term equity growth, expects core positions to outperform, and remains optimistic about future tech catalysts.",
+ "key_points": [
+  {
+   "point": "Top four holdings AMD, Meta, Amazon, and Cheesecake Factory account for 55% of the portfolio weighting.",
+   "timestamp": "00:27"
+  },
+  {
+   "point": "Nike is cited as the worst-performing stock in the portfolio, down roughly 145,000 dollars.",
+   "timestamp": "02:32"
+  },
+  {
+   "point": "Portfolio total valuation sits near 4.6 million dollars across all holdings.",
+   "timestamp": "09:24"
+  },
+  {
+   "point": "Year 2025 generated record gains for the public account, with over 532,000 dollars in long-term profits.",
+   "timestamp": "11:15"
+  },
+  {
+   "point": "The public portfolio achieved $292,000 in long-term gains and under $2,000 in short-term gains for 2024.",
+   "timestamp": "12:22"
+  },
+  {
+   "point": "Semiconductor stocks experienced a decline of roughly 40% from the summer of 2024 through early 2025 lows.",
+   "timestamp": "17:43"
+  },
+  {
+   "point": "Since early June, Microsoft is up 8%, Meta is down 4%, Amazon is down 4%, TSM is down over 20%, and Nvidia is down almost 30%.",
+   "timestamp": "20:25"
+  },
+  {
+   "point": "Caterpillar is down 37%, AMD down 40%, Bloom Energy down 42%, Oracle down 54%, SanDisk down 64%, Nibia down 67%, and Iren down 80%.",
+   "timestamp": "20:37"
+  }
+ ],
+ "moments": [
+  {
+   "timestamp": "00:16",
+   "topic": "Portfolio concentration and top positions",
+   "claim": "Over half of the portfolio's value is concentrated in four major tech and consumer stocks.",
+   "details": "The author explains that 55 percent of his portfolio weighting rests in AMD, Meta, Amazon, and The Cheesecake Factory. These represent his highest conviction investments where he feels comfortable holding large amounts of capital.",
+   "surprise": "Four stocks make up more than half of the entire multi-million dollar portfolio.",
+   "kind": "opinion",
+   "ticker": "AMZN",
+   "conclusion": "High conviction positions anchor the portfolio against short-term market volatility."
+  },
+  {
+   "timestamp": "02:32",
+   "topic": "Nike losses and tax-loss harvesting discussion",
+   "claim": "Nike represents the largest dollar loss in the portfolio due to mistimed entry near a bottom.",
+   "details": "The author notes that Nike is down approximately 145,000 dollars, calling it the cost of doing business. He discusses potential tax-loss harvesting considerations for various positions heading into year-end.",
+   "surprise": "A single stock position dropped by 145,000 dollars while maintaining long-term faith in the company.",
+   "kind": "opinion",
+   "ticker": "NKE",
+   "conclusion": "Mistakes happen in investing, but long-term conviction remains despite substantial unrealized losses."
+  },
+  {
+   "timestamp": "09:19",
+   "topic": "Portfolio growth history and future targets",
+   "claim": "The portfolio grew from inception in 2018 to roughly 4.6 million dollars, targeting eight-figure status next.",
+   "details": "The author reflects on building the portfolio since 2018 up to its current 4.6 million dollar size, establishing a 10 million dollar milestone as his next primary objective for the public account.",
+   "surprise": "Growing a portfolio from scratch to nearly 5 million dollars within a few years.",
+   "kind": "opinion",
+   "conclusion": "The ultimate target is reaching an eight-figure portfolio valuation over the coming years."
+  },
+  {
+   "timestamp": "11:15",
+   "topic": "2025 annual gains review",
+   "claim": "The year 2025 set a record for the public account with over 580,000 dollars in combined gains.",
+   "details": "Reviewing annual account activity, the author highlights 532,000 dollars in long-term gains and 48,000 dollars in short-term gains for 2025, marking the most profitable year in the account's history.",
+   "surprise": "Over 580,000 dollars realized in profits during a single calendar year.",
+   "kind": "opinion",
+   "conclusion": "2025 established a new benchmark for profitability within the public portfolio."
+  },
+  {
+   "timestamp": "12:19",
+   "topic": "2024 Portfolio Performance Review",
+   "claim": "The public portfolio secured solid long-term gains exceeding $290,000 in 2024.",
+   "details": "The speaker reviews the Fidelity account statement for 2024, showing $292,382.33 in long-term capital gains and $1,377.70 in short-term gains, reflecting a strong year overall.",
+   "surprise": "Long-term gains vastly outweighed short-term gains in the portfolio.",
+   "kind": "opinion",
+   "conclusion": "The portfolio performed exceptionally well throughout the year."
+  },
+  {
+   "timestamp": "14:02",
+   "topic": "Semiconductor Sector Pullback Debate",
+   "claim": "Market commentators debate whether recent semiconductor sell-offs are driven by cyclical earnings misses or temporary pullbacks.",
+   "details": "The speaker plays a CNBC clip featuring analysts discussing whether chip earnings will disappoint and if current price actions front-run expected EPS cuts, drawing parallels to previous cycles.",
+   "surprise": "Semiconductors pulled back nearly 40% between the summer of 2024 and early 2025 lows.",
+   "kind": "news",
+   "ticker": "SMH",
+   "conclusion": "Semiconductor stocks face ongoing scrutiny regarding earnings sustainability and valuation multiples.",
+   "history": {
+    "symbol": "SMH",
+    "start": "2024-06",
+    "end": "2025-01",
+    "story": "Semis dropped approximately 40% from summer 2024 highs to early 2025 lows.",
+    "parallel": "The same cyclical debates and valuation concerns reappear across multiple market cycles."
+   }
+  },
+  {
+   "timestamp": "20:04",
+   "topic": "AI Trade vs Big Spender Performance",
+   "claim": "Big tech spenders and AI-related stocks showed diverging performance trends since the beginning of June.",
+   "details": "The speaker reviews TradingView charts tracking asset performance since June, noting that Microsoft gained 8% while hardware and AI-adjacent equities like Nvidia, TSM, and Iren suffered steeper declines ranging from 20% to 80%.",
+   "surprise": "Iren experienced a drawdown of approximately 80% during this period.",
+   "kind": "setup",
+   "ticker": "AMZN",
+   "conclusion": "Market attention shifts between large spenders and AI trade participants depending on short-term price direction."
+  },
+  {
+   "timestamp": "22:04",
+   "topic": "Upcoming Capital Expenditure Announcements",
+   "claim": "Upcoming earnings reports featuring massive capex announcements from major tech companies will re-ignite the AI trade.",
+   "details": "The speaker explains that major tech companies reporting earnings in late January and February will announce substantial capital expenditures, shifting market sentiment back toward AI enthusiasm.",
+   "surprise": "Massive capex announcements from tech giants can completely reverse market sentiment.",
+   "kind": "opinion",
+   "ticker": "MSFT",
+   "conclusion": "AI-related stocks are expected to experience a strong bull run from January through summer as spending figures are revealed."
+  }
+ ],
+ "tickers": [
+  "AMD",
+  "META",
+  "AMZN",
+  "CAKE",
+  "CELH",
+  "FLNC",
+  "AXP",
+  "CRM",
+  "HON",
+  "EL"
+ ],
+ "predictions": [
+  "Celsius will experience a massive run between 2027 and 2029",
+  "Fiverr will become one of the best returning stocks in 2027 and 2029",
+  "Housing market conditions will gradually improve over the next several years as yields decline",
+  "AI-related stocks will experience a major bull run between January and summer driven by massive corporate capex announcements."
+ ],
+ "catalysts": [
+  "Tax-loss harvesting window ending in December",
+  "Big tech earnings reports releasing at the end of January and beginning of February detailing capital expenditure plans."
+ ],
+ "rumors": [],
+ "curiosities": [
+  "The author views large investment losses simply as the cost of doing business.",
+  "Investors frequently alter their macroeconomic views based entirely on short-term stock price movements."
+ ],
+ "promo": false,
+ "language": "en",
+ "video_id": "AqOWziMo2zg",
+ "title": "EVERY STOCK I OWN! My FULL Portfolio Revealed",
+ "author": "Jeremy Lefebvre Clips",
+ "url": "https://www.youtube.com/watch?v=AqOWziMo2zg",
+ "published": "2026-11-28T20:00:00+00:00",
+ "duration_min": 24,
+ "partial": false,
+ "analysed_at": "2026-11-28T21:23:06.917329+00:00",
+ "model": "gemini-3.5-flash-lite"
+}

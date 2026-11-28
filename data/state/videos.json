@@ -549,13 +549,13 @@
   "done_at": "2026-11-28T13:39:03.360906+00:00"
  },
  "AqOWziMo2zg": {
-  "status": "pending",
+  "status": "done",
   "attempts": 0,
   "channel": "Jeremy Lefebvre Clips",
   "title": "EVERY STOCK I OWN! My FULL Portfolio Revealed",
   "first_seen": "2026-11-27T14:52:13.429241+00:00",
-  "tries": 1,
-  "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
+  "tries": 2,
+  "done_at": "2026-11-28T21:23:06.917779+00:00"
  },
  "3uMZnP_HhHc": {
   "status": "done",
@@ -581,7 +581,7 @@
   "channel": "Jeremy Lefebvre Clips",
   "title": "I Just Bought The DIP! EASY MONEYYYYY",
   "first_seen": "2026-11-27T23:15:16.987322+00:00",
-  "tries": 1,
+  "tries": 2,
   "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
  },
  "HWarJI1dKrk": {
@@ -594,13 +594,13 @@
   "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
  },
  "4Sl5SIyTpc4": {
-  "status": "pending",
+  "status": "done",
   "attempts": 0,
   "channel": "Jeremy Lefebvre Clips",
   "title": "TOP 5 STOCKS TO BUY in December 2026!",
   "first_seen": "2026-11-27T23:15:31.039867+00:00",
-  "tries": 1,
-  "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
+  "tries": 2,
+  "done_at": "2026-11-28T21:23:45.667906+00:00"
  },
  "x7sR1vNJXfw": {
   "status": "pending",
