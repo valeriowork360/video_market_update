@@ -576,13 +576,13 @@
   "done_at": "2026-11-28T13:41:25.837943+00:00"
  },
  "RunXZnmIsR0": {
-  "status": "pending",
+  "status": "done",
   "attempts": 0,
   "channel": "Jeremy Lefebvre Clips",
   "title": "I Just Bought The DIP! EASY MONEYYYYY",
   "first_seen": "2026-11-27T23:15:16.987322+00:00",
-  "tries": 3,
-  "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
+  "tries": 4,
+  "done_at": "2026-11-29T18:55:14.712910+00:00"
  },
  "HWarJI1dKrk": {
   "status": "expired",
