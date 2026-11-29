@@ -585,7 +585,7 @@
   "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
  },
  "HWarJI1dKrk": {
-  "status": "pending",
+  "status": "expired",
   "attempts": 0,
   "channel": "Jeremy Lefebvre Clips",
   "title": "MARKET RALLY or MARKET CRASH? Big Moves Ahead!",
@@ -603,7 +603,7 @@
   "done_at": "2026-11-28T21:23:45.667906+00:00"
  },
  "x7sR1vNJXfw": {
-  "status": "pending",
+  "status": "expired",
   "attempts": 0,
   "channel": "Jeremy Lefebvre Clips",
   "title": "AMD STOCK Just Took an INTERESTING Turn!",
@@ -612,7 +612,7 @@
   "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
  },
  "QYr7rgs3Z8Q": {
-  "status": "pending",
+  "status": "expired",
   "attempts": 0,
   "channel": "Jeremy Lefebvre Clips",
   "title": "MARKET WARNING! Don't Get Trapped This Year-End Season",
@@ -621,7 +621,7 @@
   "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
  },
  "X7ABxr_0d2M": {
-  "status": "pending",
+  "status": "expired",
   "attempts": 0,
   "channel": "Jeremy Lefebvre Clips",
   "title": "Pure Panic in Market!",
