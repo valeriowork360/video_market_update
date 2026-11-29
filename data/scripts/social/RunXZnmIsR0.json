@@ -1,0 +1,754 @@
+{
+ "it": [
+  {
+   "levels": [],
+   "history": null,
+   "title": "Nasdaq: il rimbalzo prima del crollo di dicembre",
+   "hook": "FRACTAL Nasdaq 2018",
+   "beats": [
+    {
+     "say": "Il Nasdaq replica con precisione millimetrica la traiettoria del crollo del 2018.",
+     "show": "FRACTAL Nasdaq 2018",
+     "figure": "2018"
+    },
+    {
+     "say": "La sovrapposizione grafica mostra una correlazione impressionante tra i due cicli.",
+     "show": "CORRELAZIONE PERFETTA",
+     "figure": ""
+    },
+    {
+     "say": "La dinamica prevede ora un forte rimbalzo verde nell'arco della prossima settimana.",
+     "show": "RIMBALZO IN ARRIVO",
+     "figure": ""
+    },
+    {
+     "say": "Ma l'illusione dura poco: la traiettoria punta poi a una pesante caduta verso dicembre.",
+     "show": "CROLLO A DICEMBRE",
+     "figure": ""
+    },
+    {
+     "say": "Un singolo rimbalzo settimanale non segnala il minimo assoluto di questa correzione.",
+     "show": "FALSO SEGNALE",
+     "figure": ""
+    },
+    {
+     "say": "Occhi puntati sulla tenuta dell'indice prima del sell-off. Segui per l'aggiornamento.",
+     "show": "LIVELLI CHIAVE",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "I Just Bought The DIP! EASY MONEYYYYY",
+   "narration": "Il Nasdaq replica con precisione millimetrica la traiettoria del crollo del 2018. La sovrapposizione grafica mostra una correlazione impressionante tra i due cicli. La dinamica prevede ora un forte rimbalzo verde nell'arco della prossima settimana. Ma l'illusione dura poco: la traiettoria punta poi a una pesante caduta verso dicembre. Un singolo rimbalzo settimanale non segnala il minimo assoluto di questa correzione. Occhi puntati sulla tenuta dell'indice prima del sell-off. Segui per l'aggiornamento.",
+   "ticker": "QQQ",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Il fractal del Nasdaq rispetto al 2018 suggerisce un rimbalzo immediato prima di una pesante discesa a dicembre.",
+   "hashtags": [
+    "#Nasdaq",
+    "#QQQ",
+    "#Borsa",
+    "#Trading",
+    "#Mercati",
+    "#WallStreet"
+   ]
+  },
+  {
+   "levels": [
+    30.0
+   ],
+   "history": null,
+   "title": "VIX a quota 30: scatta il segnale d'acquisto",
+   "hook": "VIX A QUOTA 30",
+   "beats": [
+    {
+     "say": "Il VIX tocca quota 30: scatta storicamente il segnale d'acquisto sull'azionario.",
+     "show": "VIX A QUOTA 30",
+     "figure": "30"
+    },
+    {
+     "say": "L'indice della paura misura picchi di panico estremo tra gli investitori.",
+     "show": "PANICO SUI MERCATI",
+     "figure": ""
+    },
+    {
+     "say": "I picchi sopra 30 hanno sempre offerto entrate ad alto potenziale di lungo termine.",
+     "show": "SEGNALE DI ACQUISTO",
+     "figure": "30"
+    },
+    {
+     "say": "Questo picco di volatilità non garantisce di per sé il minimo assoluto.",
+     "show": "NON E IL MINIMO",
+     "figure": ""
+    },
+    {
+     "say": "Chi accumula durante queste fiammate compra ai prezzi migliori del ciclo.",
+     "show": "ACCUMULO STRATEGICO",
+     "figure": ""
+    },
+    {
+     "say": "Monitoriamo la tenuta di quota 30 per confermare la rotazione. Segui per l'aggiornamento.",
+     "show": "MONITORA QUOTA 30",
+     "figure": "30"
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "I Just Bought The DIP! EASY MONEYYYYY",
+   "narration": "Il VIX tocca quota 30: scatta storicamente il segnale d'acquisto sull'azionario. L'indice della paura misura picchi di panico estremo tra gli investitori. I picchi sopra 30 hanno sempre offerto entrate ad alto potenziale di lungo termine. Questo picco di volatilità non garantisce di per sé il minimo assoluto. Chi accumula durante queste fiammate compra ai prezzi migliori del ciclo. Monitoriamo la tenuta di quota 30 per confermare la rotazione. Segui per l'aggiornamento.",
+   "ticker": "^VIX",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Quando il VIX si avvicina a 30, i mercati azionari offrono storicamente opportunità di ingresso eccezionali.",
+   "hashtags": [
+    "#VIX",
+    "#Volatilità",
+    "#Investimenti",
+    "#Trading",
+    "#Azioni",
+    "#WallStreet"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "QQQ",
+    "start": "2018-10",
+    "end": "2018-12"
+   },
+   "title": "Nvidia giù del 55%: il precedente del 2018",
+   "hook": "Nvidia GIU DEL 55%",
+   "beats": [
+    {
+     "say": "Nvidia ha perso il 55% nel 2018 prima di trovare il vero pavimento.",
+     "show": "Nvidia GIU DEL 55%",
+     "figure": "-55%"
+    },
+    {
+     "say": "Tra ottobre e dicembre 2018 l'ETF QQQ scese da 171 a 140 dollari.",
+     "show": "CORREZIONE QQQ",
+     "figure": "-18%"
+    },
+    {
+     "say": "Il calo dell'indice fu del 18% in soli tre mesi.",
+     "show": "3 MESI DI CALI",
+     "figure": "-18%"
+    },
+    {
+     "say": "I semiconduttori crollarono: AMD perse il 36% e Micron il 45%.",
+     "show": "SEMICONDUTTORI A PICCO",
+     "figure": "-45%"
+    },
+    {
+     "say": "Le perdite attuali sui chip possono estendersi molto più a fondo.",
+     "show": "RISCHIO DISCESA",
+     "figure": ""
+    },
+    {
+     "say": "La storia dimostra che la correzione può raddoppiare d'intensità. Segui per l'aggiornamento.",
+     "show": "OCCHIO AI CHIP",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "I Just Bought The DIP! EASY MONEYYYYY",
+   "narration": "Nvidia ha perso il 55% nel 2018 prima di trovare il vero pavimento. Tra ottobre e dicembre 2018 l'ETF QQQ scese da 171 a 140 dollari. Il calo dell'indice fu del 18% in soli tre mesi. I semiconduttori crollarono: AMD perse il 36% e Micron il 45%. Le perdite attuali sui chip possono estendersi molto più a fondo. La storia dimostra che la correzione può raddoppiare d'intensità. Segui per l'aggiornamento.",
+   "ticker": "QQQ",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Nel 2018 Nvidia subì un crollo del 55% e Micron del 45%. La debolezza attuale del settore chip ha ancora ampi margini di discesa.",
+   "hashtags": [
+    "#Nvidia",
+    "#AMD",
+    "#Semiconduttori",
+    "#QQQ",
+    "#Nasdaq",
+    "#WallStreet"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "^IXIC",
+    "start": "2018-09",
+    "end": "2018-12"
+   },
+   "title": "Nasdaq giù del 21%: la lezione del quarto trimestre 2018",
+   "hook": "Nasdaq GIU DEL 21%",
+   "beats": [
+    {
+     "say": "Il Nasdaq perse il 21% nel quarto trimestre 2018 prima della capitolazione.",
+     "show": "Nasdaq GIU DEL 21%",
+     "figure": "-21%"
+    },
+    {
+     "say": "L'indice crollò da 8.046 punti a settembre fino al minimo di 6.333 a dicembre.",
+     "show": "DA 8.046 A 6.333",
+     "figure": "6.333"
+    },
+    {
+     "say": "La discesa durò tre mesi, mentre il VIX esplodeva ben oltre quota 30.",
+     "show": "VIX SOPRA 30",
+     "figure": "30"
+    },
+    {
+     "say": "Solo quando il panico toccò il culmine si aprì un'opportunità generazionale.",
+     "show": "CAPITOLAZIONE TOTALE",
+     "figure": ""
+    },
+    {
+     "say": "Senza una vera capitolazione dei prezzi, il pavimento non è confermato.",
+     "show": "FONDO NON TOCCATO",
+     "figure": ""
+    },
+    {
+     "say": "Confrontare questo ciclo con il 2018 evita trappole rialziste. Segui per l'aggiornamento.",
+     "show": "STUDIA LA STORIA",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "I Just Bought The DIP! EASY MONEYYYYY",
+   "narration": "Il Nasdaq perse il 21% nel quarto trimestre 2018 prima della capitolazione. L'indice crollò da 8.046 punti a settembre fino al minimo di 6.333 a dicembre. La discesa durò tre mesi, mentre il VIX esplodeva ben oltre quota 30. Solo quando il panico toccò il culmine si aprì un'opportunità generazionale. Senza una vera capitolazione dei prezzi, il pavimento non è confermato. Confrontare questo ciclo con il 2018 evita trappole rialziste. Segui per l'aggiornamento.",
+   "ticker": "^IXIC",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Nel Q4 2018 il Nasdaq passò da 8.046 a 6.333 punti con un VIX oltre 30. La capitolazione finale creò il minimo del ciclo.",
+   "hashtags": [
+    "#Nasdaq",
+    "#Borsa",
+    "#Mercati",
+    "#Trading",
+    "#Crisi",
+    "#WallStreet"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "GC=F",
+    "start": "2008-01",
+    "end": "2008-12"
+   },
+   "title": "Oro giù del 28%: il crollo raro del 2008",
+   "hook": "ORO GIU DEL 28%",
+   "beats": [
+    {
+     "say": "L'oro crollò del 28% nel 2008 prima di iniziare una storica risalita.",
+     "show": "ORO GIU DEL 28%",
+     "figure": "-28%"
+    },
+    {
+     "say": "Le quotazioni scesero dal massimo di 1.001 dollari a marzo a 725 in ottobre.",
+     "show": "DA 1.001 A 725",
+     "figure": "725"
+    },
+    {
+     "say": "Oggi l'oro perde il 32% e l'argento il 62% dai massimi storici.",
+     "show": "ARGENTO -62%",
+     "figure": "-62%"
+    },
+    {
+     "say": "Nel 2008 il ribasso dei metalli anticipò la svolta delle politiche monetarie.",
+     "show": "SVOLTA MONETARIA",
+     "figure": ""
+    },
+    {
+     "say": "I crolli profondi delle materie prime indicano l'avvicinarsi del pavimento.",
+     "show": "MINIMO IN ARRIVO",
+     "figure": ""
+    },
+    {
+     "say": "La liquidazione dei metalli preziosi preannuncia spesso la svolta macro. Segui per l'aggiornamento.",
+     "show": "METALLI PREZIOSI",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "I Just Bought The DIP! EASY MONEYYYYY",
+   "narration": "L'oro crollò del 28% nel 2008 prima di iniziare una storica risalita. Le quotazioni scesero dal massimo di 1.001 dollari a marzo a 725 in ottobre. Oggi l'oro perde il 32% e l'argento il 62% dai massimi storici. Nel 2008 il ribasso dei metalli anticipò la svolta delle politiche monetarie. I crolli profondi delle materie prime indicano l'avvicinarsi del pavimento. La liquidazione dei metalli preziosi preannuncia spesso la svolta macro. Segui per l'aggiornamento.",
+   "ticker": "GC=F",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "L'oro perse il 28% in 8 mesi durante il 2008 prima di ripartire. I drawdown odierni di oro e argento ricalcano le fasi finali di liquidazione.",
+   "hashtags": [
+    "#Oro",
+    "#Argento",
+    "#MateriePrime",
+    "#Trading",
+    "#Mercati",
+    "#Macroeconomia"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Nasdaq giù del 15%: correzione o crash?",
+   "hook": "Nasdaq GIU DEL 15%",
+   "beats": [
+    {
+     "say": "Il Nasdaq è sceso oltre il 15% dai massimi storici.",
+     "show": "Nasdaq GIU DEL 15%",
+     "figure": "-15%"
+    },
+    {
+     "say": "Il mercato entra ufficialmente in una fase di correzione di media intensità.",
+     "show": "CORREZIONE IN ATTO",
+     "figure": "-15%"
+    },
+    {
+     "say": "A quota meno 20% scatta la correzione maggiore: a meno 25% è crash.",
+     "show": "SOGLIA CRASH -25%",
+     "figure": "-25%"
+    },
+    {
+     "say": "I rendimenti dei titoli di Stato a 10 anni inchiodati al 5,05% frenano la ripresa.",
+     "show": "RENDIMENTO AL 5,05%",
+     "figure": "5,05%"
+    },
+    {
+     "say": "Monitoriamo la soglia del 20% per capire se il trend diventerà ribassista. Segui per l'aggiornamento.",
+     "show": "SOGLIA DEL 20%",
+     "figure": "-20%"
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "I Just Bought The DIP! EASY MONEYYYYY",
+   "narration": "Il Nasdaq è sceso oltre il 15% dai massimi storici. Il mercato entra ufficialmente in una fase di correzione di media intensità. A quota meno 20% scatta la correzione maggiore: a meno 25% è crash. I rendimenti dei titoli di Stato a 10 anni inchiodati al 5,05% frenano la ripresa. Monitoriamo la soglia del 20% per capire se il trend diventerà ribassista. Segui per l'aggiornamento.",
+   "ticker": "QQQ",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Il Nasdaq perde oltre il 15% dai massimi ed entra in correzione media. Sotto il 20% il mercato scivola in territorio di correzione maggiore.",
+   "hashtags": [
+    "#Nasdaq",
+    "#QQQ",
+    "#Borsa",
+    "#Investimenti",
+    "#Finanza",
+    "#Mercati"
+   ]
+  }
+ ],
+ "en": [
+  {
+   "levels": [],
+   "history": null,
+   "title": "Nasdaq: Sharp Bounce Before December Drop",
+   "hook": "2018 Nasdaq FRACTAL",
+   "beats": [
+    {
+     "say": "The Nasdaq is tracking the 2018 crash fractal with startling precision.",
+     "show": "2018 Nasdaq FRACTAL",
+     "figure": "2018"
+    },
+    {
+     "say": "Chart overlays reveal an uncanny correlation between 2024 and 2018 price action.",
+     "show": "PERFECT OVERLAY",
+     "figure": ""
+    },
+    {
+     "say": "The setup points directly to a sharp green relief rally next week.",
+     "show": "GREEN BOUNCE AHEAD",
+     "figure": ""
+    },
+    {
+     "say": "That relief will be brief: the fractal projects a severe slump heading into December.",
+     "show": "DECEMBER SLUMP",
+     "figure": ""
+    },
+    {
+     "say": "One strong green week does not mark a durable market bottom.",
+     "show": "NO FINAL BOTTOM",
+     "figure": ""
+    },
+    {
+     "say": "Watch for the fakeout before entering long positions. Follow for tomorrow's update.",
+     "show": "WATCH THE LEVEL",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "I Just Bought The DIP! EASY MONEYYYYY",
+   "narration": "The Nasdaq is tracking the 2018 crash fractal with startling precision. Chart overlays reveal an uncanny correlation between 2024 and 2018 price action. The setup points directly to a sharp green relief rally next week. That relief will be brief: the fractal projects a severe slump heading into December. One strong green week does not mark a durable market bottom. Watch for the fakeout before entering long positions. Follow for tomorrow's update.",
+   "ticker": "QQQ",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "The Nasdaq 2018 fractal points to a short-term green bounce followed by a sharp drop into December.",
+   "hashtags": [
+    "#Nasdaq",
+    "#QQQ",
+    "#StockMarket",
+    "#Trading",
+    "#TechnicalAnalysis",
+    "#WallStreet"
+   ]
+  },
+  {
+   "levels": [
+    30.0
+   ],
+   "history": null,
+   "title": "VIX Hits 30: Major Buy Signal Activated",
+   "hook": "VIX HITS 30",
+   "beats": [
+    {
+     "say": "The VIX spikes toward 30: equities trigger a historically reliable buy signal.",
+     "show": "VIX HITS 30",
+     "figure": "30"
+    },
+    {
+     "say": "Extreme fear is washing over equity markets as volatility spikes.",
+     "show": "EXTREME MARKET FEAR",
+     "figure": ""
+    },
+    {
+     "say": "Whenever the VIX crosses 30, it creates exceptional asymmetric entry points.",
+     "show": "ASYMMETRIC BUY ZONE",
+     "figure": "30"
+    },
+    {
+     "say": "A surge to 30 does not guarantee the exact absolute bottom.",
+     "show": "NOT THE BOTTOM",
+     "figure": ""
+    },
+    {
+     "say": "Accumulating during these volatility spikes consistently outperforms long term.",
+     "show": "LONG TERM ACCUMULATION",
+     "figure": ""
+    },
+    {
+     "say": "Watch volatility closely for confirmation of the turn. Follow for tomorrow's update.",
+     "show": "WATCH 30 LEVEL",
+     "figure": "30"
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "I Just Bought The DIP! EASY MONEYYYYY",
+   "narration": "The VIX spikes toward 30: equities trigger a historically reliable buy signal. Extreme fear is washing over equity markets as volatility spikes. Whenever the VIX crosses 30, it creates exceptional asymmetric entry points. A surge to 30 does not guarantee the exact absolute bottom. Accumulating during these volatility spikes consistently outperforms long term. Watch volatility closely for confirmation of the turn. Follow for tomorrow's update.",
+   "ticker": "^VIX",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Spikes in the VIX toward 30 historically create prime buying opportunities for long-term equity investors.",
+   "hashtags": [
+    "#VIX",
+    "#Volatility",
+    "#StockMarket",
+    "#Investing",
+    "#Trading",
+    "#WallStreet"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "QQQ",
+    "start": "2018-10",
+    "end": "2018-12"
+   },
+   "title": "Nvidia Down 55%: The 2018 Semiconductor Precedent",
+   "hook": "Nvidia DOWN 55%",
+   "beats": [
+    {
+     "say": "Nvidia suffered a massive 55% drawdown before the 2018 correction concluded.",
+     "show": "Nvidia DOWN 55%",
+     "figure": "-55%"
+    },
+    {
+     "say": "Between October and December 2018, QQQ sank from $171 to $140.",
+     "show": "QQQ PLUNGE",
+     "figure": "-18%"
+    },
+    {
+     "say": "The index lost 18% in just three months.",
+     "show": "3 MONTH DROP",
+     "figure": "-18%"
+    },
+    {
+     "say": "Semiconductor leaders cratered: AMD lost 36% while Micron dropped 45%.",
+     "show": "CHIPS CRUSHED",
+     "figure": "-45%"
+    },
+    {
+     "say": "Current weakness across tech hardware can deteriorate significantly further.",
+     "show": "FURTHER DOWNSIDE",
+     "figure": ""
+    },
+    {
+     "say": "Do not underestimate how deep chip selloffs reach. Follow for tomorrow's update.",
+     "show": "WATCH THE DIP",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "I Just Bought The DIP! EASY MONEYYYYY",
+   "narration": "Nvidia suffered a massive 55% drawdown before the 2018 correction concluded. Between October and December 2018, QQQ sank from $171 to $140. The index lost 18% in just three months. Semiconductor leaders cratered: AMD lost 36% while Micron dropped 45%. Current weakness across tech hardware can deteriorate significantly further. Do not underestimate how deep chip selloffs reach. Follow for tomorrow's update.",
+   "ticker": "QQQ",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "In late 2018, Nvidia fell 55% and Micron dropped 45%. Tech selloffs often reach further than initial pullbacks suggest.",
+   "hashtags": [
+    "#Nvidia",
+    "#AMD",
+    "#Semiconductors",
+    "#Nasdaq",
+    "#QQQ",
+    "#Stocks"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "^IXIC",
+    "start": "2018-09",
+    "end": "2018-12"
+   },
+   "title": "Nasdaq Down 21%: The Q4 2018 Capitulation",
+   "hook": "Nasdaq DOWN 21%",
+   "beats": [
+    {
+     "say": "The Nasdaq fell 21% in three months during the fourth quarter of 2018.",
+     "show": "Nasdaq DOWN 21%",
+     "figure": "-21%"
+    },
+    {
+     "say": "The index plunged from 8,046 in September to 6,333 in December.",
+     "show": "FROM 8,046 TO 6,333",
+     "figure": "6,333"
+    },
+    {
+     "say": "Volatility surged throughout the drop, pushing the VIX violently past 30.",
+     "show": "VIX PAST 30",
+     "figure": "30"
+    },
+    {
+     "say": "Late December sentiment capitulation marked the exact generational bottom.",
+     "show": "TRUE BOTTOM",
+     "figure": ""
+    },
+    {
+     "say": "Until complete exhaustion occurs, dips remain vulnerable to lower lows.",
+     "show": "WATCH DOWNSIDE",
+     "figure": ""
+    },
+    {
+     "say": "Study the 2018 parallel to navigate current volatility. Follow for tomorrow's update.",
+     "show": "TRACK THE DATA",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "I Just Bought The DIP! EASY MONEYYYYY",
+   "narration": "The Nasdaq fell 21% in three months during the fourth quarter of 2018. The index plunged from 8,046 in September to 6,333 in December. Volatility surged throughout the drop, pushing the VIX violently past 30. Late December sentiment capitulation marked the exact generational bottom. Until complete exhaustion occurs, dips remain vulnerable to lower lows. Study the 2018 parallel to navigate current volatility. Follow for tomorrow's update.",
+   "ticker": "^IXIC",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "The Nasdaq fell 21% in Q4 2018 before finding a bottom when the VIX pushed above 30. History provides the playbook.",
+   "hashtags": [
+    "#Nasdaq",
+    "#StockMarket",
+    "#Trading",
+    "#History",
+    "#VIX",
+    "#Investing"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "GC=F",
+    "start": "2008-01",
+    "end": "2008-12"
+   },
+   "title": "Gold Down 28%: The 2008 Crash Playbook",
+   "hook": "GOLD DOWN 28%",
+   "beats": [
+    {
+     "say": "Gold dropped 28% during the 2008 crisis before triggering a massive reversal.",
+     "show": "GOLD DOWN 28%",
+     "figure": "-28%"
+    },
+    {
+     "say": "Prices tumbled from a top of $1,001 in March to $725 by October.",
+     "show": "FROM 1,001 TO 725",
+     "figure": "$725"
+    },
+    {
+     "say": "Today gold has fallen 32% while silver collapsed 62% from highs.",
+     "show": "SILVER DOWN 62%",
+     "figure": "-62%"
+    },
+    {
+     "say": "Severe metals liquidation marked peak economic distress before monetary easing.",
+     "show": "DISTRESS SIGNAL",
+     "figure": ""
+    },
+    {
+     "say": "Extreme metal selloffs historically occur right before macroeconomic pivots.",
+     "show": "PIVOT AHEAD",
+     "figure": ""
+    },
+    {
+     "say": "Watch for stabilization across precious metals. Follow for tomorrow's update.",
+     "show": "WATCH METALS",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "I Just Bought The DIP! EASY MONEYYYYY",
+   "narration": "Gold dropped 28% during the 2008 crisis before triggering a massive reversal. Prices tumbled from a top of $1,001 in March to $725 by October. Today gold has fallen 32% while silver collapsed 62% from highs. Severe metals liquidation marked peak economic distress before monetary easing. Extreme metal selloffs historically occur right before macroeconomic pivots. Watch for stabilization across precious metals. Follow for tomorrow's update.",
+   "ticker": "GC=F",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Gold fell 28% in 8 months in 2008 before reversing sharply into 2009. Current deep pullbacks in gold and silver mirror that cycle.",
+   "hashtags": [
+    "#Gold",
+    "#Silver",
+    "#PreciousMetals",
+    "#Commodities",
+    "#Investing",
+    "#Macro"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Nasdaq Drops 15%: Correction vs Crash",
+   "hook": "Nasdaq DOWN 15%",
+   "beats": [
+    {
+     "say": "The Nasdaq is down over 15% from its recent all-time highs.",
+     "show": "Nasdaq DOWN 15%",
+     "figure": "-15%"
+    },
+    {
+     "say": "This drawdown pushes tech equities into a medium-sized market correction.",
+     "show": "CORRECTION PHASE",
+     "figure": "-15%"
+    },
+    {
+     "say": "A 20% decline marks a major correction, while 25% enters crash territory.",
+     "show": "CRASH LEVEL 25%",
+     "figure": "-25%"
+    },
+    {
+     "say": "With 10-year Treasury yields pinned near 5.05%, borrowing costs restrict equity relief.",
+     "show": "YIELD AT 5.05%",
+     "figure": "5.05%"
+    },
+    {
+     "say": "Watch the 20% drawdown line for confirmation of deeper losses. Follow for tomorrow's update.",
+     "show": "WATCH 20% LINE",
+     "figure": "-20%"
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "I Just Bought The DIP! EASY MONEYYYYY",
+   "narration": "The Nasdaq is down over 15% from its recent all-time highs. This drawdown pushes tech equities into a medium-sized market correction. A 20% decline marks a major correction, while 25% enters crash territory. With 10-year Treasury yields pinned near 5.05%, borrowing costs restrict equity relief. Watch the 20% drawdown line for confirmation of deeper losses. Follow for tomorrow's update.",
+   "ticker": "QQQ",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "The Nasdaq has fallen over 15% into correction territory. A drop past 20% will trigger a major bear-market test.",
+   "hashtags": [
+    "#Nasdaq",
+    "#QQQ",
+    "#StockMarket",
+    "#Investing",
+    "#Economy",
+    "#WallStreet"
+   ]
+  }
+ ],
+ "carousels": {
+  "it": {
+   "topic": "Nasdaq: anatomia di una correzione",
+   "caption": "Il Nasdaq perde il 15%, il VIX testa quota 30 e il parallelo con il 2018 suggerisce massima cautela. Ecco i livelli chiave da monitorare sui mercati. Segui per l'aggiornamento.",
+   "sentiment": "bearish",
+   "ticker": "QQQ",
+   "slides": [
+    {
+     "title": "Nasdaq giù del 15%: cosa accade?",
+     "body": "Il confronto tra la discesa attuale e i cicli 2018 e 2008 svela i veri livelli da monitorare."
+    },
+    {
+     "title": "La soglia della correzione",
+     "body": "Il Nasdaq perde il 15% dai massimi. Una perdita del 20% attiva una correzione maggiore, mentre oltre il 25% è crash."
+    },
+    {
+     "title": "Il fractal del 2018",
+     "body": "La traiettoria ricalca il 2018: probabile rimbalzo rialzista a breve termine, seguito da una pesante correzione entro dicembre."
+    },
+    {
+     "title": "VIX a quota 30",
+     "body": "Quando la volatilità supera quota 30 scatta il segnale d'acquisto storico, ma non coincide quasi mai con il minimo definitivo."
+    },
+    {
+     "title": "Il rischio sui chip",
+     "body": "Nel 2018 Nvidia perse il 55% e Micron il 45%. Le vendite sul settore tecnologico possono intensificarsi sensibilmente."
+    },
+    {
+     "title": "Segnale dai metalli",
+     "body": "Con l'argento a meno 62% e l'oro a meno 32%, la liquidazione estrema ricorda la fase acuta del 2008."
+    },
+    {
+     "title": "Strategia operativa",
+     "body": "Non scambiare un singolo rimbalzo settimanale per il pavimento definitivo del mercato. Segui per l'aggiornamento di domani."
+    }
+   ],
+   "hashtags": [
+    "#Nasdaq",
+    "#Borsa",
+    "#VIX",
+    "#Trading",
+    "#Investimenti",
+    "#Mercati",
+    "#Semiconduttori",
+    "#WallStreet"
+   ]
+  },
+  "en": {
+   "topic": "Nasdaq Anatomy of a Correction",
+   "caption": "The Nasdaq is down 15%, the VIX touched 30, and the 2018 fractal points to volatility into December. Here is the full breakdown of the data. Follow for tomorrow's update.",
+   "sentiment": "bearish",
+   "ticker": "QQQ",
+   "slides": [
+    {
+     "title": "Nasdaq DOWN 15%: What Comes Next?",
+     "body": "A deep dive comparing current market stress against historical drawdowns in 2018 and 2008."
+    },
+    {
+     "title": "Correction Territory Defined",
+     "body": "The Nasdaq has fallen past 15%. A 20% drawdown signals a major correction, while 25% marks official crash territory."
+    },
+    {
+     "title": "The 2018 Fractal Path",
+     "body": "Current price action mirrors 2018: a short-term green relief bounce next week before a heavy slump into December."
+    },
+    {
+     "title": "VIX Spikes to 30",
+     "body": "When the volatility index touches 30, long-term buy signals trigger, though initial spikes rarely mark the absolute low."
+    },
+    {
+     "title": "Semiconductor Precedent",
+     "body": "In late 2018 Nvidia dropped 55% and Micron lost 45%. Hardware weakness can accelerate beyond headline index numbers."
+    },
+    {
+     "title": "Precious Metals Capitulation",
+     "body": "Silver down 62% and gold down 32% mirror peak liquidations seen in 2008 before monetary policy shifted."
+    },
+    {
+     "title": "Key Takeaway",
+     "body": "Never confuse a short-term relief bounce with a confirmed macro market bottom. Follow for tomorrow's update."
+    }
+   ],
+   "hashtags": [
+    "#Nasdaq",
+    "#StockMarket",
+    "#VIX",
+    "#Trading",
+    "#Investing",
+    "#Semiconductors",
+    "#WallStreet",
+    "#QQQ"
+   ]
+  }
+ }
+}
