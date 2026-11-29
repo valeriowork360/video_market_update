@@ -1,0 +1,152 @@
+{
+ "title": "Wall Street chiude in rialzo, AMD sotto tiro e Bitcoin a 59.273$",
+ "description": "Wall Street archivia una settimana positiva con il Nasdaq al +2,3%. Nel comparto dei semiconduttori AMD cede il 7,7% tra nuove norme all'export e report sul settore. Bitcoin rimane in compressione attorno a 59.273 dollari mentre incombono le vendite fiscali di dicembre.\n\nFonti: Jeremy Lefebvre Clips, 0xTalks, Yahoo Finance, Investing.com.",
+ "tags": [
+  "S&P 500",
+  "Nasdaq",
+  "AMD",
+  "Nvidia",
+  "Bitcoin",
+  "Ethereum",
+  "Semiconductors",
+  "Mercati Finanziari",
+  "Borsa Oggi",
+  "Criptovalute"
+ ],
+ "thumbnail_text": "CHIP E CRYPTO: NUOVE SCOSSE",
+ "mood": "neutral",
+ "segments": [
+  {
+   "id": "s1",
+   "kind": "hook",
+   "heading": "Tensione sui chip AMD",
+   "narration": "Il settore dei chip affronta nuove scosse tra accuse di forniture indirette in Asia e nuove restrizioni all'export negli Stati Uniti. Intanto Wall Street chiude una settimana di forte recupero, mentre Bitcoin e l'intero comparto crypto continuano a comprimersi vicini a supporti decisivi.",
+   "bullets": [
+    "AMD cede il 7,7% dopo indiscrezioni",
+    "Nuove licenze USA per export AI",
+    "Bitcoin comprime a 59.273 dollari"
+   ],
+   "ticker": "AMD",
+   "sentiment": "bearish",
+   "sources": [
+    "Jeremy Lefebvre Clips",
+    "Investing.com"
+   ]
+  },
+  {
+   "id": "s2",
+   "kind": "market",
+   "heading": "I numeri della seduta",
+   "narration": "Wall Street archivia una sessione ampiamente positiva. Il Nasdaq guadagna il 2,3% arrivando a 24.130 punti, mentre l'S&P 500 sale del 1,6% a 7.297 punti. Il Dow Jones progredisce del 1,2% a quota 50.775 punti. In Europa il FTSE MIB registra un rialzo del 1,9% a 49.276 punti e l'Euro Stoxx 50 sale del 1,2%. La volatilità mostra un deciso calo, con l'indice VIX in discesa dell'11,2% a 24 punti. Sul fronte delle materie prime, l'oro recupera il 2,9% attestandosi a 3.640 dollari l'oncia, mentre il petrolio WTI cede lo 0,7% a 83 dollari al barile.",
+   "bullets": [
+    "Nasdaq +2,3% a 24.130 punti",
+    "S&P 500 +1,6% a 7.297 punti",
+    "VIX in calo a 24 punti",
+    "Oro recupera a 3.640$/oz"
+   ],
+   "ticker": "^GSPC",
+   "sentiment": "bullish",
+   "sources": [
+    "Yahoo Finance"
+   ]
+  },
+  {
+   "id": "s3",
+   "kind": "topic",
+   "heading": "Chip sotto pressione per export",
+   "narration": "Il comparto dei semiconduttori registra nuove turbolenze sulla scia di questioni normative e commerciali. Le contestazioni riguardano la presenza di firmware AMD all'interno dei server di IEIT Systems, società cinese inserita nella lista nera degli Stati Uniti. Il titolo AMD registra una flessione del 7,7%, scendendo verso quota 480 dollari. La vicenda si inserisce nel contesto delle nuove regole del Dipartimento del Commercio americano, che richiedono licenze specifiche per l'esportazione di chip per l'intelligenza artificiale verso Singapore e altri quattro Paesi. Sul piano dei dati operativi, la quota di mercato di AMD nei chip per server ha toccato il 35,5% nel terzo trimestre del 2026, in aumento dal 27,8% dello scorso anno. Le vendite sul settore tech riflettono comunque una generale riallocazione di portafoglio.",
+   "bullets": [
+    "AMD cede il 7,7% a quota 480$",
+    "Licenze USA per chip verso Singapore",
+    "Quota server AMD sale al 35,5%"
+   ],
+   "ticker": "AMD",
+   "sentiment": "bearish",
+   "sources": [
+    "Jeremy Lefebvre Clips"
+   ]
+  },
+  {
+   "id": "s4",
+   "kind": "topic",
+   "heading": "Dicembre tra riscatti e perdite",
+   "narration": "Il mese di dicembre porta con sé pressioni strutturali legate al calendario fiscale. Dai picchi del primo giugno, l'indice Nasdaq accumula una flessione del 15%, con cali pronunciati su singoli titoli della tecnologia come Nvidia, in discesa del 33%, e AMD, in calo del 22%. Le vendite per la contabilizzazione delle perdite fiscali generano storicamente volatilità concentrata nelle prime tre settimane di dicembre. L'analisi dei dati storici del Nasdaq negli ultimi dieci anni mostra comunque una chiusura positiva in sette casi su dieci per il mese di dicembre. Sul fronte delle materie prime si registrano forti correzioni rispetto ai massimi del 2026: l'oro mostra un ribasso del 35%, mentre l'argento evidenzia una flessione del 65% dai vertici annuali.",
+   "bullets": [
+    "Nasdaq -15% dai picchi di giugno",
+    "Nvidia -33% e AMD -22% da estate",
+    "Finestra vendite fiscali in dicembre",
+    "Argento -65% dai massimi 2026"
+   ],
+   "ticker": "^IXIC",
+   "sentiment": "neutral",
+   "sources": [
+    "Jeremy Lefebvre Clips"
+   ]
+  },
+  {
+   "id": "s5",
+   "kind": "topic",
+   "heading": "Crypto in forte compressione",
+   "narration": "Il mercato delle criptovalute rimane all'interno di una fase di forte compressione dei prezzi e ridotta volatilità. Bitcoin tratta a 59.273 dollari, in calo dello 1,0%, mentre Ethereum quota 1.642 dollari con una flessione del 1,2%. La struttura grafica del grafico giornaliero mostra una tendenza ribassista con le principali aree di liquidità inferiori già ripulite. In caso di rottura del supporto a 58.000 dollari, il livello successivo si colloca in area 50.000 dollari. I progetti legati alla finanza decentralizzata con entrate reali, come Hyperliquid, registrano volumi in crescita e riacquisti di token costanti. Inoltre, altcoin come AAVE e Zcash mantengono una tenuta strutturale superiore rispetto alla media del settore.",
+   "bullets": [
+    "Bitcoin a 59.273$ (-1,0%)",
+    "Supporto critico in area 58.000$",
+    "Ethereum scende a 1.642$",
+    "Tenuta relativa per AAVE e Zcash"
+   ],
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [
+    "0xTalks"
+   ]
+  },
+  {
+   "id": "s6",
+   "kind": "ahead",
+   "heading": "I prossimi catalizzatori",
+   "narration": "Nei prossimi giorni il focus rimarrà concentrato sul completamento delle vendite fiscali e sul posizionamento per la fine del trimestre. Il primo catalizzatore rilevante è atteso tra la fine di gennaio e l'inizio di febbraio 2027, quando i risultati trimestrali delle grandi aziende tecnologiche riveleranno i piani di spesa in conto capitale per i datacenter e l'intelligenza artificiale. Nel breve termine, le prime settimane di dicembre testeranno la tenuta dei principali livelli di supporto prima di eventuali recuperi di fine anno.",
+   "bullets": [
+    "Vendite fiscali nelle prime settimane",
+    "Report spesa AI previsti a gennaio 2027",
+    "Test dei supporti chiave sugli indici"
+   ],
+   "ticker": null,
+   "sentiment": "neutral",
+   "sources": [
+    "Jeremy Lefebvre Clips"
+   ]
+  },
+  {
+   "id": "s7",
+   "kind": "curious",
+   "heading": "Record per lo shopping online",
+   "narration": "Le vendite online negli Stati Uniti durante il Black Friday hanno registrato una crescita dell'11% rispetto allo scorso anno, raggiungendo il nuovo record di 13,1 miliardi di dollari. L'aumento degli acquisti digitali segnala una tenuta dei consumi nonostante la volatilità sui mercati finanziari.",
+   "bullets": [
+    "Black Friday online a 13,1 miliardi",
+    "Crescita dell'11% su anno precedente"
+   ],
+   "ticker": null,
+   "sentiment": "bullish",
+   "sources": [
+    "Investing.com"
+   ]
+  },
+  {
+   "id": "s8",
+   "kind": "outro",
+   "heading": "Segui gli aggiornamenti",
+   "narration": "Questo contenuto ha scopi esclusivamente informativi e non costituisce consulenza finanziaria. Segui per l'aggiornamento di domani.",
+   "bullets": [
+    "Contenuto informativo",
+    "Segui per l'aggiornamento di domani"
+   ],
+   "ticker": null,
+   "sentiment": "neutral",
+   "sources": []
+  }
+ ],
+ "words": 630,
+ "model": "gemini-3.6-flash",
+ "n_notes": 5,
+ "n_news": 92
+}

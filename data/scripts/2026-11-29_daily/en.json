@@ -1,0 +1,156 @@
+{
+ "title": "AMD Short Report, Black Friday Record & Bitcoin Holds $59K",
+ "description": "Wall Street rallies as Black Friday online spending hits a record $13.1 billion while AMD faces short-report pressure and new export controls take effect today. December tax-loss harvesting begins across tech equities while Bitcoin compresses near $59,000.\n\nSources: Jeremy Lefebvre Clips, 0xTalks.",
+ "tags": [
+  "Stock Market",
+  "AMD",
+  "Nvidia",
+  "Bitcoin",
+  "S&P 500",
+  "Nasdaq",
+  "Crypto News",
+  "Tech Stocks",
+  "Black Friday",
+  "Market News"
+ ],
+ "thumbnail_text": "$13.1B RECORD SPEND",
+ "mood": "neutral",
+ "segments": [
+  {
+   "id": "s1",
+   "kind": "hook",
+   "heading": "AMD Faces Export Probe",
+   "narration": "Advanced Micro Devices faces a short seller report while new export restrictions kick in today. Meanwhile, record Black Friday online spending boosts consumer sentiment as markets prepare for December tax-loss harvesting. Wall Street faces key technical levels across equities and digital assets.",
+   "bullets": [
+    "AMD short report sparks pressure",
+    "New AI export rules take effect today",
+    "Record $13.1B Black Friday online spend"
+   ],
+   "ticker": "AMD",
+   "sentiment": "neutral",
+   "sources": [
+    "Jeremy Lefebvre Clips",
+    "Investing.com"
+   ]
+  },
+  {
+   "id": "s2",
+   "kind": "market",
+   "heading": "Markets Rally Into Dec",
+   "narration": "Wall Street indexes capped a strong trading session. The S&P 500 surged 1.6% to 7,297. The Nasdaq Composite rallied 2.3% to 24,130, while the Dow Jones advanced 1.2% to 50,775. Volatility eased significantly, with the VIX dropping 11.2% to 23.8. In Europe, the FTSE MIB gained 1.9% to 49,276 and the Euro Stoxx 50 rose 1.2% to 6,089. Treasury yields moved higher, with the US 10-year yield rising 1.8% to 4.9%. Commodities showed divergence as Gold spiked 2.9% to $3,640 per ounce, while Crude oil WTI fell 0.7% to $83 per barrel. Crypto markets remained flat, with Bitcoin at $59,273 and Ethereum down 1.2% to $1,642.",
+   "bullets": [
+    "S&P 500 surges 1.6% to 7,297",
+    "Nasdaq Composite gains 2.3% to 24,130",
+    "VIX volatility drops 11.2% to 23.8",
+    "Gold rallies 2.9% to $3,640"
+   ],
+   "ticker": "^GSPC",
+   "sentiment": "bullish",
+   "sources": [
+    "Yahoo Finance"
+   ]
+  },
+  {
+   "id": "s3",
+   "kind": "topic",
+   "heading": "AMD Probe & New Export Controls",
+   "narration": "Advanced Micro Devices stock closed down over 7% following a short seller report by Hunterbrook Media regarding firmware provided to Chinese server maker IEIT Systems. The development coincides directly with new Department of Commerce regulations taking effect today. These rules mandate specific licenses for exporting advanced artificial intelligence processors to Singapore and four other nations. Data center fundamental trends remain intact despite export compliance headwinds. Advanced Micro Devices captured 35.5% of the server CPU market in the third quarter of 2026, up from 27.8% in the third quarter of 2025. Enterprise infrastructure spending continues to expand across major data center builds, though regulatory hurdles will create short-term friction. Technical key support for chipmakers sits well below current trading levels, and failure to hold these bounds signals potential further consolidation before long-term valuation multiples stabilize.",
+   "bullets": [
+    "AMD falls 7% on firmware report",
+    "Commerce Dept AI licensing rules effective today",
+    "AMD server CPU market share reaches 35.5%"
+   ],
+   "ticker": "AMD",
+   "sentiment": "bearish",
+   "sources": [
+    "Jeremy Lefebvre Clips"
+   ]
+  },
+  {
+   "id": "s4",
+   "kind": "topic",
+   "heading": "Dec Seasonality & Record Spend",
+   "narration": "Equity markets head into December facing seasonal tax-loss harvesting pressure. The Nasdaq Composite sits down 15% from its June highs, while individual semiconductor stocks have suffered drawdowns between 22% and 33%. December historical data shows that seven of the past ten years delivered positive monthly returns, yet the first three weeks frequently experience volatile tax-driven selling. Countering market drawdowns, consumer holiday demand remains robust. US Black Friday online retail spending climbed 11% year-over-year to a record high of $13.1 billion. Strong retail spending offers temporary support to broader consumer sector equities. However, elevated broad market valuations, with the S&P 500 trading at 16.4 times forward earnings, leave indices sensitive to sudden portfolio rebalancing before year-end.",
+   "bullets": [
+    "Tax-loss selling expected in early December",
+    "Nasdaq down 15% since June 1st",
+    "Black Friday online spend hits record $13.1B"
+   ],
+   "ticker": "^IXIC",
+   "sentiment": "neutral",
+   "sources": [
+    "Jeremy Lefebvre Clips",
+    "Investing.com"
+   ]
+  },
+  {
+   "id": "s5",
+   "kind": "topic",
+   "heading": "Crypto Liquidity & Volatility",
+   "narration": "Bitcoin continues to trade in a compressed range around $59,273, reflecting a low-volatility holding pattern. Liquidation heatmap data indicates that primary leverage pools below recent low points have been wiped clean. Historical cycle analysis demonstrates that major market bottoms typically finalize during November and December, though leverage above eight times per trade increases systemic risk in tight range conditions. Alternative cryptocurrencies show sharp divergence in liquidity and performance. World Liberty Financial saw its native token plummet more than 50% in twenty-four hours amid liquidity shifts. Decentralized finance protocols like Hyperliquid show rising protocol revenues and steady fee generation, yet broad market sentiment requires a decisive breakout above upper technical resistance to confirm a secular trend reversal.",
+   "bullets": [
+    "Bitcoin consolidates near $59,273 level",
+    "Liquidation heatmap clears lower pools",
+    "World Liberty Financial token drops over 50%"
+   ],
+   "ticker": "BTC-USD",
+   "sentiment": "neutral",
+   "sources": [
+    "0xTalks",
+    "CNBC"
+   ]
+  },
+  {
+   "id": "s6",
+   "kind": "ahead",
+   "heading": "Capitol Hill & AI Earnings",
+   "narration": "Looking ahead, market focus turns to early December portfolio adjustments and regulatory developments. Semiconductor executives, including Nvidia leadership, prepare for upcoming Capitol Hill hearings regarding supply chain security and export controls. Investor focus will also monitor long-term interest rate trends as the US 10-year yield holds near 4.9%. In the crypto space, potential regulatory clarity for perpetual decentralized exchange platforms could emerge in upcoming quarters. Corporate earnings reports at the end of January and early February will serve as the next major catalyst, revealing updated artificial intelligence capital expenditure plans from big tech firms.",
+   "bullets": [
+    "Capitol Hill AI trade hearings ahead",
+    "US 10Y yield tests 4.9% level",
+    "Big tech capex updates coming late Jan"
+   ],
+   "ticker": "NVDA",
+   "sentiment": "neutral",
+   "sources": [
+    "Jeremy Lefebvre Clips",
+    "0xTalks",
+    "Yahoo Finance"
+   ]
+  },
+  {
+   "id": "s7",
+   "kind": "curious",
+   "heading": "Forgotten 401k Surprises Saver",
+   "narration": "A 67-year-old worker discovered a forgotten employer 401(k) account from 1996 after receiving a Social Security notice. The initial $25,000 balance was left untouched in an S&P 500 index fund for thirty years. Without a single additional deposit, the account accumulated more than $400,000, demonstrating the passive power of long-term compound growth.",
+   "bullets": [
+    "$25,000 left untouched in 1996",
+    "Account grows to over $400,000",
+    "S&P 500 compound growth in action"
+   ],
+   "ticker": "^GSPC",
+   "sentiment": "bullish",
+   "sources": [
+    "Yahoo Finance"
+   ]
+  },
+  {
+   "id": "s8",
+   "kind": "outro",
+   "heading": "Daily Briefing Complete",
+   "narration": "This update is for informational purposes only and is not financial advice. Follow for tomorrow's update.",
+   "bullets": [
+    "Informational purposes only",
+    "Not financial advice",
+    "Follow for tomorrow's update"
+   ],
+   "ticker": null,
+   "sentiment": "neutral",
+   "sources": []
+  }
+ ],
+ "words": 675,
+ "model": "gemini-3.6-flash",
+ "n_notes": 5,
+ "n_news": 87
+}
