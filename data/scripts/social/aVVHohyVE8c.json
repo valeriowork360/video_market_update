@@ -1,0 +1,770 @@
+{
+ "it": [
+  {
+   "levels": [
+    7600.0,
+    7400.0,
+    7230.0,
+    7800.0
+   ],
+   "history": null,
+   "title": "S&P 500 a -5%: il livello chiave a 7.400",
+   "hook": "S&P 500 -5%",
+   "beats": [
+    {
+     "say": "L'S&P 500 ha perso il 5% in un solo giorno.",
+     "show": "S&P 500 -5%",
+     "figure": "-5%"
+    },
+    {
+     "say": "I futures hanno testato il supporto a 7.600 punti prima di rimbalzare sopra i minimi di giugno a 7.230.",
+     "show": "SUPPORTO A 7.600",
+     "figure": "7.600"
+    },
+    {
+     "say": "Il rimbalzo è avvenuto con volumi bassi, segnalando che la pressione dei venditori non è esaurita.",
+     "show": "VOLUMI ANCORA BASSI",
+     "figure": ""
+    },
+    {
+     "say": "Se l'S&P 500 resta sopra 7.400 punti, conferma la forza per puntare verso 7.800 e 7.900.",
+     "show": "PIVOT A 7.400",
+     "figure": "7.400"
+    },
+    {
+     "say": "Sotto quota 7.400 il rimbalzo fallisce e si rischia un nuovo test a 7.230.",
+     "show": "RISCHIO A 7.230",
+     "figure": "7.230"
+    },
+    {
+     "say": "Senza una conferma sopra 7.400 la struttura resta fragile. Segui per l'aggiornamento di domani.",
+     "show": "ATTESA CONFERMA",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Capitulation Warning for Stocks, Gold, Silver and Bitcoin",
+   "narration": "L'S&P 500 ha perso il 5% in un solo giorno. I futures hanno testato il supporto a 7.600 punti prima di rimbalzare sopra i minimi di giugno a 7.230. Il rimbalzo è avvenuto con volumi bassi, segnalando che la pressione dei venditori non è esaurita. Se l'S&P 500 resta sopra 7.400 punti, conferma la forza per puntare verso 7.800 e 7.900. Sotto quota 7.400 il rimbalzo fallisce e si rischia un nuovo test a 7.230. Senza una conferma sopra 7.400 la struttura resta fragile. Segui per l'aggiornamento di domani.",
+   "ticker": "ES=F",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "I futures dell'S&P 500 tentano il rimbalzo dopo il calo del 5%. Quota 7.400 decide il trend.",
+   "hashtags": [
+    "#SP500",
+    "#BorsaUSA",
+    "#Trading",
+    "#MercatiFinanziari",
+    "#AnalisiTecnica"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "^GSPC",
+    "start": "2018-01",
+    "end": "2020-03"
+   },
+   "title": "S&P 500 a -32%: il crollo storico del 2020",
+   "hook": "S&P 500 -32%",
+   "beats": [
+    {
+     "say": "Nel 2020 l'S&P 500 è crollato del 32% in un mese.",
+     "show": "S&P 500 -32%",
+     "figure": "-32%"
+    },
+    {
+     "say": "Tra gennaio 2018 e febbraio 2020 l'indice è salito da 2.743 fino al massimo di 3.380 punti.",
+     "show": "DA 2.743 A 3.380",
+     "figure": "3.380"
+    },
+    {
+     "say": "Quel massimo ha richiesto mesi di distribuzione prima della caduta a 2.305 punti a marzo.",
+     "show": "MINIMO A 2.305",
+     "figure": "2.305"
+    },
+    {
+     "say": "La debolezza attuale dei titoli guida replica la dinamica di quel top pluriennale.",
+     "show": "DISTRIBUZIONE IN CORSO",
+     "figure": ""
+    },
+    {
+     "say": "I rimbalzi da paura estrema possono trarre in inganno prima della vera correzione.",
+     "show": "TRAPPOLA DEI RIMBALZI",
+     "figure": ""
+    },
+    {
+     "say": "I massimi storici richiedono tempo per cedere: proteggere il capitale viene prima. Segui per l'aggiornamento di domani.",
+     "show": "PROTEGGERE CAPITALE",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Capitulation Warning for Stocks, Gold, Silver and Bitcoin",
+   "narration": "Nel 2020 l'S&P 500 è crollato del 32% in un mese. Tra gennaio 2018 e febbraio 2020 l'indice è salito da 2.743 fino al massimo di 3.380 punti. Quel massimo ha richiesto mesi di distribuzione prima della caduta a 2.305 punti a marzo. La debolezza attuale dei titoli guida replica la dinamica di quel top pluriennale. I rimbalzi da paura estrema possono trarre in inganno prima della vera correzione. I massimi storici richiedono tempo per cedere: proteggere il capitale viene prima. Segui per l'aggiornamento di domani.",
+   "ticker": "^GSPC",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Il crollo del 32% dell'S&P 500 nel 2020 mostra come i grandi massimi richiedano mesi per formarsi.",
+   "hashtags": [
+    "#SP500",
+    "#Crash2020",
+    "#BorsaUSA",
+    "#MercatiFinanziari",
+    "#Investimenti"
+   ]
+  },
+  {
+   "levels": [
+    27200.0,
+    28300.0,
+    29200.0
+   ],
+   "history": null,
+   "title": "Nasdaq a 27.200: la difesa dei minimi",
+   "hook": "Nasdaq A 27.200",
+   "beats": [
+    {
+     "say": "Il Nasdaq deve difendere 27.200 punti per evitare nuovi minimi.",
+     "show": "Nasdaq A 27.200",
+     "figure": "27.200"
+    },
+    {
+     "say": "I futures hanno chiuso sopra i vecchi massimi, ma mostrano debolezza rispetto al 2022.",
+     "show": "MENO FORTE DEL 2022",
+     "figure": ""
+    },
+    {
+     "say": "Nei cicli precedenti i vecchi record reggevano, mentre nelle ultime settimane sono stati violati.",
+     "show": "SUPPORTI ROTTI",
+     "figure": ""
+    },
+    {
+     "say": "Per alimentare il rimbalzo serve consolidare sopra 27.200 e puntare alla resistenza di 28.300.",
+     "show": "OSTACOLO A 28.300",
+     "figure": "28.300"
+    },
+    {
+     "say": "Il superamento di 28.300 aprirebbe l'obiettivo successivo a quota 29.200.",
+     "show": "TARGET A 29.200",
+     "figure": "29.200"
+    },
+    {
+     "say": "Senza una chiusura sopra 27.200 il comparto tecnologico resta sotto pressione. Segui per l'aggiornamento di domani.",
+     "show": "TECH SOTTO PRESSIONE",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Capitulation Warning for Stocks, Gold, Silver and Bitcoin",
+   "narration": "Il Nasdaq deve difendere 27.200 punti per evitare nuovi minimi. I futures hanno chiuso sopra i vecchi massimi, ma mostrano debolezza rispetto al 2022. Nei cicli precedenti i vecchi record reggevano, mentre nelle ultime settimane sono stati violati. Per alimentare il rimbalzo serve consolidare sopra 27.200 e puntare alla resistenza di 28.300. Il superamento di 28.300 aprirebbe l'obiettivo successivo a quota 29.200. Senza una chiusura sopra 27.200 il comparto tecnologico resta sotto pressione. Segui per l'aggiornamento di domani.",
+   "ticker": "^NDX",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Il Nasdaq cerca di ricostruire il trend rialzista: il livello di 27.200 punti è cruciale.",
+   "hashtags": [
+    "#Nasdaq",
+    "#TechStocks",
+    "#BorsaUSA",
+    "#Trading",
+    "#AnalisiTecnica"
+   ]
+  },
+  {
+   "levels": [
+    134.0
+   ],
+   "history": null,
+   "title": "SOXX a 134$: supporto vitale sui chip",
+   "hook": "CHIP SOXX A 134$",
+   "beats": [
+    {
+     "say": "L'indice dei semiconduttori SOXX è atterrato esattamente a 134 dollari.",
+     "show": "CHIP SOXX A 134$",
+     "figure": "134 $"
+    },
+    {
+     "say": "Il comparto dei chip ha chiuso tre settimane consecutive al ribasso con volumi consistenti.",
+     "show": "TRE SETTIMANE GIÙ",
+     "figure": ""
+    },
+    {
+     "say": "Quota 134 coincide esattamente con il ritracciamento di Fibonacci del 50%.",
+     "show": "50% DI RITRACCIAMENTO",
+     "figure": "50%"
+    },
+    {
+     "say": "Se il livello di 134 dollari regge, si apre lo spazio per un rimbalzo verso i precedenti massimi.",
+     "show": "RIMBALZO DA 134$",
+     "figure": "134 $"
+    },
+    {
+     "say": "La rottura al ribasso di 134 prolungherebbe la capitolazione su tutto il settore. Segui per l'aggiornamento di domani.",
+     "show": "RISCHIO ROTTURA",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Capitulation Warning for Stocks, Gold, Silver and Bitcoin",
+   "narration": "L'indice dei semiconduttori SOXX è atterrato esattamente a 134 dollari. Il comparto dei chip ha chiuso tre settimane consecutive al ribasso con volumi consistenti. Quota 134 coincide esattamente con il ritracciamento di Fibonacci del 50%. Se il livello di 134 dollari regge, si apre lo spazio per un rimbalzo verso i precedenti massimi. La rottura al ribasso di 134 prolungherebbe la capitolazione su tutto il settore. Segui per l'aggiornamento di domani.",
+   "ticker": "SOXX",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Tre settimane di vendite portano i semiconduttori sul ritracciamento del 50% a 134 dollari.",
+   "hashtags": [
+    "#SOXX",
+    "#Semiconduttori",
+    "#Chip",
+    "#Trading",
+    "#Azioni"
+   ]
+  },
+  {
+   "levels": [
+    59000.0,
+    63000.0,
+    71000.0,
+    75000.0
+   ],
+   "history": null,
+   "title": "Bitcoin a -23%: lo sbarramento a 63.000$",
+   "hook": "Bitcoin GIÙ DEL 23%",
+   "beats": [
+    {
+     "say": "Bitcoin crolla del 23% in un mese di novembre disastroso.",
+     "show": "Bitcoin GIÙ DEL 23%",
+     "figure": "-23%"
+    },
+    {
+     "say": "Il prezzo staziona vicino a 59.000 dollari, testando il supporto critico di breve termine.",
+     "show": "SUPPORTO A 59.000$",
+     "figure": "59.000 $"
+    },
+    {
+     "say": "Il vero snodo tecnico si trova al ritracciamento del 50% a quota 63.000 dollari.",
+     "show": "RESISTENZA A 63.000$",
+     "figure": "63.000 $"
+    },
+    {
+     "say": "Solo recuperando 63.000 dollari Bitcoin potrà invalidare il trend ribassista e puntare a 71.000 e 75.000.",
+     "show": "TARGET A 71.000$",
+     "figure": "71.000 $"
+    },
+    {
+     "say": "La perdita di 59.000 dollari rischia invece di accelerare le liquidazioni sul mercato crypto.",
+     "show": "RISCHIO SOTTO 59.000$",
+     "figure": "59.000 $"
+    },
+    {
+     "say": "Attendere conferme sopra le medie anziché cercare i minimi al buio. Segui per l'aggiornamento di domani.",
+     "show": "ATTESA CONFERME",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Capitulation Warning for Stocks, Gold, Silver and Bitcoin",
+   "narration": "Bitcoin crolla del 23% in un mese di novembre disastroso. Il prezzo staziona vicino a 59.000 dollari, testando il supporto critico di breve termine. Il vero snodo tecnico si trova al ritracciamento del 50% a quota 63.000 dollari. Solo recuperando 63.000 dollari Bitcoin potrà invalidare il trend ribassista e puntare a 71.000 e 75.000. La perdita di 59.000 dollari rischia invece di accelerare le liquidazioni sul mercato crypto. Attendere conferme sopra le medie anziché cercare i minimi al buio. Segui per l'aggiornamento di domani.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Bitcoin segna un calo del 23% a novembre. Quota 63.000 dollari è il livello da riconquistare.",
+   "hashtags": [
+    "#Bitcoin",
+    "#BTC",
+    "#Criptovalute",
+    "#Crypto",
+    "#TradingCrypto"
+   ]
+  },
+  {
+   "levels": [
+    3900.0,
+    4000.0,
+    4500.0
+   ],
+   "history": {
+    "symbol": "GC=F",
+    "start": "2024-01",
+    "end": "2024-11"
+   },
+   "title": "Oro a -39%: supporto critico a 3.900$",
+   "hook": "ORO CRASH DEL 39%",
+   "beats": [
+    {
+     "say": "L'oro ha perso il 39% in dieci mesi di caduta.",
+     "show": "ORO CRASH DEL 39%",
+     "figure": "-39%"
+    },
+    {
+     "say": "Si tratta della correzione più dura per i metalli preziosi in oltre cinquant'anni.",
+     "show": "PEGGIO IN 50 ANNI",
+     "figure": ""
+    },
+    {
+     "say": "I futures sono scesi a testare il supporto chiave tra 3.900 e 4.000 dollari.",
+     "show": "SUPPORTO A 3.900$",
+     "figure": "3.900 $"
+    },
+    {
+     "say": "Se questo pavimento tiene, il ritracciamento del 50% a 4.500 dollari rappresenta la resistenza da battere.",
+     "show": "RESISTENZA A 4.500$",
+     "figure": "4.500 $"
+    },
+    {
+     "say": "La rottura sotto 3.900 dollari cancellerebbe qualsiasi ipotesi di inversione rapida.",
+     "show": "ALLERTA SOTTO 3.900$",
+     "figure": "3.900 $"
+    },
+    {
+     "say": "Durante crolli così violenti comprare a ogni ribasso è pericoloso. Segui per l'aggiornamento di domani.",
+     "show": "PRUDENZA SULL'ORO",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Capitulation Warning for Stocks, Gold, Silver and Bitcoin",
+   "narration": "L'oro ha perso il 39% in dieci mesi di caduta. Si tratta della correzione più dura per i metalli preziosi in oltre cinquant'anni. I futures sono scesi a testare il supporto chiave tra 3.900 e 4.000 dollari. Se questo pavimento tiene, il ritracciamento del 50% a 4.500 dollari rappresenta la resistenza da battere. La rottura sotto 3.900 dollari cancellerebbe qualsiasi ipotesi di inversione rapida. Durante crolli così violenti comprare a ogni ribasso è pericoloso. Segui per l'aggiornamento di domani.",
+   "ticker": "GC=F",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "L'oro segna una correzione del 39% in dieci mesi. I livelli tra 3.900 e 4.500 dollari definiscono il canale.",
+   "hashtags": [
+    "#Oro",
+    "#Gold",
+    "#MetalliPreziosi",
+    "#Trading",
+    "#MateriePrime"
+   ]
+  }
+ ],
+ "en": [
+  {
+   "levels": [
+    7600.0,
+    7400.0,
+    7230.0,
+    7800.0
+   ],
+   "history": null,
+   "title": "S&P 500 Drops 5%: The Key 7,400 Pivot",
+   "hook": "S&P 500 DROPS 5%",
+   "beats": [
+    {
+     "say": "The S&P 500 dropped 5% in a single day.",
+     "show": "S&P 500 DROPS 5%",
+     "figure": "-5%"
+    },
+    {
+     "say": "Futures tested the 7,600 midpoint before recovering above the June low at 7,230.",
+     "show": "SUPPORT AT 7,600",
+     "figure": "7,600"
+    },
+    {
+     "say": "This rebound occurred on weak volume, showing seller pressure has not fully cleared.",
+     "show": "WEAK VOLUME REBOUND",
+     "figure": ""
+    },
+    {
+     "say": "If the S&P 500 stays above 7,400, it confirms strength to target 7,800 and 7,900.",
+     "show": "PIVOT AT 7,400",
+     "figure": "7,400"
+    },
+    {
+     "say": "Losing 7,400 invalidates the structure and risks another retest of 7,230.",
+     "show": "RISK OF 7,230",
+     "figure": "7,230"
+    },
+    {
+     "say": "Without holding above 7,400, this bounce remains fragile. Follow for tomorrow's update.",
+     "show": "WATCH THE PIVOT",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Capitulation Warning for Stocks, Gold, Silver and Bitcoin",
+   "narration": "The S&P 500 dropped 5% in a single day. Futures tested the 7,600 midpoint before recovering above the June low at 7,230. This rebound occurred on weak volume, showing seller pressure has not fully cleared. If the S&P 500 stays above 7,400, it confirms strength to target 7,800 and 7,900. Losing 7,400 invalidates the structure and risks another retest of 7,230. Without holding above 7,400, this bounce remains fragile. Follow for tomorrow's update.",
+   "ticker": "ES=F",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "S&P 500 futures bounce after a 5% drop. The 7,400 level is the critical line in the sand.",
+   "hashtags": [
+    "#SP500",
+    "#StockMarket",
+    "#Trading",
+    "#TechnicalAnalysis",
+    "#Futures"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "^GSPC",
+    "start": "2018-01",
+    "end": "2020-03"
+   },
+   "title": "S&P 500 Down 32%: The 2020 Warning Sign",
+   "hook": "S&P 500 DOWN 32%",
+   "beats": [
+    {
+     "say": "In 2020 the S&P 500 crashed 32% in one month.",
+     "show": "S&P 500 DOWN 32%",
+     "figure": "-32%"
+    },
+    {
+     "say": "Between January 2018 and February 2020, the index climbed from 2,743 to a peak of 3,380.",
+     "show": "CLIMB TO 3,380",
+     "figure": "3,380"
+    },
+    {
+     "say": "That market top took months of distribution before plunging to 2,305 in March 2020.",
+     "show": "LOW OF 2,305",
+     "figure": "2,305"
+    },
+    {
+     "say": "Today early weakness in leading sectors mirrors that multi-year topping process.",
+     "show": "TOPPING PROCESS",
+     "figure": ""
+    },
+    {
+     "say": "Relief rallies out of extreme fear can trap buyers before a macro correction.",
+     "show": "EXTREME FEAR RESET",
+     "figure": ""
+    },
+    {
+     "say": "Major peaks take extended periods to resolve: capital preservation comes first. Follow for tomorrow's update.",
+     "show": "PRESERVE CAPITAL",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Capitulation Warning for Stocks, Gold, Silver and Bitcoin",
+   "narration": "In 2020 the S&P 500 crashed 32% in one month. Between January 2018 and February 2020, the index climbed from 2,743 to a peak of 3,380. That market top took months of distribution before plunging to 2,305 in March 2020. Today early weakness in leading sectors mirrors that multi-year topping process. Relief rallies out of extreme fear can trap buyers before a macro correction. Major peaks take extended periods to resolve: capital preservation comes first. Follow for tomorrow's update.",
+   "ticker": "^GSPC",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "The S&P 500 lost 32% in one month in 2020. Market tops take months of warning signs.",
+   "hashtags": [
+    "#SP500",
+    "#StockCrash",
+    "#Macro",
+    "#MarketCycles",
+    "#Investing"
+   ]
+  },
+  {
+   "levels": [
+    27200.0,
+    28300.0,
+    29200.0
+   ],
+   "history": null,
+   "title": "Nasdaq at 27,200: Critical Level for Bulls",
+   "hook": "Nasdaq AT 27,200",
+   "beats": [
+    {
+     "say": "Nasdaq must defend 27,200 to keep its bounce alive.",
+     "show": "Nasdaq AT 27,200",
+     "figure": "27,200"
+    },
+    {
+     "say": "Futures managed a close above prior highs, but show relative weakness compared to 2022.",
+     "show": "WEAKER THAN 2022",
+     "figure": ""
+    },
+    {
+     "say": "Unlike past corrections, recent pullbacks broke straight through former all-time highs.",
+     "show": "BROKEN PEAKS",
+     "figure": ""
+    },
+    {
+     "say": "Holding 27,200 allows a test of the 50% retracement level at 28,300.",
+     "show": "HURDLE AT 28,300",
+     "figure": "28,300"
+    },
+    {
+     "say": "Clearing 28,300 opens a direct path to the target at 29,200.",
+     "show": "TARGET AT 29,200",
+     "figure": "29,200"
+    },
+    {
+     "say": "Without holding 27,200, tech indices remain vulnerable to further selling. Follow for tomorrow's update.",
+     "show": "TECH UNDER PRESSURE",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Capitulation Warning for Stocks, Gold, Silver and Bitcoin",
+   "narration": "Nasdaq must defend 27,200 to keep its bounce alive. Futures managed a close above prior highs, but show relative weakness compared to 2022. Unlike past corrections, recent pullbacks broke straight through former all-time highs. Holding 27,200 allows a test of the 50% retracement level at 28,300. Clearing 28,300 opens a direct path to the target at 29,200. Without holding 27,200, tech indices remain vulnerable to further selling. Follow for tomorrow's update.",
+   "ticker": "^NDX",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Nasdaq futures must defend 27,200 to validate a push toward 28,300 and 29,200.",
+   "hashtags": [
+    "#Nasdaq",
+    "#TechStocks",
+    "#WallStreet",
+    "#TradingLevels",
+    "#MarketUpdate"
+   ]
+  },
+  {
+   "levels": [
+    134.0
+   ],
+   "history": null,
+   "title": "SOXX at $134: Semiconductor Support Test",
+   "hook": "SOXX CHIPS AT $134",
+   "beats": [
+    {
+     "say": "Semiconductor index SOXX landed exactly at 134 dollars.",
+     "show": "SOXX CHIPS AT $134",
+     "figure": "$134"
+    },
+    {
+     "say": "The semiconductor sector completed three consecutive down weeks on heavy volume.",
+     "show": "THREE WEEKS DOWN",
+     "figure": ""
+    },
+    {
+     "say": "The 134 dollar close lands right on the exact 50% Fibonacci retracement.",
+     "show": "50% RETRACEMENT",
+     "figure": "50%"
+    },
+    {
+     "say": "Holding 134 dollars sets up an opportunity to test previous high resistance.",
+     "show": "BOUNCE OFF $134",
+     "figure": "$134"
+    },
+    {
+     "say": "A breakdown below 134 extends capitulation across AI chip makers. Follow for tomorrow's update.",
+     "show": "BREAKDOWN RISK",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Capitulation Warning for Stocks, Gold, Silver and Bitcoin",
+   "narration": "Semiconductor index SOXX landed exactly at 134 dollars. The semiconductor sector completed three consecutive down weeks on heavy volume. The 134 dollar close lands right on the exact 50% Fibonacci retracement. Holding 134 dollars sets up an opportunity to test previous high resistance. A breakdown below 134 extends capitulation across AI chip makers. Follow for tomorrow's update.",
+   "ticker": "SOXX",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Semiconductors close three red weeks right on the 50% Fibonacci level at 134 dollars.",
+   "hashtags": [
+    "#SOXX",
+    "#Semiconductors",
+    "#Chips",
+    "#TechStocks",
+    "#Trading"
+   ]
+  },
+  {
+   "levels": [
+    59000.0,
+    63000.0,
+    71000.0,
+    75000.0
+   ],
+   "history": null,
+   "title": "Bitcoin Drops 23%: Crucial 63,000 Pivot",
+   "hook": "Bitcoin DOWN 23%",
+   "beats": [
+    {
+     "say": "Bitcoin is down 23% in one of its worst Novembers.",
+     "show": "Bitcoin DOWN 23%",
+     "figure": "-23%"
+    },
+    {
+     "say": "Prices hover around 59,000 dollars, testing critical short-term support.",
+     "show": "SUPPORT AT $59,000",
+     "figure": "$59,000"
+    },
+    {
+     "say": "The essential structural level is the 50% retracement at 63,000 dollars.",
+     "show": "PIVOT AT $63,000",
+     "figure": "$63,000"
+    },
+    {
+     "say": "Reclaiming 63,000 dollars invalidates downside risks and unlocks targets between 71,000 and 75,000.",
+     "show": "TARGET AT $71,000",
+     "figure": "$71,000"
+    },
+    {
+     "say": "A failure below 59,000 triggers further capitulation across crypto assets.",
+     "show": "RISK BELOW $59,000",
+     "figure": "$59,000"
+    },
+    {
+     "say": "Waiting for closing confirmation above resistance protects capital. Follow for tomorrow's update.",
+     "show": "WAIT FOR CONFIRMATION",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Capitulation Warning for Stocks, Gold, Silver and Bitcoin",
+   "narration": "Bitcoin is down 23% in one of its worst Novembers. Prices hover around 59,000 dollars, testing critical short-term support. The essential structural level is the 50% retracement at 63,000 dollars. Reclaiming 63,000 dollars invalidates downside risks and unlocks targets between 71,000 and 75,000. A failure below 59,000 triggers further capitulation across crypto assets. Waiting for closing confirmation above resistance protects capital. Follow for tomorrow's update.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Bitcoin records a 23% decline in November. The 63,000 dollar pivot is required for recovery.",
+   "hashtags": [
+    "#Bitcoin",
+    "#BTC",
+    "#Crypto",
+    "#CryptoTrading",
+    "#BitcoinAnalysis"
+   ]
+  },
+  {
+   "levels": [
+    3900.0,
+    4000.0,
+    4500.0
+   ],
+   "history": {
+    "symbol": "GC=F",
+    "start": "2024-01",
+    "end": "2024-11"
+   },
+   "title": "Gold Drops 39%: Critical Support at $3,900",
+   "hook": "GOLD CRASH 39%",
+   "beats": [
+    {
+     "say": "Gold plunged 39% over ten months of relentless selling.",
+     "show": "GOLD CRASH 39%",
+     "figure": "-39%"
+    },
+    {
+     "say": "This move marks the steepest ten-month correction for gold in over fifty years.",
+     "show": "WORST IN 50 YEARS",
+     "figure": ""
+    },
+    {
+     "say": "Futures are now testing critical structural support between 3,900 and 4,000 dollars.",
+     "show": "SUPPORT AT $3,900",
+     "figure": "$3,900"
+    },
+    {
+     "say": "Holding this zone allows a recovery rally toward the 50% retracement at 4,500 dollars.",
+     "show": "RESISTANCE AT $4,500",
+     "figure": "$4,500"
+    },
+    {
+     "say": "Losing 3,900 dollars completely invalidates the bounce setup.",
+     "show": "DANGER BELOW $3,900",
+     "figure": "$3,900"
+    },
+    {
+     "say": "Catching falling knives during severe commodities drawdowns destroys capital. Follow for tomorrow's update.",
+     "show": "PRESERVE CAPITAL",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Capitulation Warning for Stocks, Gold, Silver and Bitcoin",
+   "narration": "Gold plunged 39% over ten months of relentless selling. This move marks the steepest ten-month correction for gold in over fifty years. Futures are now testing critical structural support between 3,900 and 4,000 dollars. Holding this zone allows a recovery rally toward the 50% retracement at 4,500 dollars. Losing 3,900 dollars completely invalidates the bounce setup. Catching falling knives during severe commodities drawdowns destroys capital. Follow for tomorrow's update.",
+   "ticker": "GC=F",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Gold suffers a 39% drawdown over ten months. The 3,900 to 4,500 dollar range dictates the next move.",
+   "hashtags": [
+    "#Gold",
+    "#Commodities",
+    "#PreciousMetals",
+    "#Trading",
+    "#TechnicalAnalysis"
+   ]
+  }
+ ],
+ "carousels": {
+  "it": {
+   "topic": "Livelli chiave di capitolazione sui mercati",
+   "caption": "Dall'S&P 500 al crollo del 23% di Bitcoin e dei chip: i mercati testano i supporti decisivi. Ecco i livelli tecnici da osservare prima di esporsi. Segui per l'aggiornamento di domani.",
+   "sentiment": "neutral",
+   "ticker": "^GSPC",
+   "slides": [
+    {
+     "title": "S&P 500 e Bitcoin: scatta la capitolazione?",
+     "body": "Ecco tutti i livelli tecnici su indici, chip e crypto prima di considerare concluso il ribasso."
+    },
+    {
+     "title": "S&P 500 a 7.400",
+     "body": "Dopo il calo del 5% del 6 novembre, quota 7.400 è lo spartiacque per puntare verso 7.800 punti."
+    },
+    {
+     "title": "Lezione dal crollo 2020",
+     "body": "Tra febbraio e marzo 2020 l'indice perse il 32% in un mese: i massimi storici richiedono mesi di distribuzione."
+    },
+    {
+     "title": "Nasdaq a 27.200",
+     "body": "Il rimbalzo tecnologico deve difendere 27.200 punti per puntare verso la resistenza a 28.300 e poi 29.200."
+    },
+    {
+     "title": "Semiconduttori a quota 134",
+     "body": "L'indice SOXX ha chiuso tre settimane consecutive in ribasso sul ritracciamento del 50% a 134 dollari: supporto cruciale."
+    },
+    {
+     "title": "Bitcoin: test a 63.000$",
+     "body": "Con un calo del 23% a novembre, Bitcoin deve recuperare 63.000 dollari per invalidare nuovi ribassi sotto 59.000."
+    },
+    {
+     "title": "Proteggere il capitale",
+     "body": "Attendere conferme con volumi sui supporti chiave prima di intervenire sui minimi. Segui per l'aggiornamento di domani."
+    }
+   ],
+   "hashtags": [
+    "#SP500",
+    "#Nasdaq",
+    "#Bitcoin",
+    "#Semiconduttori",
+    "#Oro",
+    "#Trading",
+    "#MercatiFinanziari",
+    "#AnalisiTecnica"
+   ]
+  },
+  "en": {
+   "topic": "Market Capitulation Warning and Key Levels",
+   "caption": "From S&P 500 futures to Bitcoin's 23% slide and semiconductor pullbacks: critical support zones are being tested. Here are the numbers that matter. Follow for tomorrow's update.",
+   "sentiment": "neutral",
+   "ticker": "^GSPC",
+   "slides": [
+    {
+     "title": "Market Capitulation: Are Bottoms In Yet?",
+     "body": "Here are the critical support levels for stocks, tech chips, and Bitcoin right now."
+    },
+    {
+     "title": "S&P 500 at 7,400",
+     "body": "Following a 5% single-day drop, holding 7,400 points is vital to target a rebound toward 7,800."
+    },
+    {
+     "title": "The 2020 Crash Warning",
+     "body": "In 2020 the index dropped 32% in one month. Major multi-year topping patterns take months to resolve."
+    },
+    {
+     "title": "Nasdaq Tests 27,200",
+     "body": "Tech futures must protect 27,200 to stage a sustained rally toward 28,300 and 29,200 resistance."
+    },
+    {
+     "title": "Semiconductors Hit $134",
+     "body": "The SOXX ETF ended three down weeks precisely on its 50% retracement at $134, making this make-or-break."
+    },
+    {
+     "title": "Bitcoin Needs $63,000",
+     "body": "Down 23% in November, Bitcoin must reclaim 63,000 dollars to avoid deeper breakdown risk below 59,000."
+    },
+    {
+     "title": "Preserve Your Capital",
+     "body": "Wait for volume confirmation at key levels rather than catching falling knives. Follow for tomorrow's update."
+    }
+   ],
+   "hashtags": [
+    "#SP500",
+    "#Nasdaq",
+    "#Bitcoin",
+    "#Semiconductors",
+    "#Gold",
+    "#StockMarket",
+    "#TechnicalAnalysis",
+    "#Investing"
+   ]
+  }
+ }
+}
