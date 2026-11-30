@@ -1,0 +1,183 @@
+{
+ "title": "Tesla e SpaceX verso la fusione, Wall Street rimbalza e Bitcoin a 60.000$",
+ "description": "Wall Street archivia una settimana positiva mentre emergono indiscrezioni su una clamorosa intesa tra Tesla e SpaceX. Nel frattempo Bitcoin riconquista quota 60.000 dollari e i metalli preziosi cercano un pavimento dopo vendite senza precedenti.\n\nFonti e analisi a cura di: Jeremy Lefebvre Clips, Jason Pizzino, Michael Pizzino.",
+ "tags": [
+  "Wall Street",
+  "Tesla",
+  "SpaceX",
+  "Bitcoin",
+  "S&P 500",
+  "Nasdaq",
+  "Nvidia",
+  "Oro",
+  "Borsa",
+  "Mercati finanziari"
+ ],
+ "thumbnail_text": "FUSIONE TESLA-SPACEX E Bitcoin 60.000$",
+ "mood": "neutral",
+ "segments": [
+  {
+   "id": "s1",
+   "kind": "hook",
+   "heading": "Clamorosa svolta per Tesla",
+   "narration": "Un'indiscrezione non confermata indica Tesla e SpaceX vicine a una fusione interamente azionaria. Wall Street prova a consolidare il forte recupero dopo il giorno del Ringraziamento, mentre Bitcoin risale sopra 60.000 dollari e i metalli preziosi cercano faticosamente un minimo strutturale.",
+   "bullets": [
+    "Indiscrezione su intesa Tesla-SpaceX",
+    "Wall Street prova a consolidare",
+    "Bitcoin supera 60.000 dollari"
+   ],
+   "ticker": "TSLA",
+   "sentiment": "neutral",
+   "sources": [
+    "Investing.com",
+    "Yahoo Finance"
+   ]
+  },
+  {
+   "id": "s2",
+   "kind": "market",
+   "heading": "I numeri della seduta",
+   "narration": "I listini americani archiviano la settimana migliore del 2026. S&P 500 sale dell'1,6% a 7.297 punti, mentre il Nasdaq Composite balza del 2,3% a 24.130 punti. Dow Jones a quota 50.775 punti, in rialzo dell'1,2%. Seduta tonica anche in Europa: FTSE MIB avanza dell'1,9% a 49.276 punti ed Euro Stoxx 50 sale dell'1,2% a 6.089 punti. La volatilità crolla vistosamente: l'indice VIX arretra dell'11,2% a quota 24 punti. Il rendimento del Treasury decennale si colloca al 4,9%. Sul mercato valutario l'euro perde lo 0,4% contro il dollaro a 1,09. Oro a 3.702 dollari l'oncia, mentre il petrolio WTI tocca 84 dollari al barile.",
+   "bullets": [
+    "S&P 500 sale a 7.297",
+    "Nasdaq balza a 24.130",
+    "VIX crolla a 24 punti",
+    "Decennale USA al 4,9%"
+   ],
+   "ticker": "^GSPC",
+   "sentiment": "bullish",
+   "sources": [
+    "Yahoo Finance",
+    "Investing.com"
+   ]
+  },
+  {
+   "id": "s3",
+   "kind": "topic",
+   "heading": "Rimbalzo azionario e livelli tecnici",
+   "narration": "Il rally dell'ultima ottava porta sollievo dopo settimane di vendite serrate, ma il quadro generale impone cautela. Il Nasdaq resta in correzione con una flessione superiore al 15% rispetto ai massimi storici. Storicamente, picchi dell'indice di volatilità VIX verso o oltre quota 30 rappresentano opportunità di accumulazione, ma le conferme sui volumi non sono ancora arrivate. S&P 500 testa l'area cardine di 7.300 punti: la tenuta di questo livello può aprire spazi verso 7.800 punti, mentre una perdita della soglia riporterebbe sotto pressione i supporti a 7.100. Guardando ai frattali storici, a un rimbalzo immediato potrebbe seguire un nuovo test dei minimi entro fine anno. Il mercato azionario ha reagito da condizioni di forte ipervenduto, ma senza volumi in espansione il rischio di una finta ripartenza resta concreto.",
+   "bullets": [
+    "Nasdaq in correzione del 15%",
+    "S&P 500 testa 7.300 punti",
+    "VIX segnala eccessi di pessimismo",
+    "Mancano conferme sui volumi"
+   ],
+   "ticker": "^GSPC",
+   "sentiment": "neutral",
+   "sources": [
+    "Jeremy Lefebvre Clips",
+    "Jason Pizzino",
+    "Michael Pizzino"
+   ]
+  },
+  {
+   "id": "s4",
+   "kind": "topic",
+   "heading": "Tesla, SpaceX e chip",
+   "narration": "L'attenzione si sposta sulle aziende tecnologiche guida. Un'indiscrezione non confermata segnala trattative avanzate per un'integrazione azionaria tra SpaceX e Tesla, prima dell'assemblea annuale degli azionisti prevista in settimana. L'operazione legherebbe il comparto automobilistico ed energetico alle infrastrutture spaziali e satellitari, attirando subito forti acquisti sui contratti derivati. Intanto il comparto dei semiconduttori registra tre chiusure settimanali negative consecutive e tenta una stabilizzazione sui livelli di ritracciamento. Sull'intero settore pesa l'imminente audizione a Washington di Jensen Huang, atteso a porte chiuse martedì e in audizione pubblica giovedì. I mercati monitorano le implicazioni relative ai vincoli sulle esportazioni verso l'Asia e i timori di un'eccessiva concentrazione degli indici azionari sui titoli legati all'intelligenza artificiale.",
+   "bullets": [
+    "Indiscrezione su nozze Tesla-SpaceX",
+    "Assemblea Tesla giovedì",
+    "Semiconduttori reduci da tre cali",
+    "Huang atteso al Congresso USA"
+   ],
+   "ticker": "TSLA",
+   "sentiment": "neutral",
+   "sources": [
+    "Investing.com",
+    "Yahoo Finance",
+    "CNBC",
+    "Jason Pizzino"
+   ]
+  },
+  {
+   "id": "s5",
+   "kind": "topic",
+   "heading": "Metalli preziosi tra crolli e minimi",
+   "narration": "L'oro recupera quota 3.702 dollari l'oncia, portandosi sopra il livello mediano di 3.620 dollari e mostrando i primi timidi segnali di acquisto. Il metallo giallo e l'argento arrivano però da una delle correzioni percentuali più violente dell'ultimo cinquantennio: l'oro ha perso fino al 39% dai massimi storici, mentre l'argento ha subito un crollo di circa il 70%, toccando supporti a 48 dollari. La forza persistente del dollaro statunitense continua a frenare i tentativi di risalita dei metalli fisici. Una stabilizzazione dell'oro sopra 3.700 dollari può favorire un rimbalzo verso 3.900 dollari l'oncia. Tuttavia, la severità del declino suggerisce che la formazione di una base solida richiederà tempo, con il rischio di ulteriori fasi di capitolazione qualora le tensioni inflazionistiche dovessero attenuarsi rapidamente.",
+   "bullets": [
+    "Oro a 3.702 dollari l'oncia",
+    "Argento testa supporto a 48 dollari",
+    "Correzione storica dai picchi",
+    "Dollaro forte frena il recupero"
+   ],
+   "ticker": "GC=F",
+   "sentiment": "bearish",
+   "sources": [
+    "Jeremy Lefebvre Clips",
+    "Jason Pizzino",
+    "Michael Pizzino"
+   ]
+  },
+  {
+   "id": "s6",
+   "kind": "topic",
+   "heading": "Bitcoin riconquista 60.000 dollari",
+   "narration": "Bitcoin rimbalza dell'1,6% e risale a 60.252 dollari, mentre Ethereum guadagna l'1,9% attestandosi a 1.677 dollari. Il movimento coincide con il recupero dei listini tecnologici e asiatici, ma non cancella la debolezza delle ultime settimane. La quotazione si trova vicino ai minimi annuali segnati a inizio anno. Sul grafico giornaliero il livello cardine da superare per invertire la tendenza ribassista è individuato a 62.000 dollari. Finchè la criptovaluta scambia al di sotto di tale soglia, il rischio di una nuova discesa verso i supporti critici a 58.000 e 50.000 dollari rimane elevato. I volumi spot rimangono contenuti e il rialzo necessita di conferme strutturali sui grafici a tempo superiore per non trasformarsi in una semplice trappola per rialzisti.",
+   "bullets": [
+    "Bitcoin a 60.252 dollari",
+    "Ethereum risale a 1.677 dollari",
+    "Resistenza chiave a 62.000 dollari",
+    "Supporto critico a 58.000 dollari"
+   ],
+   "ticker": "BTC-USD",
+   "sentiment": "neutral",
+   "sources": [
+    "CoinDesk",
+    "Michael Pizzino",
+    "Jason Pizzino"
+   ]
+  },
+  {
+   "id": "s7",
+   "kind": "ahead",
+   "heading": "Gli appuntamenti della settimana",
+   "narration": "La settimana presenta un fitto calendario economico. Oggi alle 15:30 e alle 17:30 ora italiana interviene la presidente della Banca Centrale Europea Christine Lagarde. Martedì primo dicembre alle 11:00 ora italiana escono le stime flash sull'inflazione dell'Eurozona, mentre alle 16:00 negli Stati Uniti si attendono l'indice ISM manifatturiero e i posti di lavoro vacanti JOLTS. Giovedì spazio all'indice ISM dei servizi. L'appuntamento centrale è fissato per venerdì 4 dicembre alle 14:30 ora italiana con il rapporto sull'occupazione statunitense: le previsioni indicano la creazione di 92.000 buste paga non agricole e un tasso di disoccupazione stabile al 4,1%.",
+   "bullets": [
+    "Oggi discorsi Lagarde BCE",
+    "Martedì inflazione Eurozona e ISM USA",
+    "Giovedì ISM servizi USA",
+    "Venerdì rapporto occupazione USA"
+   ],
+   "ticker": null,
+   "sentiment": "neutral",
+   "sources": [
+    "Forex Factory"
+   ]
+  },
+  {
+   "id": "s8",
+   "kind": "curious",
+   "heading": "Nuove tensioni a Hormuz",
+   "narration": "Nuovo allarme per le rotte commerciali globali: una terza petroliera ha urtato una mina navale nello Stretto di Hormuz. Il traffico marittimo nell'area strategica rimane ampiamente sotto i livelli ordinari, mantenendo alta la pressione sui premi assicurativi e sulle quotazioni energetiche.",
+   "bullets": [
+    "Terza petroliera tocca una mina",
+    "Traffico ridotto a Hormuz",
+    "Pressione sui costi assicurativi"
+   ],
+   "ticker": "CL=F",
+   "sentiment": "bearish",
+   "sources": [
+    "CNBC"
+   ]
+  },
+  {
+   "id": "s9",
+   "kind": "outro",
+   "heading": "Segui gli aggiornamenti",
+   "narration": "Queste informazioni hanno finalità puramente informative e non costituiscono consulenza finanziaria. Segui il canale per non perdere l'aggiornamento di domani.",
+   "bullets": [
+    "Informazioni non promozionali",
+    "Nessun consiglio finanziario",
+    "Segui per il prossimo video"
+   ],
+   "ticker": null,
+   "sentiment": "neutral",
+   "sources": []
+  }
+ ],
+ "words": 782,
+ "model": "gemini-3.8-flash",
+ "n_notes": 3,
+ "n_news": 113
+}
