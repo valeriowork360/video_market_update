@@ -1,0 +1,564 @@
+{
+ "it": [
+  {
+   "levels": [
+    7300.0,
+    7400.0,
+    7125.0,
+    6500.0
+   ],
+   "history": null,
+   "title": "S&P 500 a 7.300: il livello chiave della ripartenza",
+   "hook": "S&P 500 A 7.300",
+   "beats": [
+    {
+     "say": "S&P 500 si avvicina alla resistenza critica di 7.300 punti.",
+     "show": "S&P 500 A 7.300",
+     "figure": "7.300"
+    },
+    {
+     "say": "Il rimbalzo è scattato dopo la capitolazione del 20 novembre.",
+     "show": "RIMBALZO IN CORSO",
+     "figure": ""
+    },
+    {
+     "say": "Se supera e mantiene 7.300 punti, punta all'area di 7.400.",
+     "show": "TARGET 7.400",
+     "figure": "7.400"
+    },
+    {
+     "say": "Da lì potrebbe iniziare l'accumulazione verso nuovi massimi storici.",
+     "show": "NUOVI MASSIMI",
+     "figure": ""
+    },
+    {
+     "say": "Ma se scende sotto 7.125 punti, rischia di rivedere 6.500.",
+     "show": "SUPPORTO 7.125",
+     "figure": "7.125"
+    },
+    {
+     "say": "La conferma strutturale arriverà solo sopra 7.300. Segui per aggiornamenti.",
+     "show": "ATTENDERE CONFERMA",
+     "figure": "7.300"
+    }
+   ],
+   "origin": "Michael Pizzino",
+   "source_video": "The Market Is Showing the Signs We've Been Waiting For",
+   "narration": "S&P 500 si avvicina alla resistenza critica di 7.300 punti. Il rimbalzo è scattato dopo la capitolazione del 20 novembre. Se supera e mantiene 7.300 punti, punta all'area di 7.400. Da lì potrebbe iniziare l'accumulazione verso nuovi massimi storici. Ma se scende sotto 7.125 punti, rischia di rivedere 6.500. La conferma strutturale arriverà solo sopra 7.300. Segui per aggiornamenti.",
+   "ticker": "ES=F",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "S&P 500 tenta la ripartenza dopo la volatilità di novembre. La resistenza a 7.300 deciderà se vedremo nuovi massimi storici o un ritorno verso 6.500.",
+   "hashtags": [
+    "#SP500",
+    "#Trading",
+    "#Borsa",
+    "#Investimenti",
+    "#Finanza",
+    "#Mercati"
+   ]
+  },
+  {
+   "levels": [
+    28300.0,
+    27300.0
+   ],
+   "history": null,
+   "title": "Nasdaq a 27.300: il rimbalzo resta fragile",
+   "hook": "Nasdaq A 27.300",
+   "beats": [
+    {
+     "say": "Nasdaq resta indietro e fatica a superare 27.300 punti.",
+     "show": "Nasdaq A 27.300",
+     "figure": "27.300"
+    },
+    {
+     "say": "L'indice tecnologico viaggia ben sotto la metà del calo di ottobre.",
+     "show": "RITARDO EVIDENTE",
+     "figure": ""
+    },
+    {
+     "say": "Mentre altri indici rimbalzano, il Nasdaq mostra volumi ancora deboli.",
+     "show": "VOLUMI BASSI",
+     "figure": ""
+    },
+    {
+     "say": "La resistenza chiave da superare si trova a 28.300 punti.",
+     "show": "RESISTENZA 28.300",
+     "figure": "28.300"
+    },
+    {
+     "say": "Se il muro a 27.300 regge, aumenterà il rischio di nuovi minimi.",
+     "show": "RISCHIO MINIMI",
+     "figure": "27.300"
+    },
+    {
+     "say": "Senza il superamento di 28.300 punti la debolezza continuerà. Segui per aggiornamenti.",
+     "show": "ATTENDERE FORZA",
+     "figure": "28.300"
+    }
+   ],
+   "origin": "Michael Pizzino",
+   "source_video": "The Market Is Showing the Signs We've Been Waiting For",
+   "narration": "Nasdaq resta indietro e fatica a superare 27.300 punti. L'indice tecnologico viaggia ben sotto la metà del calo di ottobre. Mentre altri indici rimbalzano, il Nasdaq mostra volumi ancora deboli. La resistenza chiave da superare si trova a 28.300 punti. Se il muro a 27.300 regge, aumenterà il rischio di nuovi minimi. Senza il superamento di 28.300 punti la debolezza continuerà. Segui per aggiornamenti.",
+   "ticker": "QQQ",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Il Nasdaq continua a sottoperformare gli altri indici principali. Superare quota 28.300 punti è indispensabile per allontanare nuovi minimi.",
+   "hashtags": [
+    "#Nasdaq",
+    "#QQQ",
+    "#Borsa",
+    "#TechStocks",
+    "#Trading",
+    "#Finanza"
+   ]
+  },
+  {
+   "levels": [
+    60000.0,
+    71000.0,
+    66000.0
+   ],
+   "history": null,
+   "title": "Bitcoin a 60.000$: attesa la rottura di 71.000$",
+   "hook": "Bitcoin A 60.000$",
+   "beats": [
+    {
+     "say": "Bitcoin difende il supporto strategico dei 60.000 dollari.",
+     "show": "Bitcoin A 60.000$",
+     "figure": "60.000 $"
+    },
+    {
+     "say": "Questo livello chiave regge i minimi dal 6 febbraio.",
+     "show": "SUPPORTO CHIAVE",
+     "figure": ""
+    },
+    {
+     "say": "Nonostante minimi crescenti a fine novembre, manca ancora una vera spinta.",
+     "show": "MANCA SPINTA",
+     "figure": ""
+    },
+    {
+     "say": "Il livello spartiacque da abbattere si trova a 71.000 dollari.",
+     "show": "MURO A 71.000$",
+     "figure": "71.000 $"
+    },
+    {
+     "say": "Un calo sotto 66.000 dollari riporterebbe pressione sui 60.000.",
+     "show": "ALERT 66.000$",
+     "figure": "66.000 $"
+    },
+    {
+     "say": "Solo una rottura decisa di 71.000 dollari sbloccherà il rialzo. Segui per aggiornamenti.",
+     "show": "ROTTURA DECISIVA",
+     "figure": "71.000 $"
+    }
+   ],
+   "origin": "Michael Pizzino",
+   "source_video": "The Market Is Showing the Signs We've Been Waiting For",
+   "narration": "Bitcoin difende il supporto strategico dei 60.000 dollari. Questo livello chiave regge i minimi dal 6 febbraio. Nonostante minimi crescenti a fine novembre, manca ancora una vera spinta. Il livello spartiacque da abbattere si trova a 71.000 dollari. Un calo sotto 66.000 dollari riporterebbe pressione sui 60.000. Solo una rottura decisa di 71.000 dollari sbloccherà il rialzo. Segui per aggiornamenti.",
+   "ticker": "BTC-USD",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Bitcoin continua a consolidare sopra i 60.000 dollari. Una violazione di 71.000 dollari è necessaria per confermare l'espansione rialzista.",
+   "hashtags": [
+    "#Bitcoin",
+    "#BTC",
+    "#Criptovalute",
+    "#Crypto",
+    "#Trading",
+    "#Finanza"
+   ]
+  },
+  {
+   "levels": [
+    62000.0,
+    58000.0,
+    55000.0,
+    52000.0,
+    49000.0
+   ],
+   "history": null,
+   "title": "Bitcoin a 62.000$: il pivot con rischio a 49.000$",
+   "hook": "PIVOT A 62.000$",
+   "beats": [
+    {
+     "say": "Bitcoin affronta il pivot cruciale a 62.000 dollari.",
+     "show": "PIVOT A 62.000$",
+     "figure": "62.000 $"
+    },
+    {
+     "say": "Superare questa soglia serve a invertire la pressione ribassista immediata.",
+     "show": "CAMBIO TREND",
+     "figure": ""
+    },
+    {
+     "say": "Se i compratori falliscono, il supporto immediato scende a 58.000 dollari.",
+     "show": "ALERT 58.000$",
+     "figure": "58.000 $"
+    },
+    {
+     "say": "Una rottura aprirebbe discese verso 55.000 e poi 52.000 dollari.",
+     "show": "CADUTA 52.000$",
+     "figure": "52.000 $"
+    },
+    {
+     "say": "Il livello di rischio più profondo si estende fino a 49.000 dollari.",
+     "show": "TARGET 49.000$",
+     "figure": "49.000 $"
+    },
+    {
+     "say": "Senza il recupero di 62.000 dollari la prudenza domina. Segui per aggiornamenti.",
+     "show": "PRUDENZA ORA",
+     "figure": "62.000 $"
+    }
+   ],
+   "origin": "Michael Pizzino",
+   "source_video": "The Market Is Showing the Signs We've Been Waiting For",
+   "narration": "Bitcoin affronta il pivot cruciale a 62.000 dollari. Superare questa soglia serve a invertire la pressione ribassista immediata. Se i compratori falliscono, il supporto immediato scende a 58.000 dollari. Una rottura aprirebbe discese verso 55.000 e poi 52.000 dollari. Il livello di rischio più profondo si estende fino a 49.000 dollari. Senza il recupero di 62.000 dollari la prudenza domina. Segui per aggiornamenti.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Livello pivot cruciale a 62.000 dollari per Bitcoin. La perdita del supporto a 58.000 dollari rischia di innescare vendite verso 49.000.",
+   "hashtags": [
+    "#Bitcoin",
+    "#BTC",
+    "#CryptoTrading",
+    "#Supporto",
+    "#Previsioni",
+    "#Finanza"
+   ]
+  }
+ ],
+ "en": [
+  {
+   "levels": [
+    7300.0,
+    7400.0,
+    7125.0,
+    6500.0
+   ],
+   "history": null,
+   "title": "S&P 500 at 7,300: The Critical Breakout Level",
+   "hook": "S&P 500 AT 7,300",
+   "beats": [
+    {
+     "say": "S&P 500 approaches a decisive resistance zone at 7,300 points.",
+     "show": "S&P 500 AT 7,300",
+     "figure": "7,300"
+    },
+    {
+     "say": "Buyers stepped in following the capitulation on November 20th.",
+     "show": "BUYERS STEP IN",
+     "figure": ""
+    },
+    {
+     "say": "Holding above 7,300 clears the path toward 7,400 points.",
+     "show": "TARGET 7,400",
+     "figure": "7,400"
+    },
+    {
+     "say": "That move could trigger accumulation toward new all-time highs.",
+     "show": "NEW HIGHS",
+     "figure": ""
+    },
+    {
+     "say": "If it drops below 7,125 points, support sits near 6,500.",
+     "show": "SUPPORT 7,125",
+     "figure": "7,125"
+    },
+    {
+     "say": "Structural strength needs confirmation above 7,300. Follow for updates.",
+     "show": "WATCH 7,300",
+     "figure": "7,300"
+    }
+   ],
+   "origin": "Michael Pizzino",
+   "source_video": "The Market Is Showing the Signs We've Been Waiting For",
+   "narration": "S&P 500 approaches a decisive resistance zone at 7,300 points. Buyers stepped in following the capitulation on November 20th. Holding above 7,300 clears the path toward 7,400 points. That move could trigger accumulation toward new all-time highs. If it drops below 7,125 points, support sits near 6,500. Structural strength needs confirmation above 7,300. Follow for updates.",
+   "ticker": "ES=F",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "S&P 500 attempts a rebound following November capitulation. Resistance at 7,300 will decide whether new highs or a drop to 6,500 comes next.",
+   "hashtags": [
+    "#SP500",
+    "#Stocks",
+    "#TechnicalAnalysis",
+    "#Trading",
+    "#Markets",
+    "#Investing"
+   ]
+  },
+  {
+   "levels": [
+    28300.0,
+    27300.0
+   ],
+   "history": null,
+   "title": "Nasdaq at 27,300: Tech Lags Behind the Market",
+   "hook": "Nasdaq AT 27,300",
+   "beats": [
+    {
+     "say": "Nasdaq lags the market and struggles below 27,300 points.",
+     "show": "Nasdaq AT 27,300",
+     "figure": "27,300"
+    },
+    {
+     "say": "The index is trading well below its October decline midpoint.",
+     "show": "BEHIND THE PACK",
+     "figure": ""
+    },
+    {
+     "say": "Broader equities are rebounding, but tech volume remains quiet.",
+     "show": "LOW VOLUME",
+     "figure": ""
+    },
+    {
+     "say": "Reclaiming strength requires breaking the hurdle at 28,300 points.",
+     "show": "PIVOT 28,300",
+     "figure": "28,300"
+    },
+    {
+     "say": "Failing at 27,300 risks another test of the November lows.",
+     "show": "DOWNSIDE RISK",
+     "figure": "27,300"
+    },
+    {
+     "say": "Tech needs to conquer 28,300 to confirm a recovery. Follow for updates.",
+     "show": "NEED 28,300",
+     "figure": "28,300"
+    }
+   ],
+   "origin": "Michael Pizzino",
+   "source_video": "The Market Is Showing the Signs We've Been Waiting For",
+   "narration": "Nasdaq lags the market and struggles below 27,300 points. The index is trading well below its October decline midpoint. Broader equities are rebounding, but tech volume remains quiet. Reclaiming strength requires breaking the hurdle at 28,300 points. Failing at 27,300 risks another test of the November lows. Tech needs to conquer 28,300 to confirm a recovery. Follow for updates.",
+   "ticker": "QQQ",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "The Nasdaq continues to lag broader indices after recent selloffs. Reclaiming 28,300 points is required to avoid another test of the lows.",
+   "hashtags": [
+    "#Nasdaq",
+    "#QQQ",
+    "#TechStocks",
+    "#Trading",
+    "#StockMarket",
+    "#Finance"
+   ]
+  },
+  {
+   "levels": [
+    60000.0,
+    71000.0,
+    66000.0
+   ],
+   "history": null,
+   "title": "Bitcoin at $60,000: Eyeing the $71,000 Pivot",
+   "hook": "Bitcoin AT $60,000",
+   "beats": [
+    {
+     "say": "Bitcoin holds the critical line at $60,000 once again.",
+     "show": "Bitcoin AT $60,000",
+     "figure": "$60,000"
+    },
+    {
+     "say": "This major floor has absorbed selling pressure since early February.",
+     "show": "MAJOR FLOOR",
+     "figure": ""
+    },
+    {
+     "say": "Higher lows formed after late November, yet buyers remain hesitant.",
+     "show": "BUYERS HESITATE",
+     "figure": ""
+    },
+    {
+     "say": "The ultimate confirmation level sits right at $71,000.",
+     "show": "HURDLE $71,000",
+     "figure": "$71,000"
+    },
+    {
+     "say": "Losing intermediate support at $66,000 risks testing the $60,000 base.",
+     "show": "SUPPORT $66,000",
+     "figure": "$66,000"
+    },
+    {
+     "say": "Real upside begins only above $71,000 with volume. Follow for updates.",
+     "show": "WATCH $71,000",
+     "figure": "$71,000"
+    }
+   ],
+   "origin": "Michael Pizzino",
+   "source_video": "The Market Is Showing the Signs We've Been Waiting For",
+   "narration": "Bitcoin holds the critical line at $60,000 once again. This major floor has absorbed selling pressure since early February. Higher lows formed after late November, yet buyers remain hesitant. The ultimate confirmation level sits right at $71,000. Losing intermediate support at $66,000 risks testing the $60,000 base. Real upside begins only above $71,000 with volume. Follow for updates.",
+   "ticker": "BTC-USD",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Bitcoin continues consolidating above the $60,000 support zone. Clearing $71,000 with volume is essential to confirm a bullish trend.",
+   "hashtags": [
+    "#Bitcoin",
+    "#BTC",
+    "#Crypto",
+    "#TradingLevels",
+    "#Markets",
+    "#Investing"
+   ]
+  },
+  {
+   "levels": [
+    62000.0,
+    58000.0,
+    55000.0,
+    52000.0,
+    49000.0
+   ],
+   "history": null,
+   "title": "Bitcoin at $62,000: Downside Risk to $49,000",
+   "hook": "PIVOT AT $62,000",
+   "beats": [
+    {
+     "say": "Bitcoin faces a critical turning point right at $62,000.",
+     "show": "PIVOT AT $62,000",
+     "figure": "$62,000"
+    },
+    {
+     "say": "Clearing this level is necessary to shift short-term momentum bullish.",
+     "show": "BULLISH SHIFT",
+     "figure": ""
+    },
+    {
+     "say": "Failure here leaves immediate support exposed at $58,000.",
+     "show": "SUPPORT $58,000",
+     "figure": "$58,000"
+    },
+    {
+     "say": "Losing $58,000 opens the door to $55,000 and $52,000.",
+     "show": "NEXT $52,000",
+     "figure": "$52,000"
+    },
+    {
+     "say": "Deep correction targets extend all the way down to $49,000.",
+     "show": "RISK TO $49,000",
+     "figure": "$49,000"
+    },
+    {
+     "say": "Momentum remains fragile until $62,000 is reclaimed. Follow for updates.",
+     "show": "WATCH $62,000",
+     "figure": "$62,000"
+    }
+   ],
+   "origin": "Michael Pizzino",
+   "source_video": "The Market Is Showing the Signs We've Been Waiting For",
+   "narration": "Bitcoin faces a critical turning point right at $62,000. Clearing this level is necessary to shift short-term momentum bullish. Failure here leaves immediate support exposed at $58,000. Losing $58,000 opens the door to $55,000 and $52,000. Deep correction targets extend all the way down to $49,000. Momentum remains fragile until $62,000 is reclaimed. Follow for updates.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Crucial $62,000 pivot level for Bitcoin right now. Falling below $58,000 risks triggering a slide down toward $49,000.",
+   "hashtags": [
+    "#Bitcoin",
+    "#BTC",
+    "#CryptoPivot",
+    "#TechnicalAnalysis",
+    "#Trading",
+    "#Finance"
+   ]
+  }
+ ],
+ "carousels": {
+  "it": {
+   "topic": "Livelli chiave di mercato e Bitcoin",
+   "caption": "I mercati provano a costruire una base dopo la recente volatilità, ma i livelli di resistenza restano severi. Dall'S&P 500 a Bitcoin, ogni mossa dipenderà dalla tenuta dei supporti chiave. Segui per l'aggiornamento di domani.",
+   "sentiment": "neutral",
+   "ticker": null,
+   "slides": [
+    {
+     "title": "Mercati al bivio: i livelli chiave",
+     "body": "Dall'S&P 500 a quota 7.300 ai pivot di Bitcoin, ecco i numeri che decideranno il trend."
+    },
+    {
+     "title": "S&P 500 punta a 7.300",
+     "body": "Dopo il rimbalzo del 20 novembre, il test di 7.300 punti è cruciale. Sopra apre verso 7.400, sotto 7.125 rischia 6.500."
+    },
+    {
+     "title": "Nasdaq ancora in ritardo",
+     "body": "Il Nasdaq resta sotto la metà del calo di ottobre. Deve superare 28.300 punti, altrimenti la resistenza a 27.300 porterà nuovi minimi."
+    },
+    {
+     "title": "Bitcoin difende i 60.000$",
+     "body": "Il pavimento a 60.000 dollari regge da febbraio. Ma per una vera svolta rialzista serve abbattere con volumi la resistenza a 71.000 dollari."
+    },
+    {
+     "title": "Il pivot di 62.000$",
+     "body": "Nel breve termine 62.000 dollari è il pivot spartiacque. Sotto 58.000 dollari il rischio corre verso 55.000, 52.000 e fino a 49.000 dollari."
+    },
+    {
+     "title": "Dollaro forte frena tutto",
+     "body": "La forza del dollaro sopra quota 103,5 continua a limitare azioni e crypto. Senza un'inversione valutaria i rimbalzi restano fragili."
+    },
+    {
+     "title": "Il verdetto finale",
+     "body": "I rimbalzi cercano conferme sui livelli chiave prima di gridare alla svolta. Segui per l'aggiornamento di domani."
+    }
+   ],
+   "hashtags": [
+    "#SP500",
+    "#Nasdaq",
+    "#Bitcoin",
+    "#Trading",
+    "#Borsa",
+    "#Criptovalute",
+    "#AnalisiTecnica",
+    "#Investimenti",
+    "#Finanza",
+    "#Macro"
+   ]
+  },
+  "en": {
+   "topic": "Key Market and Bitcoin Levels",
+   "caption": "Markets are attempting to build a base after recent capitulation, but key overhead resistance levels remain untested. From the S&P 500 to Bitcoin, the next trend depends entirely on holding critical pivots. Follow for tomorrow's update.",
+   "sentiment": "neutral",
+   "ticker": null,
+   "slides": [
+    {
+     "title": "Markets at a Turning Point: Key Levels",
+     "body": "From S&P 500 at 7,300 to Bitcoin pivots, here are the exact numbers that define the trend."
+    },
+    {
+     "title": "S&P 500 Eyes 7,300",
+     "body": "Rebounding from late November lows, holding 7,300 opens accumulation toward 7,400. A break below 7,125 exposes 6,500."
+    },
+    {
+     "title": "Nasdaq Lags the Rally",
+     "body": "Trading well below its October retracement midpoint, tech must reclaim 28,300. Failing at 27,300 keeps downside risks alive."
+    },
+    {
+     "title": "Bitcoin Defends $60,000",
+     "body": "The $60,000 floor has held since February. However, confirmed bullish expansion requires a decisive volume breakout above $71,000."
+    },
+    {
+     "title": "The $62,000 Bitcoin Pivot",
+     "body": "$62,000 is the critical pivot. Losing $58,000 opens downside risk toward $55,000, $52,000, and potentially $49,000."
+    },
+    {
+     "title": "Dollar Headwinds Persist",
+     "body": "US Dollar strength above 103.5 caps upside across equities and crypto. Base building continues, but currency pressure remains intact."
+    },
+    {
+     "title": "The Final Verdict",
+     "body": "Markets are testing decisive levels before confirming any structural trend reversal. Follow for tomorrow's update."
+    }
+   ],
+   "hashtags": [
+    "#SP500",
+    "#Nasdaq",
+    "#Bitcoin",
+    "#Crypto",
+    "#StockMarket",
+    "#TechnicalAnalysis",
+    "#TradingLevels",
+    "#MacroEconomy",
+    "#Finance",
+    "#Investing"
+   ]
+  }
+ }
+}
