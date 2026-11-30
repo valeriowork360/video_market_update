@@ -1,0 +1,354 @@
+{
+ "market_relevance": 10,
+ "scope": "global",
+ "kind": "personal finance",
+ "summary": "The creators demonstrate how to build diversified core-satellite portfolios using Quantaste and AI prompts. They generate three portfolio versions (Conservative, Base, and Aggressive) with specific constraints on asset allocation, geography, and volatility. The process integrates AI tools like Claude with Quantaste's tracker to automate portfolio creation and risk management. Finally, they compare the volatility profiles of the three portfolios to show how asset selection affects market drawdowns. The video demonstrates how to use the Quantaste AI tool to construct and rebalance multi-asset portfolios across conservative, base, and aggressive profiles. The speaker shows how simulations of past performance are evaluated against different macro regimes, such as stagflation and risk-off extremes. He stresses the importance of assessing portfolio risk in absolute currency values rather than percentages, showing concrete examples with 100k euro portfolios. Finally, he discusses how corporate bond yields and market conditions impact broader equity and fixed income allocation strategies. The speakers analyse portfolio allocation strategies using the Quantaste AI tool, comparing Russell 2000 and Nasdaq 100 metrics. They examine current market rotation towards defensive sectors as risk appetite declines. Three model portfolios (prudente, equilibrato, dinamico) are built using core-satellite allocations. The speakers stress that quantitative methods remove emotional bias from asset management. The creators explain the Core-Satellite asset allocation method, focusing on maintaining a static Core portfolio while rotating the Satellite portion using momentum indicators. They detail how Quantaste's Smart Quant tool evaluates relative and absolute momentum, using time horizons like 3 to 12 months for trend persistence. Practical examples are shown using sector and stock prompts to rank assets by score, macro indicators, and risk factors. Finally, they demonstrate how different weighting strategies - equal weights, inverse volatility, and HRP - affect portfolio construction and risk allocation. The speakers analyze the output of Quantaste's AI portfolio tool, comparing risk-weighted allocation against equal weighting and examining concentration risks. They discuss how AI acts as a collaborative sounding board rather than a magic oracle that makes decisions for the user. The segment dives into rebalancing mechanics, explaining why standard fixed-schedule rebalancing sells volatility into falling markets. Finally, they cover band-based tolerance rules using trend scores (80 to enter, 60 to exit) for managing positions. The creators discuss how AI portfolio tools like Quantaste assist investors in managing core-satellite allocations and rebalancing without selling assets. They review specific prompt responses and instructions for integrating Quantaste with chat tools like Claude and ChatGPT. A community member's critical comment regarding quantitative analysis and predictive value is addressed and debunked. Finally, a Cyber Monday discount on annual plans is announced. The speaker demonstrates how Quantaste's quantitative scoring system evaluates market regimes, momentum, and risk, using NVDA as a concrete example. He explains the statistical backtesting results of dividing the market into five score tiers and rebalancing monthly since 1995. A viewer query about using ChatGPT with Interactive Brokers integration leads to a live walkthrough. Finally, he clarifies that a 7-day free trial is available before annual subscription decisions. The creators announce the final details and instructions for accessing the Quantaste platform via AI tool integrations. They highlight that a 50% discount promotion will expire on December 2nd, warning that subscription prices will increase in 2027 to cover growing infrastructure and data costs. A private community will launch by 2027 to facilitate direct sharing among users and developers. Finally, they thank the audience for participating in the extended session and outline plans for future platform updates.",
+ "digest_it": "Gli autori mostrano come costruire portafogli core-satellite usando Quantaste e l'intelligenza artificiale. Vengono create tre versioni (conservativo, base e aggressivo) definendo regole di allocazione, asset e rischio. L'autore mostra come usare Quantaste per simulare e ribilanciare portafogli core-satellite, analizzando il rischio in euro e la compatibilità con i regimi macroeconomici. Gli autori spiegano come costruire portafogli diversificati usando l'intelligenza artificiale di Quantaste. Analizzano la rotazione verso settori difensivi e illustrano tre modelli con diversi profili di risch",
+ "author_tone": "neutral",
+ "tone_evidence": "The speaker maintains a professional, instructional tone throughout the demonstration without emotional outbursts.",
+ "key_points": [
+  {
+   "point": "Quantaste is not just for finding single opportunities, but for building multi-asset, multi-geo rotating portfolios.",
+   "timestamp": "00:20"
+  },
+  {
+   "point": "Three portfolio examples (Conservative, Base, Aggressive) are created using AI prompts and macro regime rules.",
+   "timestamp": "01:40"
+  },
+  {
+   "point": "Conservative portfolio uses inverse volatility tracking and caps equity exposure while weighting bonds and liquidity heavily.",
+   "timestamp": "03:50"
+  },
+  {
+   "point": "AI integration allows saving custom portfolios directly into Quantaste trackers for ongoing monitoring.",
+   "timestamp": "06:10"
+  },
+  {
+   "point": "Comparison of conservative, base, and aggressive portfolios regarding asset exposure and past performance.",
+   "timestamp": "12:00"
+  },
+  {
+   "point": "Explanation of how to measure drawdown and risk in absolute currency amounts rather than percentages.",
+   "timestamp": "15:30"
+  },
+  {
+   "point": "Demonstration of automated portfolio checking using the Quantaste MCP tool linked with Scalable Capital.",
+   "timestamp": "16:15"
+  },
+  {
+   "point": "Analysis of macro regimes such as extreme Risk-Off and stagflation affecting portfolio rebalancing.",
+   "timestamp": "19:30"
+  }
+ ],
+ "moments": [
+  {
+   "timestamp": "01:50",
+   "topic": "Introduction to AI portfolio prompts",
+   "claim": "AI prompts can be used within Quantaste to generate custom core-satellite portfolios based on macro conditions.",
+   "details": "The speaker explains the prompts used for inverse volatility weighting and asset allocation. These prompts will be made available in the Quantaste education section.",
+   "surprise": "AI can completely automate the creation of diversified multi-asset portfolios following strict investor rules.",
+   "kind": "opinion",
+   "conclusion": "AI integration streamlines portfolio construction for non-experts."
+  },
+  {
+   "timestamp": "03:50",
+   "topic": "Building the Conservative portfolio",
+   "claim": "A conservative core-satellite portfolio targets 8 to 12 positions in UCITS ETFs and liquid assets.",
+   "details": "The prompt restricts the portfolio to low-beta assets, high market capitalization, and low volatility. It allocates 20% to cash and short-term bonds, with specific filters for smart-quant scoring and macro regime alignment.",
+   "surprise": "The conservative portfolio successfully avoids pure equity core holdings in favor of money market instruments and bonds.",
+   "kind": "opinion",
+   "conclusion": "Conservative portfolios prioritize capital protection during market downturns."
+  },
+  {
+   "timestamp": "11:35",
+   "topic": "Comparing portfolio volatility profiles",
+   "claim": "Conservative, base, and aggressive portfolios differ significantly in liquidity, equity exposure, and drawdown protection.",
+   "details": "A comparison table highlights that the conservative portfolio holds 20% in cash and bonds, whereas aggressive portfolios lean heavily into equities and higher volatility assets. Each version is tailored to specific risk tolerances and market regimes.",
+   "surprise": "The conservative model holds one-fifth of its capital in cash and short-term debt instruments to cushion drawdowns.",
+   "kind": "opinion",
+   "conclusion": "Understanding portfolio volatility helps investors align holdings with their risk appetite."
+  },
+  {
+   "timestamp": "12:00",
+   "topic": "Comparing conservative, base, and aggressive portfolios",
+   "claim": "Portfolio profiles vary significantly in liquidity, equity exposure, and historical volatility.",
+   "details": "The conservative portfolio holds 20% in cash equivalents and bonds with zero aggressive asset allocation, while the aggressive profile holds no cash and maximum equity exposure. Performance numbers show aggressive portfolios earning higher returns during bull markets but suffering larger drawdowns during negative periods.",
+   "surprise": "The aggressive portfolio experienced an 8.1% drop in its worst monthly position during backtested simulations.",
+   "kind": "opinion",
+   "conclusion": "Investors must choose a profile that matches their tolerance for absolute currency losses during drawdowns."
+  },
+  {
+   "timestamp": "15:30",
+   "topic": "Evaluating portfolio risk in absolute currency terms",
+   "claim": "Percentage drawdowns should always be converted into exact currency values to be properly understood.",
+   "details": "Using a 100,000 euro portfolio example, an 8.1% drawdown represents a loss of 8,100 euros. The speaker explains that human brains process currency losses much better than abstract percentages, helping investors decide if they can truly stomach a specific portfolio strategy.",
+   "surprise": "An 8.1% drop on a 100k portfolio equals over 8,000 euros lost in cash terms.",
+   "kind": "opinion",
+   "conclusion": "Always translate percentage risk figures into real currency amounts before committing capital."
+  },
+  {
+   "timestamp": "16:15",
+   "topic": "Automated portfolio rebalancing with AI",
+   "claim": "AI tools can evaluate user accounts and suggest rebalancing actions based on current macroeconomic signals.",
+   "details": "The speaker links a 121,604 euro portfolio on Scalable Capital to Quantaste to evaluate current holdings. The tool identifies that the market is in an extreme Risk-Off regime and suggests reducing equity exposure and reallocating capital into short-term treasury bills.",
+   "surprise": "The portfolio currently holds 50.6% in equities despite extreme risk-off macro signals.",
+   "kind": "opinion",
+   "conclusion": "AI can automate complex mathematical calculations for asset allocation, but final decisions remain with the investor."
+  },
+  {
+   "timestamp": "19:30",
+   "topic": "Macro sentiment and corporate bond yields",
+   "claim": "High corporate borrowing costs and economic stagnation signals complicate fixed-income allocation.",
+   "details": "The dashboard indicates a strong risk-off sentiment with VIX indicators rising. Corporations like Oracle and Expedia are issuing corporate bonds yielding over 8%, raising questions about whether companies can successfully monetise and repay such expensive debt.",
+   "surprise": "Some corporate bonds are currently issuing yields higher than 8%.",
+   "kind": "news",
+   "conclusion": "Investors must monitor macro indicators and credit costs closely when adjusting portfolio duration and asset mix."
+  },
+  {
+   "timestamp": "24:16",
+   "topic": "Comparing Russell 2000 and Nasdaq 100",
+   "claim": "Capital is shifting between market indices rather than escaping the equity market entirely.",
+   "details": "Using Quantaste prompts, the speaker compares Russell 2000 (IWM) and Nasdaq 100 (QQQ) over a one-month horizon. IWM scores 75 on Smart Quant while QQQ scores 57, indicating a rotation towards smaller caps or more defensive domestic assets as macroeconomic uncertainties grow.",
+   "surprise": "Russell 2000 outperforms Nasdaq 100 on the Smart Quant metric during this phase.",
+   "kind": "opinion",
+   "ticker": "IWM",
+   "conclusion": "Capital flows within the market rather than exiting."
+  },
+  {
+   "timestamp": "27:10",
+   "topic": "Sector rotation towards defensive assets",
+   "claim": "Market capital is rotating away from technology towards defensive sectors as risk appetite declines.",
+   "details": "The analysis shows money moving into defensive areas like healthcare and consumer staples while risk appetite indicators drop. The speaker notes that small caps are holding up and improving in momentum relative to large tech stocks.",
+   "surprise": "Healthcare ranks as the top sector in the Smart Quant allocation.",
+   "kind": "opinion",
+   "ticker": "QQQ",
+   "conclusion": "Investors should rotate towards defensives when risk appetite drops."
+  },
+  {
+   "timestamp": "29:36",
+   "topic": "Building three risk-profile portfolios",
+   "claim": "Quantaste allows investors to build prudent, balanced, and dynamic portfolios with 8 to 12 positions.",
+   "details": "The speaker demonstrates how to construct three distinct portfolios based on different risk levels using quantitative criteria. Each portfolio balances geographical areas, sectors, and volatility targets derived from systematic analysis.",
+   "surprise": "Portfolios are structured entirely through quantitative rules rather than subjective bias.",
+   "kind": "opinion",
+   "conclusion": "Systematic portfolio building removes emotional decisions."
+  },
+  {
+   "timestamp": "34:04",
+   "topic": "Four decisions of portfolio management",
+   "claim": "Every portfolio rotation requires answering four systematic questions: what to buy, how much, maximum risk, and when to rebalance.",
+   "details": "The speaker breaks down the portfolio management framework into asset allocation, risk management, selection, and rebalancing. He emphasizes that return is a consequence of these four disciplined choices rather than a primary input.",
+   "surprise": "Return is never a direct input in the allocation question.",
+   "kind": "opinion",
+   "conclusion": "Returns follow naturally from strict adherence to the four rules."
+  },
+  {
+   "timestamp": "35:24",
+   "topic": "Core-Satellite strategy breakdown",
+   "claim": "Portfolios use a core-satellite structure with 60-90% in core global ETFs and 10-40% in tactical satellite positions.",
+   "details": "The core allocation provides broad global exposure, while the satellite portion rotates dynamically based on Smart Quant scores. The proportion allocated to each depends on the investor's individual competence and market knowledge.",
+   "surprise": "Satellite size scales directly with the investor's sector expertise.",
+   "kind": "opinion",
+   "conclusion": "Core provides stability while satellite captures tactical opportunities."
+  },
+  {
+   "timestamp": "36:00",
+   "topic": "Core-Satellite strategy",
+   "claim": "The Core portfolio stays static while the Satellite portion rotates dynamically.",
+   "details": "The Core represents 60-90% of the portfolio (e.g., standard world ETFs), while the Satellite takes 10-40% and is actively managed using quantitative signals to capture market momentum.",
+   "surprise": "The core portfolio should never be touched or rotated.",
+   "kind": "opinion",
+   "conclusion": "Strategy decides the core, tactics move the satellite."
+  },
+  {
+   "timestamp": "36:32",
+   "topic": "Momentum concepts",
+   "claim": "Momentum can be evaluated relatively across assets or absolutely against zero.",
+   "details": "Relative momentum checks who performed best over the last 3 to 12 months, whereas absolute momentum (trend following) exits positions if asset returns turn negative.",
+   "surprise": "Short-term momentum (0-1 month) often reverses, while 3-12 month trends persist.",
+   "kind": "opinion",
+   "conclusion": "The relative choice selects assets, while absolute momentum dictates whether to stay inside or exit."
+  },
+  {
+   "timestamp": "37:57",
+   "topic": "Smart Quant multi-factor model",
+   "claim": "Combining multiple pillars in a quantitative model provides a more robust score than single-factor approaches.",
+   "details": "Quantaste integrates macro, seasonality, technical momentum, trend, fundamentals, and risk indicators. Assets like Airbnb are analyzed across these six metrics to generate a comprehensive Smart Quant score.",
+   "surprise": "Models with more pillars are much stronger than single-factor models.",
+   "kind": "opinion",
+   "ticker": "ABNB",
+   "conclusion": "Multi-factor scoring helps filter high-quality investment candidates."
+  },
+  {
+   "timestamp": "39:36",
+   "topic": "Sector momentum ranking prompt",
+   "claim": "Prompts can rank US and European sectors by Smart Quant scores to identify market leaders.",
+   "details": "The creators demonstrate prompting Quantaste to list sectors from strongest to weakest, showing how many constituent stocks trade above the threshold of 80.",
+   "surprise": "Technology sectors in Europe showed surprisingly low median scores compared to other defensive sectors.",
+   "kind": "opinion",
+   "conclusion": "Relative momentum prompts highlight which sectors are driving market rallies."
+  },
+  {
+   "timestamp": "43:02",
+   "topic": "Asset allocation and weighting methods",
+   "claim": "Portfolio construction can be altered using equal weights, inverse volatility, or HRP weighting methods.",
+   "details": "The video shows how changing weighting schemes impacts stock allocations within a 10-position portfolio. Equal weights distribute capital evenly, inverse volatility scales weights based on asset risk, and HRP uses asset correlation groups.",
+   "surprise": "Inverse volatility and Smart Quant weightings adapt allocations dynamically based on asset risk and scores.",
+   "kind": "opinion",
+   "conclusion": "Choosing the right weighting technique tailors the portfolio's risk-return profile."
+  },
+  {
+   "timestamp": "48:00",
+   "topic": "Diversification analysis via AI prompt",
+   "claim": "The AI tool evaluates asset concentration and suggests replacements to improve geographic and sectoral diversification.",
+   "details": "The prompt asks the AI to break down the dynamic portfolio by country, sector, and asset type to identify concentration risks. The model highlights that 30 percent is in the US while another 40 percent is contained within other global ETFs holding US assets.",
+   "surprise": "US exposure is much higher than the direct 30 percent due to underlying holdings in international ETFs.",
+   "kind": "opinion",
+   "conclusion": "The AI suggests substituting certain regional and sector-heavy positions to reduce overlap."
+  },
+  {
+   "timestamp": "51:00",
+   "topic": "Risk-weighted vs equal-weighted portfolios",
+   "claim": "Equilibration based on risk pillars shifts capital away from highly volatile positions and lowers overall portfolio risk.",
+   "details": "By aligning the portfolio with Quantaste's risk indicator instead of equal weights, the risk score of the aggressive satellite portfolio changes. The two most nervous positions drop in weight from 20 to 11 percent, reducing overall portfolio volatility.",
+   "surprise": "Risk-weighted allocation noticeably reduces exposure to the most volatile assets without sacrificing structure.",
+   "kind": "opinion",
+   "conclusion": "The AI is a collaborative tool that structures personal parameters rather than providing a universal answer."
+  },
+  {
+   "timestamp": "55:46",
+   "topic": "Why fixed rebalancing sells volatility",
+   "claim": "Rigid periodic rebalancing buys falling assets and sells rising ones, working against momentum during prolonged drawdowns.",
+   "details": "Rebalancing on a fixed schedule without trend filters forces purchases of declining assets and trims winning positions. This approach functions like selling volatility, which damages performance during extended bear markets or strong trends.",
+   "surprise": "Rigid rebalancing does the exact opposite of trend following by cutting winners and buying losers.",
+   "kind": "opinion",
+   "conclusion": "Rebalancing must incorporate tolerance bands and trend filters rather than strict calendar schedules."
+  },
+  {
+   "timestamp": "58:44",
+   "topic": "Using score thresholds for rebalancing",
+   "claim": "Operational rules using trend scores establish clear entry and exit thresholds for portfolio positions.",
+   "details": "The backtesting and strategy guidelines use a score threshold where entry occurs when a position reaches 80 and exit happens when it drops to 60. This prevents premature reactions and avoids cutting winners too early.",
+   "surprise": "Entries at 80 and exits at 60 provide objective boundaries for trend following.",
+   "kind": "opinion",
+   "conclusion": "Combining quantitative scores with personal risk profiles gives investors structured control over portfolio adjustments."
+  },
+  {
+   "timestamp": "61:10",
+   "topic": "Rebalancing satellite portfolios with cash injections",
+   "claim": "Quantaste evaluates portfolio positions and suggests how to distribute new funds based on trend filters.",
+   "details": "Using portfolio data, the AI filters out weak positions and calculates equal-weight allocations for top performers when new funds arrive, avoiding the need to sell existing assets and incur capital gains taxes.",
+   "surprise": "All current positions met the holding criteria, so cash was distributed across underweight assets.",
+   "kind": "opinion",
+   "conclusion": "Cash injections can efficiently rebalance a portfolio without triggering taxable events."
+  },
+  {
+   "timestamp": "67:08",
+   "topic": "Connecting Quantaste to AI chat tools",
+   "claim": "Users can link Quantaste to Claude, ChatGPT, or Cursor in three simple steps using an API endpoint.",
+   "details": "The integration process requires copying the server link from Quantaste, adding it as a custom connector in the chosen AI tool, and authorizing access through the browser.",
+   "surprise": "Connection takes only a few seconds across multiple popular AI assistants.",
+   "kind": "opinion",
+   "conclusion": "AI assistants can easily query quantitative portfolio data once connected."
+  },
+  {
+   "timestamp": "71:52",
+   "topic": "Addressing AI predictive value critique",
+   "claim": "Quantitative tools provide structural data and rules, not crystal-ball future predictions.",
+   "details": "Responding to a user criticism that quantitative analysis offers no statistical advantage in prediction, the author clarifies that quantitative tools organize data and enforce discipline rather than attempting to forecast the unpredictable future.",
+   "surprise": "The critique misses the point: tools manage risk and rules, not prophecy.",
+   "kind": "opinion",
+   "conclusion": "Quantitative models help investors maintain consistent rules rather than predicting market outcomes."
+  },
+  {
+   "timestamp": "73:40",
+   "topic": "Quantaste dashboard and NVDA backtest analysis",
+   "claim": "Quantitative methods provide the only statistical advantage in financial markets.",
+   "details": "The speaker opens Quantaste to examine NVDA, highlighting the Smart Quant Momentum score. He shows that the asset achieved a +63,1% advantage over the S&P 500 benchmark in active periods, with an average signal duration of 9 months.",
+   "surprise": "NVDA historical signals showed a 11-to-5 win-loss ratio with winning trades averaging over 100% gains.",
+   "kind": "opinion",
+   "ticker": "NVDA",
+   "conclusion": "Only quantitative models based on data can generate reliable long-term trading edges."
+  },
+  {
+   "timestamp": "77:57",
+   "topic": "Connecting Interactive Brokers to ChatGPT and Quantaste",
+   "claim": "Users can link Interactive Brokers portfolios directly to ChatGPT and Quantaste for automated analysis.",
+   "details": "Responding to a user query, the speaker explains that portfolios created on Interactive Brokers can be managed automatically. Users can either export data or prompt ChatGPT using Quantaste tools to pull and monitor positions.",
+   "surprise": "Portfolios can be fully evaluated via AI integration across both mobile apps and web tools.",
+   "kind": "news",
+   "conclusion": "AI integration streamlines portfolio tracking and quantitative scoring for broker accounts."
+  },
+  {
+   "timestamp": "80:39",
+   "topic": "Understanding asset scoring pillars",
+   "claim": "Quantaste scores assets through five proprietary pillars dynamically weighted by market conditions.",
+   "details": "Addressing a viewer question about scoring parameters, the speaker details the five pillars: macro, seasonality, momentum, fundamental, and risk. These generate a relative decile score comparing the asset against its sector and market peers.",
+   "surprise": "NVDA ranks 51st out of 106 competitors in semiconductor equipment, placing right in the middle of its sector.",
+   "kind": "opinion",
+   "ticker": "NVDA",
+   "conclusion": "Relative scoring provides an objective market standing rather than absolute valuation."
+  },
+  {
+   "timestamp": "83:02",
+   "topic": "Free trial availability",
+   "claim": "Users can test the platform with a 7-day free trial before deciding on an annual subscription.",
+   "details": "Answering a question about trial periods, the speaker confirms that a 7-day free trial is available to test the tools and MCP features. If the platform suits the user, they can continue; otherwise, they can cancel without charges.",
+   "surprise": "The trial lasts 7 days with full access to test all platform capabilities.",
+   "kind": "news",
+   "conclusion": "Users have a full week to evaluate the platform risk-free."
+  },
+  {
+   "timestamp": "84:00",
+   "topic": "Platform connection guide",
+   "claim": "Users can easily connect to Quantaste using the instructions and server address provided in the chat.",
+   "details": "The speaker demonstrates how to access the server address and instructions for integrating Quantaste with various AI tools, ensuring a smooth setup process for all participants.",
+   "surprise": "The integration requires only a few steps via the provided server link.",
+   "kind": "opinion",
+   "conclusion": "The setup is straightforward across different systems."
+  },
+  {
+   "timestamp": "85:33",
+   "topic": "Future community launch",
+   "claim": "A private community will be established by 2027 for collaborative portfolio sharing and discussions.",
+   "details": "This community will unite hundreds of users to share portfolios, positions, and questions, creating an interactive environment for mutual growth and feedback.",
+   "surprise": "The community is planned for 2027 to allow deep integration and sharing.",
+   "kind": "opinion",
+   "conclusion": "This will add substantial value for platform members."
+  }
+ ],
+ "tickers": [
+  "NVDA",
+  "BTC-USD",
+  "IWM",
+  "QQQ",
+  "ABNB",
+  "^GSPC"
+ ],
+ "predictions": [
+  "Risk-off indicators will remain elevated in the near term.",
+  "Subscription prices will increase in 2027."
+ ],
+ "catalysts": [
+  "Upcoming quarterly earnings and macroeconomic data releases.",
+  "End of the 50% discount promotion on December 2."
+ ],
+ "rumors": [],
+ "curiosities": [
+  "The speaker mentions launching a new feature in 2027 during the live demonstration.",
+  "The speaker demonstrates how to query an AI tool directly with live portfolio positions.",
+  "The speaker mentions that community members often use Quantaste in ways even the developers hadn't imagined.",
+  "The live stream lasted over an hour and a half, turning into an impromptu course."
+ ],
+ "promo": true,
+ "language": "it",
+ "video_id": "oJMk7Ouadco",
+ "title": "Come costruire un Portafoglio con l'AI di Quantaste: 3 esempi pratici",
+ "author": "Marco Casario EXTRA",
+ "url": "https://www.youtube.com/watch?v=oJMk7Ouadco",
+ "published": "2026-11-30T15:00:34+00:00",
+ "duration_min": 88,
+ "partial": false,
+ "analysed_at": "2026-11-30T23:09:31.777086+00:00",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -646,5 +646,23 @@
   "first_seen": "2026-11-30T04:32:32.075561+00:00",
   "tries": 1,
   "done_at": "2026-11-30T04:32:59.820645+00:00"
+ },
+ "oJMk7Ouadco": {
+  "status": "done",
+  "attempts": 0,
+  "channel": "Marco Casario EXTRA",
+  "title": "Come costruire un Portafoglio con l'AI di Quantaste: 3 esempi pratici",
+  "first_seen": "2026-11-30T23:07:09.937534+00:00",
+  "tries": 1,
+  "done_at": "2026-11-30T23:09:31.777896+00:00"
+ },
+ "Wiet0gRedZw": {
+  "status": "done",
+  "attempts": 0,
+  "channel": "Marco Casario",
+  "title": "A 40/50 anni non è TARDI per investire: evita 3 errori",
+  "first_seen": "2026-11-30T23:09:31.779151+00:00",
+  "tries": 1,
+  "done_at": "2026-11-30T23:09:56.350025+00:00"
  }
 }
