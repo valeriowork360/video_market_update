@@ -1,0 +1,580 @@
+{
+ "it": [
+  {
+   "levels": [],
+   "history": null,
+   "title": "Nvidia batte l'S&P 500 del 63,1%: Trend e Momentum",
+   "hook": "Nvidia +63,1%",
+   "beats": [
+    {
+     "say": "Nvidia batte l'indice S&P 500 del 63,1% nelle fasi di momentum sostenuto.",
+     "show": "Nvidia +63,1%",
+     "figure": "+63,1%"
+    },
+    {
+     "say": "I modelli di trend quantitativo valutano i titoli dei chip rispetto al mercato generale.",
+     "show": "Trend di mercato",
+     "figure": ""
+    },
+    {
+     "say": "I segnali rialzisti hanno mostrato una durata media di 9 mesi con 11 operazioni vincenti su 16.",
+     "show": "Durata 9 mesi",
+     "figure": "9"
+    },
+    {
+     "say": "Nel settore dei semiconduttori Nvidia occupa la posizione 51 su 106 concorrenti analizzati.",
+     "show": "Posizione 51 su 106",
+     "figure": "51"
+    },
+    {
+     "say": "Le regole quantitative filtrano la forza dei trend eliminando ogni componente emotiva. Segui per l'aggiornamento di domani.",
+     "show": "Segui per l'aggiornamento",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Come costruire un Portafoglio con l'AI di Quantaste: 3 esempi pratici",
+   "narration": "Nvidia batte l'indice S&P 500 del 63,1% nelle fasi di momentum sostenuto. I modelli di trend quantitativo valutano i titoli dei chip rispetto al mercato generale. I segnali rialzisti hanno mostrato una durata media di 9 mesi con 11 operazioni vincenti su 16. Nel settore dei semiconduttori Nvidia occupa la posizione 51 su 106 concorrenti analizzati. Le regole quantitative filtrano la forza dei trend eliminando ogni componente emotiva. Segui per l'aggiornamento di domani.",
+   "ticker": "NVDA",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Nvidia registra un extra rendimento del 63,1% rispetto al benchmark S&P 500. Segui per l'aggiornamento di domani.",
+   "hashtags": [
+    "#Nvidia",
+    "#SP500",
+    "#Finanza",
+    "#Azioni",
+    "#Investimenti",
+    "#Borsa"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Russell 2000 a quota 75: la rotazione dal Nasdaq",
+   "hook": "Russell 2000 a 75",
+   "beats": [
+    {
+     "say": "Il Russell 2000 sale a punteggio 75 mentre il Nasdaq 100 scende a quota 57.",
+     "show": "Russell 2000 a 75",
+     "figure": "75"
+    },
+    {
+     "say": "I capitali azionari si spostano tra indici diversi senza uscire dal mercato complessivo.",
+     "show": "Rotazione settoriale",
+     "figure": ""
+    },
+    {
+     "say": "Le piccole imprese statunitensi mostrano una forza relativa superiore alle grandi aziende tecnologiche.",
+     "show": "Forza sulle PMI",
+     "figure": ""
+    },
+    {
+     "say": "I settori difensivi come la salute salgono in cima alle classifiche di rendimento mensile.",
+     "show": "Difensivi in testa",
+     "figure": ""
+    },
+    {
+     "say": "La rotazione del capitale evidenzia nuovi equilibri tra i principali indici di borsa. Segui per l'aggiornamento di domani.",
+     "show": "Segui per l'aggiornamento",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Come costruire un Portafoglio con l'AI di Quantaste: 3 esempi pratici",
+   "narration": "Il Russell 2000 sale a punteggio 75 mentre il Nasdaq 100 scende a quota 57. I capitali azionari si spostano tra indici diversi senza uscire dal mercato complessivo. Le piccole imprese statunitensi mostrano una forza relativa superiore alle grandi aziende tecnologiche. I settori difensivi come la salute salgono in cima alle classifiche di rendimento mensile. La rotazione del capitale evidenzia nuovi equilibri tra i principali indici di borsa. Segui per l'aggiornamento di domani.",
+   "ticker": "IWM",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Il Russell 2000 supera il Nasdaq 100 nei punteggi di momentum con un punteggio di 75. Segui per l'aggiornamento di domani.",
+   "hashtags": [
+    "#Russell2000",
+    "#Nasdaq",
+    "#Borsa",
+    "#Mercati",
+    "#Investimenti",
+    "#Finanza"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "S&P 500 giù dell'8,1%: perdite reali su 100.000 euro",
+   "hook": "Calo dell'8,1%",
+   "beats": [
+    {
+     "say": "Un calo dell'8,1% su un portafoglio da 100.000 euro comporta una perdita di 8.100 euro.",
+     "show": "Calo dell'8,1%",
+     "figure": "-8,1%"
+    },
+    {
+     "say": "Le percentuali astratte nascondono spesso l'impatto finanziario reale delle fasi ribassiste.",
+     "show": "Rischio in contanti",
+     "figure": ""
+    },
+    {
+     "say": "I portafogli prudenti mantengono il 20% in liquidità per ammortizzare i ribassi di borsa.",
+     "show": "20% in liquidità",
+     "figure": "20%"
+    },
+    {
+     "say": "Le strategie azionarie aggressive subiscono le perdite più elevate durante le fasi di avversione al rischio.",
+     "show": "Perdite sui minimi",
+     "figure": ""
+    },
+    {
+     "say": "Calcolare il rischio in valuta reale aiuta a gestire il portafoglio senza panico. Segui per l'aggiornamento di domani.",
+     "show": "Segui per l'aggiornamento",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Come costruire un Portafoglio con l'AI di Quantaste: 3 esempi pratici",
+   "narration": "Un calo dell'8,1% su un portafoglio da 100.000 euro comporta una perdita di 8.100 euro. Le percentuali astratte nascondono spesso l'impatto finanziario reale delle fasi ribassiste. I portafogli prudenti mantengono il 20% in liquidità per ammortizzare i ribassi di borsa. Le strategie azionarie aggressive subiscono le perdite più elevate durante le fasi di avversione al rischio. Calcolare il rischio in valuta reale aiuta a gestire il portafoglio senza panico. Segui per l'aggiornamento di domani.",
+   "ticker": "^GSPC",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Un ribasso dell'8,1% equivale a 8.100 euro persi su un capitale di 100.000 euro. Segui per l'aggiornamento di domani.",
+   "hashtags": [
+    "#SP500",
+    "#Borsa",
+    "#Portafoglio",
+    "#Rischio",
+    "#Investimenti",
+    "#Finanza"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Obbligazioni rese all'8%: VIX in rialzo sulle borse",
+   "hook": "Rendimenti all'8%",
+   "beats": [
+    {
+     "say": "I rendimenti delle obbligazioni societarie toccano l'8% mentre il VIX mostra forte volatilità.",
+     "show": "Rendimenti all'8%",
+     "figure": "8%"
+    },
+    {
+     "say": "I costi di indebitamento delle aziende salgono assieme alle tensioni macroeconomiche generali.",
+     "show": "Costi in aumento",
+     "figure": ""
+    },
+    {
+     "say": "Il rifinanziamento del debito diventa più oneroso per le società in un contesto di avversione al rischio.",
+     "show": "Rischio credito",
+     "figure": ""
+    },
+    {
+     "say": "La pressione sui tassi azionari e obbligazionari impone revisioni sulla durata dei titoli detenuti.",
+     "show": "Pressione sui tassi",
+     "figure": ""
+    },
+    {
+     "say": "Monitorare i tassi sul debito aziendale rivela lo stress profondo dei mercati. Segui per l'aggiornamento di domani.",
+     "show": "Segui per l'aggiornamento",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Come costruire un Portafoglio con l'AI di Quantaste: 3 esempi pratici",
+   "narration": "I rendimenti delle obbligazioni societarie toccano l'8% mentre il VIX mostra forte volatilità. I costi di indebitamento delle aziende salgono assieme alle tensioni macroeconomiche generali. Il rifinanziamento del debito diventa più oneroso per le società in un contesto di avversione al rischio. La pressione sui tassi azionari e obbligazionari impone revisioni sulla durata dei titoli detenuti. Monitorare i tassi sul debito aziendale rivela lo stress profondo dei mercati. Segui per l'aggiornamento di domani.",
+   "ticker": null,
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Rendimenti societari all'8% segnalano crescenti tensioni sul credito con VIX in aumento. Segui per l'aggiornamento di domani.",
+   "hashtags": [
+    "#Obbligazioni",
+    "#VIX",
+    "#Tassi",
+    "#Borsa",
+    "#Mercati",
+    "#Finanza"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Regole di portafoglio: ingresso a 80 e uscita a 60",
+   "hook": "Ingresso 80 Uscita 60",
+   "beats": [
+    {
+     "say": "Soglie con ingresso a quota 80 e uscita a 60 proteggono il capitale dalle fasi ribassiste.",
+     "show": "Ingresso 80 Uscita 60",
+     "figure": "80"
+    },
+    {
+     "say": "Il bilanciamento a date fisse liquida gli asset vincenti e acquista titoli in costante calo.",
+     "show": "Trappola del calendario",
+     "figure": ""
+    },
+    {
+     "say": "I calendari rigidi riducono i profitti sulle tendenze forti aumentando l'esposizione sui ribassi.",
+     "show": "Tagliare i profitti",
+     "figure": ""
+    },
+    {
+     "say": "Le bande di tolleranza numerica stabiliscono una disciplina operativa priva di emotività.",
+     "show": "Bande di trend",
+     "figure": ""
+    },
+    {
+     "say": "I filtri sui trend evitano uscite premature e contengono le perdite di portafoglio. Segui per l'aggiornamento di domani.",
+     "show": "Segui per l'aggiornamento",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Come costruire un Portafoglio con l'AI di Quantaste: 3 esempi pratici",
+   "narration": "Soglie con ingresso a quota 80 e uscita a 60 proteggono il capitale dalle fasi ribassiste. Il bilanciamento a date fisse liquida gli asset vincenti e acquista titoli in costante calo. I calendari rigidi riducono i profitti sulle tendenze forti aumentando l'esposizione sui ribassi. Le bande di tolleranza numerica stabiliscono una disciplina operativa priva di emotività. I filtri sui trend evitano uscite premature e contengono le perdite di portafoglio. Segui per l'aggiornamento di domani.",
+   "ticker": null,
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Le soglie numeriche a 80 in ingresso e 60 in uscita evitano gli errori del bilanciamento fisso. Segui per l'aggiornamento di domani.",
+   "hashtags": [
+    "#Portafoglio",
+    "#Investimenti",
+    "#Finanza",
+    "#Trading",
+    "#Borsa",
+    "#Rischio"
+   ]
+  }
+ ],
+ "en": [
+  {
+   "levels": [],
+   "history": null,
+   "title": "Nvidia Beats S&P 500 by 63.1%: Systematic Momentum",
+   "hook": "Nvidia +63.1%",
+   "beats": [
+    {
+     "say": "Nvidia beat the S&P 500 index by 63.1% in momentum cycles.",
+     "show": "Nvidia +63.1%",
+     "figure": "+63.1%"
+    },
+    {
+     "say": "Systematic trend scores rank semiconductor stocks against peers.",
+     "show": "Trend momentum",
+     "figure": ""
+    },
+    {
+     "say": "Active signals averaged 9 months with a winning trade ratio of 11 to 5.",
+     "show": "9 months active",
+     "figure": "9"
+    },
+    {
+     "say": "Nvidia ranks 51st out of 106 sector peers.",
+     "show": "51 of 106",
+     "figure": "51"
+    },
+    {
+     "say": "Quantitative rules filter trends without emotional bias. Follow for tomorrow's update.",
+     "show": "Follow for update",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Come costruire un Portafoglio con l'AI di Quantaste: 3 esempi pratici",
+   "narration": "Nvidia beat the S&P 500 index by 63.1% in momentum cycles. Systematic trend scores rank semiconductor stocks against peers. Active signals averaged 9 months with a winning trade ratio of 11 to 5. Nvidia ranks 51st out of 106 sector peers. Quantitative rules filter trends without emotional bias. Follow for tomorrow's update.",
+   "ticker": "NVDA",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Nvidia outperforms the S&P 500 benchmark by 63.1% during momentum signals. Follow for tomorrow's update.",
+   "hashtags": [
+    "#Nvidia",
+    "#SP500",
+    "#Stocks",
+    "#Trading",
+    "#Investing",
+    "#Finance"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Russell 2000 Hits Score 75: Capital Rotates from Tech",
+   "hook": "Russell 2000 75",
+   "beats": [
+    {
+     "say": "Russell 2000 reaches score 75 while Nasdaq 100 drops to 57.",
+     "show": "Russell 2000 75",
+     "figure": "75"
+    },
+    {
+     "say": "Capital is shifting across equity sectors rather than leaving the market.",
+     "show": "Sector rotation",
+     "figure": ""
+    },
+    {
+     "say": "Small caps show stronger momentum than mega-cap technology shares this month.",
+     "show": "Small caps lead",
+     "figure": ""
+    },
+    {
+     "say": "Defensive sectors like healthcare now top quantitative momentum rankings.",
+     "show": "Healthcare tops",
+     "figure": ""
+    },
+    {
+     "say": "Market leadership is changing rapidly across major indices. Follow for tomorrow's update.",
+     "show": "Follow for update",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Come costruire un Portafoglio con l'AI di Quantaste: 3 esempi pratici",
+   "narration": "Russell 2000 reaches score 75 while Nasdaq 100 drops to 57. Capital is shifting across equity sectors rather than leaving the market. Small caps show stronger momentum than mega-cap technology shares this month. Defensive sectors like healthcare now top quantitative momentum rankings. Market leadership is changing rapidly across major indices. Follow for tomorrow's update.",
+   "ticker": "IWM",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Russell 2000 reaches a score of 75 as funds move out of tech stocks. Follow for tomorrow's update.",
+   "hashtags": [
+    "#Russell2000",
+    "#Nasdaq",
+    "#Stocks",
+    "#Investing",
+    "#Markets",
+    "#Finance"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "S&P 500 Drops 8.1%: Real Cash Loss on $100,000 Portfolio",
+   "hook": "8.1% Drawdown",
+   "beats": [
+    {
+     "say": "An 8.1% drawdown on a $100,000 portfolio means losing $8,100 in cash.",
+     "show": "8.1% Drawdown",
+     "figure": "-8.1%"
+    },
+    {
+     "say": "Abstract percentages mask the real currency losses incurred during market drops.",
+     "show": "Real cash risk",
+     "figure": ""
+    },
+    {
+     "say": "Conservative allocations hold 20% in cash instruments to cushion severe drawdowns.",
+     "show": "20% Cash cushion",
+     "figure": "20%"
+    },
+    {
+     "say": "Aggressive profiles suffer maximum nominal declines when macro risk sentiment turns negative.",
+     "show": "Nominal risk",
+     "figure": ""
+    },
+    {
+     "say": "Evaluating risk in exact amounts protects capital through tough market cycles. Follow for tomorrow's update.",
+     "show": "Follow for update",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Come costruire un Portafoglio con l'AI di Quantaste: 3 esempi pratici",
+   "narration": "An 8.1% drawdown on a $100,000 portfolio means losing $8,100 in cash. Abstract percentages mask the real currency losses incurred during market drops. Conservative allocations hold 20% in cash instruments to cushion severe drawdowns. Aggressive profiles suffer maximum nominal declines when macro risk sentiment turns negative. Evaluating risk in exact amounts protects capital through tough market cycles. Follow for tomorrow's update.",
+   "ticker": "^GSPC",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "An 8.1% drop translates to $8,100 lost on a $100,000 equity portfolio. Follow for tomorrow's update.",
+   "hashtags": [
+    "#SP500",
+    "#Stocks",
+    "#Portfolio",
+    "#RiskManagement",
+    "#Investing",
+    "#Finance"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Corporate Bonds Yield 8%: VIX Rises as Rates Surge",
+   "hook": "Yields hit 8%",
+   "beats": [
+    {
+     "say": "Corporate bond yields hit 8% as volatility indices surge upward.",
+     "show": "Yields hit 8%",
+     "figure": "8%"
+    },
+    {
+     "say": "Borrowing costs for major corporations are rising alongside broader economic uncertainty.",
+     "show": "Credit costs rise",
+     "figure": ""
+    },
+    {
+     "say": "Companies face higher refinancing barriers while market sentiment shifts toward risk-off.",
+     "show": "Risk-off regime",
+     "figure": ""
+    },
+    {
+     "say": "Credit market pressures directly impact equity valuations and fixed income allocations.",
+     "show": "Equity pressure",
+     "figure": ""
+    },
+    {
+     "say": "Monitoring corporate yield spreads reveals underlying market stress. Follow for tomorrow's update.",
+     "show": "Follow for update",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Come costruire un Portafoglio con l'AI di Quantaste: 3 esempi pratici",
+   "narration": "Corporate bond yields hit 8% as volatility indices surge upward. Borrowing costs for major corporations are rising alongside broader economic uncertainty. Companies face higher refinancing barriers while market sentiment shifts toward risk-off. Credit market pressures directly impact equity valuations and fixed income allocations. Monitoring corporate yield spreads reveals underlying market stress. Follow for tomorrow's update.",
+   "ticker": null,
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Corporate bonds offering over 8% yield signal severe credit stress while VIX climbs. Follow for tomorrow's update.",
+   "hashtags": [
+    "#Bonds",
+    "#VIX",
+    "#InterestRates",
+    "#Markets",
+    "#Investing",
+    "#Finance"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Portfolio Rules: Entry at Score 80 and Exit at 60",
+   "hook": "Entry 80 Exit 60",
+   "beats": [
+    {
+     "say": "Rebalancing at score 80 entry and 60 exit protects portfolio capital.",
+     "show": "Entry 80 Exit 60",
+     "figure": "80"
+    },
+    {
+     "say": "Standard calendar rebalancing forces purchases of falling assets during drawdowns.",
+     "show": "Calendar trap",
+     "figure": ""
+    },
+    {
+     "say": "Fixed schedules trim winning trends and increase exposure to persistent decliners.",
+     "show": "Trimming winners",
+     "figure": ""
+    },
+    {
+     "say": "Quantitative score bands establish objective discipline without emotional trades.",
+     "show": "Trend bands",
+     "figure": ""
+    },
+    {
+     "say": "Trend filters prevent premature exits and control portfolio drawdowns. Follow for tomorrow's update.",
+     "show": "Follow for update",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Come costruire un Portafoglio con l'AI di Quantaste: 3 esempi pratici",
+   "narration": "Rebalancing at score 80 entry and 60 exit protects portfolio capital. Standard calendar rebalancing forces purchases of falling assets during drawdowns. Fixed schedules trim winning trends and increase exposure to persistent decliners. Quantitative score bands establish objective discipline without emotional trades. Trend filters prevent premature exits and control portfolio drawdowns. Follow for tomorrow's update.",
+   "ticker": null,
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Score thresholds of 80 for entry and 60 for exit prevent fixed-calendar rebalancing errors. Follow for tomorrow's update.",
+   "hashtags": [
+    "#Portfolio",
+    "#Trading",
+    "#Investing",
+    "#RiskManagement",
+    "#Stocks",
+    "#Finance"
+   ]
+  }
+ ],
+ "carousels": {
+  "it": {
+   "topic": "Strategie di portafoglio con l'AI",
+   "caption": "Costruire e ribilanciare un portafoglio richiede regole quantitative rigide per eliminare le decisioni emotive. Segui per l'aggiornamento di domani.",
+   "sentiment": "neutral",
+   "ticker": "^GSPC",
+   "slides": [
+    {
+     "title": "Regole di portafoglio con l'AI",
+     "body": "Le strategie quantitative gestiscono rotazioni di mercato, limiti di volatilità e bilanciamento del rischio senza emotività."
+    },
+    {
+     "title": "Russell 2000 a quota 75",
+     "body": "I capitali ruotano verso le PMI statunitensi con punteggio 75 contro il 57 registrato dal Nasdaq 100."
+    },
+    {
+     "title": "Nvidia batte l'S&P 500",
+     "body": "L'analisi di momentum genera un rendimento extra del +63,1% rispetto all'S&P 500 con segnali medi di 9 mesi."
+    },
+    {
+     "title": "8,1% di perdita in contanti",
+     "body": "Un ribasso dell'8,1% su un portafoglio da 100.000 euro equivale a 8.100 euro di perdita reale in contanti."
+    },
+    {
+     "title": "Core e Satellite diviso",
+     "body": "I portafogli mantengono il 60% fino al 90% in asset stabili e ruotano la parte satellite sui trend di breve termine."
+    },
+    {
+     "title": "Ingresso 80 e Uscita 60",
+     "body": "Il bilanciamento dinamico USA soglie a 80 per gli ingressi e 60 per le uscite per evitare trappole temporali."
+    },
+    {
+     "title": "Controllo sistematico del rischio",
+     "body": "La disciplina quantitativa elimina le decisioni emotive durante le fasi di instabilità. Segui per l'aggiornamento di domani."
+    }
+   ],
+   "hashtags": [
+    "#Portafoglio",
+    "#Investimenti",
+    "#Borsa",
+    "#Finanza",
+    "#SP500",
+    "#Nasdaq",
+    "#Russell2000",
+    "#Rischio"
+   ]
+  },
+  "en": {
+   "topic": "AI Portfolio Allocation Rules Revealed",
+   "caption": "Systematic core-satellite strategies remove emotional decisions through strict quantitative risk rules. Follow for tomorrow's update.",
+   "sentiment": "neutral",
+   "ticker": "^GSPC",
+   "slides": [
+    {
+     "title": "AI Portfolio Allocation Rules Revealed",
+     "body": "Systematic multi-asset strategies balance market rotation, volatility limits, and risk-weighted rebalancing without emotional bias."
+    },
+    {
+     "title": "Russell 2000 at Score 75",
+     "body": "Capital rotates toward small caps with a score of 75 compared to Nasdaq 100 at 57."
+    },
+    {
+     "title": "Nvidia Beats S&P 500",
+     "body": "Momentum tracking delivers +63.1% relative performance over S&P 500 across 9-month average signal cycles."
+    },
+    {
+     "title": "8.1% Drawdown in Cash",
+     "body": "An 8.1% drawdown on a $100,000 portfolio translates to an $8,100 actual cash decline."
+    },
+    {
+     "title": "Core vs Satellite Split",
+     "body": "Portfolios maintain 60% to 90% in static core assets while active satellite positions rotate on trend signals."
+    },
+    {
+     "title": "Entry 80 Exit 60 Rules",
+     "body": "Dynamic rebalancing uses trend scores between 80 for entry and 60 for exit to avoid calendar traps."
+    },
+    {
+     "title": "Systematic Risk Control Rules",
+     "body": "Quantitative discipline eliminates emotional decisions during market shifts. Follow for tomorrow's update."
+    }
+   ],
+   "hashtags": [
+    "#Portfolio",
+    "#Investing",
+    "#Stocks",
+    "#Markets",
+    "#SP500",
+    "#Nasdaq",
+    "#Russell2000",
+    "#Finance"
+   ]
+  }
+ }
+}
