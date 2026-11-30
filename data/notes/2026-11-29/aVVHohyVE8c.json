@@ -1,0 +1,346 @@
+{
+ "market_relevance": 10,
+ "scope": "global",
+ "kind": "market update",
+ "summary": "L'analista Jason Pizzino esamina i recenti segnali di capitolazione su mercati azionari, criptovalute e metalli preziosi, valutando i livelli tecnici chiave per determinare se siano stati raggiunti i fondi di mercato. Vengono analizzati i grafici a breve e lungo termine di S&P 500, Nasdaq, semiconduttori, dollaro statunitense, oro, argento e Bitcoin, evidenziando come i cicli storici ed economici suggeriscano cautela. Nonostante i recenti rimbalzi dai livelli di paura estrema, l'autore raccomanda di proteggere il capitale e di attendere conferme sui volumi anziché tentare di anticipare i minimi. Vengono inoltre discusse le performance storiche a lungo termine che mostrano come i titoli azionari tendano a sovraperformare i metalli preziosi nel corso dei decenni.",
+ "digest_it": "Jason Pizzino analizza i recenti segnali di capitolazione e i livelli tecnici per S&P 500, Nasdaq, semiconduttori, oro, argento e Bitcoin. Vengono esaminati i cicli economici e la psicologia del mercato in un contesto di paura estrema, evidenziando importanti zone di supporto. L'autore invita alla cautela, consigliando di attendere conferme dai volumi e dai prezzi prima di effettuare nuovi investimenti.",
+ "author_tone": "cautious",
+ "tone_evidence": "He expresses uncertainty about whether the recent bounce signals a complete market reset or part of a broader topping structure, emphasizing capital preservation and waiting for confirmation.",
+ "key_points": [
+  {
+   "point": "S&P 500 futures tested the 7,600 midpoint level after a 5% drop on November 6 and need to hold above 7,400 to confirm strength.",
+   "timestamp": "01:20"
+  },
+  {
+   "point": "Nasdaq futures need to close above the late July low of 27,200 to validate the current bounce.",
+   "timestamp": "09:44"
+  },
+  {
+   "point": "Semiconductor index closed three consecutive red weeks, reaching the 50% retracement level at 134.07 dollars.",
+   "timestamp": "13:40"
+  },
+  {
+   "point": "The S&P 500 mid-term year pattern indicates Q4 usually brings a rally, though starting from a weak low makes new all-time highs more challenging.",
+   "timestamp": "14:27"
+  },
+  {
+   "point": "Gold futures suffered a 39% correction over 10 months from all-time highs, approaching previous support near 3900 to 4000 dollars.",
+   "timestamp": "19:07"
+  },
+  {
+   "point": "Silver futures experienced a severe 70% correction over 10 months, testing prior resistance turned potential support around 48 to 49 dollars.",
+   "timestamp": "23:45"
+  },
+  {
+   "point": "Over one hundred years of history, the stock market has consistently outperformed gold and silver.",
+   "timestamp": "26:55"
+  },
+  {
+   "point": "Bitcoin is experiencing one of its worst November months on record, down about 23 percent, and needs to close above 63,000 to resume its accumulation phase.",
+   "timestamp": "28:15"
+  }
+ ],
+ "moments": [
+  {
+   "timestamp": "01:20",
+   "topic": "S&P 500 futures technical review",
+   "claim": "S&P 500 futures experienced a major rejection on November 6 before attempting a bounce from local lows.",
+   "details": "Following a 5% drop on November 6, the price attempted to hold the midpoint level at 7,600 across November 11 and 12 on weak volume. The recent capitulation low formed a higher low, and the price closed back above the June low of 7,230 on Friday.",
+   "surprise": "A 5% drop occurred in a single day on November 6 before the subsequent bounce attempt.",
+   "kind": "setup",
+   "ticker": "ES=F",
+   "scenario": "If the S&P 500 stays above 7,400, it confirms strength and targets a retest of highs around 7,800 to 7,900 points.",
+   "conclusion": "The price action shows signs of capitulation followed by a reversal, but confirmation requires sustaining levels above 7,400.",
+   "levels": [
+    {
+     "value": 7600.0,
+     "label": "support"
+    },
+    {
+     "value": 7400.0,
+     "label": "target"
+    },
+    {
+     "value": 7230.0,
+     "label": "low"
+    },
+    {
+     "value": 7800.0,
+     "label": "high"
+    }
+   ]
+  },
+  {
+   "timestamp": "05:22",
+   "topic": "S&P 500 historical context",
+   "claim": "Long-term charts show similarities between current market action and previous multi-year topping processes.",
+   "details": "Comparing current movements to past multi-year bull markets indicates that extreme fear and subsequent sentiment resets can precede prolonged topping structures. The analyst notes that similar patterns appeared ahead of major market peaks in previous cycles.",
+   "surprise": "Long-term market tops can take many months to fully unfold after initial weakness in leading sectors.",
+   "kind": "history",
+   "ticker": "^GSPC",
+   "conclusion": "Long-term outlook suggests patience as topping processes across leading sectors can take extended periods.",
+   "history": {
+    "symbol": "^GSPC",
+    "start": "2018-01",
+    "end": "2020-03",
+    "story": "Markets experienced broader topping phases leading up to significant macro events like the 2020 drop.",
+    "parallel": "Current market weakness mirrors the early warning signs seen before past macro corrections."
+   }
+  },
+  {
+   "timestamp": "06:00",
+   "topic": "S&P 500 Fear and Greed index",
+   "claim": "Fear and Greed index reached extreme fear levels on November 24 before bouncing.",
+   "details": "The sentiment indicator dropped sharply into extreme fear around November 24, subsequently recovering over the following three trading sessions. This sentiment reset aligns with the price action observed on the S&P 500 price chart.",
+   "surprise": "Sentiment plunged directly into extreme fear before quickly rebounding alongside index prices.",
+   "kind": "news",
+   "ticker": "^GSPC",
+   "conclusion": "Sentiment indicators support the view that a short-term washout and reset has taken place."
+  },
+  {
+   "timestamp": "06:31",
+   "topic": "Nasdaq 100 futures analysis",
+   "claim": "Nasdaq futures closed the week above prior all-time highs despite recent volatility.",
+   "details": "Nasdaq futures showed resilience by closing above prior all-time high levels, although breaking back under previous highs indicates underlying weakness compared to past cycles like 2022 when prior cycle highs held firm during corrections.",
+   "surprise": "Recent weekly closes dropped below previous all-time highs unlike the strong defense seen in 2022.",
+   "kind": "setup",
+   "ticker": "^NDX",
+   "scenario": "If Nasdaq continues its bounce, it needs to close above the late July low of 27,200 and test the 50% Fibonacci level at 28,300 before targeting 29,200.",
+   "conclusion": "Technology indices show relative weakness compared to previous major pullbacks, requiring higher closes to restore bullish structure.",
+   "levels": [
+    {
+     "value": 27200.0,
+     "label": "low"
+    },
+    {
+     "value": 28300.0,
+     "label": "resistance"
+    },
+    {
+     "value": 29200.0,
+     "label": "target"
+    }
+   ]
+  },
+  {
+   "timestamp": "13:12",
+   "topic": "Semiconductor sector weekly close analysis",
+   "claim": "Semiconductors finished three consecutive down weeks, closing right on the 50% retracement level.",
+   "details": "The SOXX index dropped for three straight weeks with significant volume, landing exactly on the 50% Fibonacci level at 134.07 dollars compared to the 134.07 peak. Pizzino views this capitulation into the low as a potential setup for a bounce towards previous highs if support holds.",
+   "surprise": "The weekly close landed precisely on the 50% retracement level.",
+   "kind": "setup",
+   "ticker": "SOXX",
+   "scenario": "If support at 134.00 holds, expect a bounce to test previous highs; if it fails, further downside is likely.",
+   "conclusion": "Semiconductors need to reclaim previous lows to resume a stronger bullish position.",
+   "levels": [
+    {
+     "value": 134.04,
+     "label": "support"
+    },
+    {
+     "value": 134.07,
+     "label": "support"
+    }
+   ]
+  },
+  {
+   "timestamp": "14:25",
+   "topic": "S&P 500 mid-term year cycle outlook",
+   "claim": "Mid-term election year cycles suggest a Q4 rally, though coming from a weak low makes reaching new highs difficult.",
+   "details": "Pizzino reviews historical S&P 500 mid-term year curves from 1926 to 2026. He notes that Q4 typically features a rally, but because the market started from a weak position following recent pullbacks, achieving a new all-time high this quarter is a tough challenge.",
+   "surprise": "The current weak start to Q4 deviates from typical seasonal strength.",
+   "kind": "opinion",
+   "ticker": "^GSPC",
+   "scenario": "A local low could trigger a move higher, but testing new all-time highs in this quarter remains difficult.",
+   "conclusion": "The market is following familiar mid-term cycle shapes, but starting from a low point limits upside potential for Q4."
+  },
+  {
+   "timestamp": "16:10",
+   "topic": "US Dollar index and currency relationships",
+   "claim": "The US dollar index is rallying towards key resistance while major currencies like the euro and pound show relative weakness.",
+   "details": "The DXY index rallied from January lows, approaching the 50% retracement level of the prior decline at 105. Meanwhile, the euro and British pound have exhibited weaker performance, which naturally pushes the US dollar higher. Pizzino notes that a reversal in the dollar index could trigger a bounce in commodities.",
+   "surprise": "The dollar rally occurred despite declining volume.",
+   "kind": "setup",
+   "ticker": "DX-Y.NYB",
+   "scenario": "If DXY shows weakness at 105, expect a pullback and a corresponding bounce in gold and silver.",
+   "conclusion": "Monitoring the dollar index is essential before committing to long-term positions in precious metals.",
+   "levels": [
+    {
+     "value": 104.0,
+     "label": "resistance"
+    },
+    {
+     "value": 105.0,
+     "label": "resistance"
+    }
+   ]
+  },
+  {
+   "timestamp": "18:42",
+   "topic": "Gold futures correction and support levels",
+   "claim": "Gold futures experienced a 39% correction over 10 months, testing key support between 3900 and 4500 dollars.",
+   "details": "Gold futures dropped for 10 months, recording a 39% decline from all-time highs - the worst crash in over 50 years for the asset in such a short timeframe. Pizzino identifies previous support around 3900 to 4000 dollars and the 50% retracement level at 4500 dollars as critical areas to watch for a potential bounce.",
+   "surprise": "A 39% drop over 10 months is the worst correction for gold in over 50 years.",
+   "kind": "setup",
+   "ticker": "GC=F",
+   "scenario": "If gold holds near 3900-4000, it can attempt a rally towards the 50% level at 4500; losing these levels invalidates the setup.",
+   "conclusion": "Protecting capital and waiting for confirmed signals is safer than buying every dip during steep corrections.",
+   "levels": [
+    {
+     "value": 3900.0,
+     "label": "support"
+    },
+    {
+     "value": 4000.0,
+     "label": "support"
+    },
+    {
+     "value": 4500.0,
+     "label": "resistance"
+    }
+   ],
+   "history": {
+    "symbol": "GC=F",
+    "start": "2024-01",
+    "end": "2024-11",
+    "story": "Dropped for 10 months by 39% from all-time highs.",
+    "parallel": "Comparing this rapid decline to historical pullbacks highlights the need for capital preservation."
+   }
+  },
+  {
+   "timestamp": "23:37",
+   "topic": "Silver futures correction and resistance",
+   "claim": "Silver futures saw a 70% correction over 10 months, reaching key previous resistance turned potential support.",
+   "details": "Silver recorded the worst correction in its timeframe, dropping nearly 70% over 10 months. It has now returned to test previous resistance levels which may act as support. Pizzino warns investors against emotional buying during steep declines and advises waiting for volume confirmation.",
+   "surprise": "Silver suffered a massive 70% drawdown over 10 months.",
+   "kind": "setup",
+   "ticker": "SI=F",
+   "scenario": "If silver establishes support at current levels with rising volume, a recovery rally can begin.",
+   "conclusion": "Wait for clear reversal signals and volume confirmation before taking new positions in silver.",
+   "levels": [
+    {
+     "value": 30.0,
+     "label": "support"
+    }
+   ],
+   "history": {
+    "symbol": "SI=F",
+    "start": "2024-01",
+    "end": "2024-11",
+    "story": "Fell 70% over 10 months from highs.",
+    "parallel": "Similar to gold, silver requires volume confirmation before entering long positions."
+   }
+  },
+  {
+   "timestamp": "24:00",
+   "topic": "Silver futures chart and support levels",
+   "claim": "Silver is approaching historical support zones that could offer trading opportunities.",
+   "details": "Pizzino examines silver futures on a weekly chart, noting a potential bounce towards 48 dollars, which matches previous support levels and all-time highs from 2011 and 1980. He mentions a downside support test around 49 dollars before looking at resistance at 55 and 71 dollars.",
+   "surprise": "Silver historical highs match across decades in the 48 to 49 dollar range.",
+   "kind": "setup",
+   "ticker": "SI=F",
+   "scenario": "If silver bounces from current levels, it could retest 48 to 49 dollars, then potentially target 55 and 71 dollars.",
+   "conclusion": "Silver has significant room to move up if it establishes a proper cycle low.",
+   "levels": [
+    {
+     "value": 48.0,
+     "label": "support"
+    },
+    {
+     "value": 49.0,
+     "label": "support"
+    },
+    {
+     "value": 55.0,
+     "label": "resistance"
+    },
+    {
+     "value": 71.0,
+     "label": "resistance"
+    }
+   ]
+  },
+  {
+   "timestamp": "26:47",
+   "topic": "Gold and silver ratios against S&P 500",
+   "claim": "Long-term data shows that the stock market outperforms gold and silver over a century.",
+   "details": "Using historical ratio charts, Pizzino demonstrates that gold and silver bleed against the S&P 500 over long horizons, with only short periods of precious metal dominance. For silver against the S&P 500, he points out that recent price action is back near the consolidation zone seen in 2022 before the breakout.",
+   "surprise": "Equities have outperformed precious metals over a span of one hundred years.",
+   "kind": "history",
+   "ticker": "^GSPC",
+   "scenario": "Silver relative to SPX should find a bounce near previous consolidation levels from 2022 before facing resistance.",
+   "conclusion": "Precious metals experience temporary outperformance phases, but equities win over decades.",
+   "history": {
+    "symbol": "^GSPC",
+    "start": "1920-01",
+    "end": "2024-11",
+    "story": "Gold and silver showed short-term periods of dominance followed by multi-year declines relative to the S&P 500.",
+    "parallel": "Current silver relative weakness mirrors past cyclical lows before potential multi-month bounces."
+   }
+  },
+  {
+   "timestamp": "28:06",
+   "topic": "Bitcoin monthly performance and key levels",
+   "claim": "Bitcoin is recording one of its worst November months and requires a close above 63,000 dollars.",
+   "details": "Bitcoin sits around 59,000 dollars, marking a 23 percent drop for November. Pizzino analyzes daily and weekly charts, noting that a 50 percent retracement of the all-time high sits at 63,000 dollars, which is the key level needed to reclaim for a bullish continuation.",
+   "surprise": "November is shaping up to be one of the worst historical months for bitcoin.",
+   "kind": "setup",
+   "ticker": "BTC-USD",
+   "scenario": "Bitcoin needs to close above 59,000 and ideally surpass 63,000 dollars to invalidate further downside risk and target 71,000 to 75,000 dollars.",
+   "conclusion": "Pizzino waits for confirmed closes above key moving averages rather than trying to bottom-fish.",
+   "levels": [
+    {
+     "value": 59000.0,
+     "label": "support"
+    },
+    {
+     "value": 63000.0,
+     "label": "resistance"
+    },
+    {
+     "value": 71000.0,
+     "label": "target"
+    },
+    {
+     "value": 75000.0,
+     "label": "target"
+    }
+   ]
+  }
+ ],
+ "tickers": [
+  "ES=F",
+  "^GSPC",
+  "^NDX",
+  "SOXX",
+  "DX-Y.NYB",
+  "GC=F",
+  "SI=F",
+  "BTC-USD"
+ ],
+ "predictions": [
+  "S&P 500 to retest 7,800 to 7,900 points if it holds above 7,400",
+  "Nasdaq to test 28,300 and 29,200 resistance levels upon continuing its bounce",
+  "Gold futures to test support around 3900 to 4000 dollars before any sustained bounce.",
+  "US dollar index to encounter resistance around 105 leading to potential weakness.",
+  "S&P 500 to face challenges reaching new all-time highs in Q4 due to a weak starting low.",
+  "Silver could bounce toward 48 to 49 dollars as a retest of previous support.",
+  "Bitcoin needs to close above 63,000 dollars to start an accumulation phase toward 71,000 and 75,000 dollars."
+ ],
+ "catalysts": [],
+ "rumors": [],
+ "curiosities": [
+  "The 39% correction in gold futures is noted as the worst crash in over 50 years for the asset in such a short period."
+ ],
+ "promo": true,
+ "language": "en",
+ "video_id": "aVVHohyVE8c",
+ "title": "Capitulation Warning for Stocks, Gold, Silver and Bitcoin",
+ "author": "Jason Pizzino",
+ "url": "https://www.youtube.com/watch?v=aVVHohyVE8c",
+ "published": "2026-11-29T23:01:47+00:00",
+ "duration_min": 31,
+ "partial": false,
+ "analysed_at": "2026-11-30T01:06:59.290872+00:00",
+ "model": "gemini-3.5-flash-lite"
+}
