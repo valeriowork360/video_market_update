@@ -1,0 +1,778 @@
+{
+ "it": [
+  {
+   "levels": [],
+   "history": {
+    "symbol": "^GSPC",
+    "start": "2008-11",
+    "end": "2008-11"
+   },
+   "title": "S&P 500 -3,1%: Il peggior novembre dal 2008",
+   "hook": "S&P 500 -3,1%",
+   "beats": [
+    {
+     "say": "S&P 500 ha chiuso il peggior novembre dal 2008.",
+     "show": "S&P 500 -3,1%",
+     "figure": "-3,1%"
+    },
+    {
+     "say": "L'indice S&P 500 ha perso il 3,1% in un singolo mese.",
+     "show": "Novembre rosso",
+     "figure": "-3,1%"
+    },
+    {
+     "say": "Nel novembre 2008 il calo fu del 7,5% durante la grande crisi finanziaria.",
+     "show": "Crisi 2008",
+     "figure": "-7,5%"
+    },
+    {
+     "say": "Nel 2000 il crollo di novembre toccò l'8% dopo mesi di ribassi.",
+     "show": "Crollo 2000",
+     "figure": "-8%"
+    },
+    {
+     "say": "I mercati mostrano vulnerabilità profonda senza segnali di inversione.",
+     "show": "Fase critica",
+     "figure": ""
+    },
+    {
+     "say": "Segui per l'aggiornamento di domani.",
+     "show": "Segui 360",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Nasdaq & S&P 500 Worst November Since 2008: Dec 9 Trap",
+   "narration": "S&P 500 ha chiuso il peggior novembre dal 2008. L'indice S&P 500 ha perso il 3,1% in un singolo mese. Nel novembre 2008 il calo fu del 7,5% durante la grande crisi finanziaria. Nel 2000 il crollo di novembre toccò l'8% dopo mesi di ribassi. I mercati mostrano vulnerabilità profonda senza segnali di inversione. Segui per l'aggiornamento di domani.",
+   "ticker": "^GSPC",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "L'S&P 500 chiude il peggior novembre dal 2008. Ecco l'analisi dei precedenti storici.",
+   "hashtags": [
+    "#SP500",
+    "#Nasdaq",
+    "#Borsa",
+    "#Mercati",
+    "#Finanza",
+    "#Economia"
+   ]
+  },
+  {
+   "levels": [
+    7400.0
+   ],
+   "history": null,
+   "title": "Nasdaq +9%: Rimbalzo sui minimi a quota 7.400",
+   "hook": "Nasdaq +9%",
+   "beats": [
+    {
+     "say": "Nasdaq e S&P 500 rimbalzano del 9% dai minimi.",
+     "show": "Nasdaq +9%",
+     "figure": "+9%"
+    },
+    {
+     "say": "I futures del Nasdaq sono saliti del 9% e l'S&P 500 del 7%.",
+     "show": "S&P 500 +7%",
+     "figure": "+7%"
+    },
+    {
+     "say": "Questo rialzo veloce è una copertura dello scoperto, non un nuovo bull market.",
+     "show": "Short squeeze",
+     "figure": ""
+    },
+    {
+     "say": "Il prezzo testa la media a 200 giorni e la resistenza a 7.400 punti.",
+     "show": "Resistenza 7.400",
+     "figure": "7.400"
+    },
+    {
+     "say": "Senza un superamento stabile di 7.400 punti il trend resta negativo.",
+     "show": "Test chiave",
+     "figure": "7.400"
+    },
+    {
+     "say": "Segui per l'aggiornamento di domani.",
+     "show": "Segui 360",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Nasdaq & S&P 500 Worst November Since 2008: Dec 9 Trap",
+   "narration": "Nasdaq e S&P 500 rimbalzano del 9% dai minimi. I futures del Nasdaq sono saliti del 9% e l'S&P 500 del 7%. Questo rialzo veloce è una copertura dello scoperto, non un nuovo bull market. Il prezzo testa la media a 200 giorni e la resistenza a 7.400 punti. Senza un superamento stabile di 7.400 punti il trend resta negativo. Segui per l'aggiornamento di domani.",
+   "ticker": "ES=F",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "I futures indici rimbalzano del 9% dai minimi e testano la resistenza a 7.400 punti.",
+   "hashtags": [
+    "#Nasdaq",
+    "#SP500",
+    "#Borsa",
+    "#Trading",
+    "#Mercati",
+    "#Finanza"
+   ]
+  },
+  {
+   "levels": [
+    4800.0,
+    43.0,
+    49.0,
+    56.0
+   ],
+   "history": {
+    "symbol": "GC=F",
+    "start": "2024-08",
+    "end": "2024-11"
+   },
+   "title": "Gold a 4.800 $: I livelli chiave di oro e argento",
+   "hook": "Gold 4.800 $",
+   "beats": [
+    {
+     "say": "Gold punta alla resistenza chiave di 4.800 dollari.",
+     "show": "Gold 4.800 $",
+     "figure": "4.800 $"
+    },
+    {
+     "say": "I futures sull'oro tentano il recupero verso il ritracciamento a 4.800 dollari.",
+     "show": "Oro a 4.800 $",
+     "figure": "4.800 $"
+    },
+    {
+     "say": "I volumi del rimbalzo restano bassi, proprio come nella correzione di agosto.",
+     "show": "Volumi bassi",
+     "figure": ""
+    },
+    {
+     "say": "Silver mantiene il supporto a 43 dollari ma affronta ostacoli tra 49 e 56 dollari.",
+     "show": "Silver 43 $",
+     "figure": "43 $"
+    },
+    {
+     "say": "Solo con volumi in aumento sopra 49 dollari il trend tornerà rialzista.",
+     "show": "Ostacolo 49 $",
+     "figure": "49 $"
+    },
+    {
+     "say": "Segui per l'aggiornamento di domani.",
+     "show": "Segui 360",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Nasdaq & S&P 500 Worst November Since 2008: Dec 9 Trap",
+   "narration": "Gold punta alla resistenza chiave di 4.800 dollari. I futures sull'oro tentano il recupero verso il ritracciamento a 4.800 dollari. I volumi del rimbalzo restano bassi, proprio come nella correzione di agosto. Silver mantiene il supporto a 43 dollari ma affronta ostacoli tra 49 e 56 dollari. Solo con volumi in aumento sopra 49 dollari il trend tornerà rialzista. Segui per l'aggiornamento di domani.",
+   "ticker": "GC=F",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Oro e argento affrontano resistenze chiave con volumi contenuti. Ecco i livelli.",
+   "hashtags": [
+    "#Oro",
+    "#Argento",
+    "#MateriePrime",
+    "#Borsa",
+    "#Mercati",
+    "#Investimenti"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "^GSPC",
+    "start": "1933-03",
+    "end": "2008-10"
+   },
+   "title": "S&P 500 +16,6%: La trappola dei rimbalzi in bear market",
+   "hook": "S&P 500 +16,6%",
+   "beats": [
+    {
+     "say": "S&P 500 registra il 90% dei max rialzi in bear market.",
+     "show": "S&P 500 +16,6%",
+     "figure": "90%"
+    },
+    {
+     "say": "Nove dei dieci maggiori rialzi giornalieri della storia sono avvenuti in fasi recessive.",
+     "show": "Rimbalzi record",
+     "figure": "90%"
+    },
+    {
+     "say": "Nel 1933 l'indice salì del 16,6% in un giorno, e nell'ottobre 2008 del 11,5%.",
+     "show": "Ottobre 2008 +11,5%",
+     "figure": "+11,5%"
+    },
+    {
+     "say": "Tra ottobre 2007 e ottobre 2008 l'S&P 500 perse il 44% in 12 mesi.",
+     "show": "S&P 500 -44%",
+     "figure": "-44%"
+    },
+    {
+     "say": "Le forti fiammate giornaliere riflettono estrema volatilità, non stabilità di mercato.",
+     "show": "Trappola toro",
+     "figure": ""
+    },
+    {
+     "say": "Segui per l'aggiornamento di domani.",
+     "show": "Segui 360",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Nasdaq & S&P 500 Worst November Since 2008: Dec 9 Trap",
+   "narration": "S&P 500 registra il 90% dei max rialzi in bear market. Nove dei dieci maggiori rialzi giornalieri della storia sono avvenuti in fasi recessive. Nel 1933 l'indice salì del 16,6% in un giorno, e nell'ottobre 2008 del 11,5%. Tra ottobre 2007 e ottobre 2008 l'S&P 500 perse il 44% in 12 mesi. Le forti fiammate giornaliere riflettono estrema volatilità, non stabilità di mercato. Segui per l'aggiornamento di domani.",
+   "ticker": "^GSPC",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Il 90% dei più grandi rialzi giornalieri della borsa è avvenuto durante fasi ribassiste.",
+   "hashtags": [
+    "#SP500",
+    "#Borsa",
+    "#Economia",
+    "#Mercati",
+    "#Trading",
+    "#Finanza"
+   ]
+  },
+  {
+   "levels": [
+    56.0
+   ],
+   "history": null,
+   "title": "Nvidia e Chip AI: Rottura della media mobile a 200 giorni",
+   "hook": "Nvidia 200 MA",
+   "beats": [
+    {
+     "say": "Nvidia e i chip AI rompono la media a 200 giorni.",
+     "show": "Nvidia 200 MA",
+     "figure": ""
+    },
+    {
+     "say": "L'ETF sul settore dell'intelligenza artificiale scambia sotto la media mobile a 200 giorni.",
+     "show": "AI ETF sotto 200 MA",
+     "figure": ""
+    },
+    {
+     "say": "L'indice dei semiconduttori ha violato i minimi precedenti disegnando massimi decrescenti.",
+     "show": "SOXX sotto i minimi",
+     "figure": ""
+    },
+    {
+     "say": "Il supporto tecnico dell'intero settore AI mostra una struttura di distribuzione.",
+     "show": "Struttura debole",
+     "figure": ""
+    },
+    {
+     "say": "Senze un recupero dei livelli chiave la fase correttiva prosegue.",
+     "show": "Trend negativo",
+     "figure": ""
+    },
+    {
+     "say": "Segui per l'aggiornamento di domani.",
+     "show": "Segui 360",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Nasdaq & S&P 500 Worst November Since 2008: Dec 9 Trap",
+   "narration": "Nvidia e i chip AI rompono la media a 200 giorni. L'ETF sul settore dell'intelligenza artificiale scambia sotto la media mobile a 200 giorni. L'indice dei semiconduttori ha violato i minimi precedenti disegnando massimi decrescenti. Il supporto tecnico dell'intero settore AI mostra una struttura di distribuzione. Senze un recupero dei livelli chiave la fase correttiva prosegue. Segui per l'aggiornamento di domani.",
+   "ticker": "NVDA",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Il comparto dei chip AI e i semiconduttori perdono la media mobile a 200 giorni.",
+   "hashtags": [
+    "#Nvidia",
+    "#IntelligenzaArtificiale",
+    "#Tech",
+    "#Borsa",
+    "#Mercati",
+    "#Finanza"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Bitcoin +4,5%: Rendimenti a 5 anni sotto l'inflazione",
+   "hook": "Bitcoin +4,5%",
+   "beats": [
+    {
+     "say": "Bitcoin a 5 anni rende solo il 4,5% totale.",
+     "show": "Bitcoin +4,5%",
+     "figure": "+4,5%"
+    },
+    {
+     "say": "Gli investimenti a cinque anni su Bitcoin mostrano un rendimento complessivo del 4,5%.",
+     "show": "Rendimento 5 anni",
+     "figure": "+4,5%"
+    },
+    {
+     "say": "Negli ultimi 12 mesi il bilancio è negativo del 32% e a due anni del 38%.",
+     "show": "Bitcoin -38%",
+     "figure": "-38%"
+    },
+    {
+     "say": "Rettificato per l'inflazione il ritorno dell'investimento a medio termine è negativo.",
+     "show": "Perdita reale",
+     "figure": "-38%"
+    },
+    {
+     "say": "La forte volatilità di Bitcoin non garantisce al momento premi sul capitale.",
+     "show": "Rischio alto",
+     "figure": ""
+    },
+    {
+     "say": "Segui per l'aggiornamento di domani.",
+     "show": "Segui 360",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Nasdaq & S&P 500 Worst November Since 2008: Dec 9 Trap",
+   "narration": "Bitcoin a 5 anni rende solo il 4,5% totale. Gli investimenti a cinque anni su Bitcoin mostrano un rendimento complessivo del 4,5%. Negli ultimi 12 mesi il bilancio è negativo del 32% e a due anni del 38%. Rettificato per l'inflazione il ritorno dell'investimento a medio termine è negativo. La forte volatilità di Bitcoin non garantisce al momento premi sul capitale. Segui per l'aggiornamento di domani.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Bitcoin registra un rendimento quinquennale del 4,5%, inferiore al tasso d'inflazione.",
+   "hashtags": [
+    "#Bitcoin",
+    "#Crypto",
+    "#Criptovalute",
+    "#Investimenti",
+    "#Mercati",
+    "#Finanza"
+   ]
+  }
+ ],
+ "en": [
+  {
+   "levels": [],
+   "history": {
+    "symbol": "^GSPC",
+    "start": "2008-11",
+    "end": "2008-11"
+   },
+   "title": "S&P 500 Down 3.1%: Worst November Since 2008",
+   "hook": "S&P 500 -3.1%",
+   "beats": [
+    {
+     "say": "S&P 500 just closed its worst November since 2008.",
+     "show": "S&P 500 -3.1%",
+     "figure": "-3.1%"
+    },
+    {
+     "say": "The S&P 500 index dropped 3.1% in a single month.",
+     "show": "Red November",
+     "figure": "-3.1%"
+    },
+    {
+     "say": "In November 2008 the index fell 7.5% during the financial crisis.",
+     "show": "2008 Crisis",
+     "figure": "-7.5%"
+    },
+    {
+     "say": "In November 2000 the market crashed 8% after months of decline.",
+     "show": "2000 Crash",
+     "figure": "-8%"
+    },
+    {
+     "say": "Equities remain highly vulnerable until key structural levels recover.",
+     "show": "Critical Phase",
+     "figure": ""
+    },
+    {
+     "say": "Follow for tomorrow's update.",
+     "show": "Follow 360",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Nasdaq & S&P 500 Worst November Since 2008: Dec 9 Trap",
+   "narration": "S&P 500 just closed its worst November since 2008. The S&P 500 index dropped 3.1% in a single month. In November 2008 the index fell 7.5% during the financial crisis. In November 2000 the market crashed 8% after months of decline. Equities remain highly vulnerable until key structural levels recover. Follow for tomorrow's update.",
+   "ticker": "^GSPC",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "S&P 500 drops 3.1% in November. Here is how historical parallels compare.",
+   "hashtags": [
+    "#SP500",
+    "#Nasdaq",
+    "#Stocks",
+    "#Markets",
+    "#Investing",
+    "#Finance"
+   ]
+  },
+  {
+   "levels": [
+    7400.0
+   ],
+   "history": null,
+   "title": "Nasdaq Rallies 9%: Futures Test 7,400 Resistance",
+   "hook": "Nasdaq +9%",
+   "beats": [
+    {
+     "say": "Nasdaq and S&P 500 futures rallied 9% off lows.",
+     "show": "Nasdaq +9%",
+     "figure": "+9%"
+    },
+    {
+     "say": "Nasdaq futures gained 9% while S&P 500 futures rose 7%.",
+     "show": "S&P 500 +7%",
+     "figure": "+7%"
+    },
+    {
+     "say": "Rapid bounces often signal short covering rather than a real bull market.",
+     "show": "Short Squeeze",
+     "figure": ""
+    },
+    {
+     "say": "Price is testing the 200-day moving average near 7,400 points.",
+     "show": "Resistance 7,400",
+     "figure": "7,400"
+    },
+    {
+     "say": "Failing to break 7,400 points leaves indices exposed to renewed selling.",
+     "show": "Key Test",
+     "figure": "7,400"
+    },
+    {
+     "say": "Follow for tomorrow's update.",
+     "show": "Follow 360",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Nasdaq & S&P 500 Worst November Since 2008: Dec 9 Trap",
+   "narration": "Nasdaq and S&P 500 futures rallied 9% off lows. Nasdaq futures gained 9% while S&P 500 futures rose 7%. Rapid bounces often signal short covering rather than a real bull market. Price is testing the 200-day moving average near 7,400 points. Failing to break 7,400 points leaves indices exposed to renewed selling. Follow for tomorrow's update.",
+   "ticker": "ES=F",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Index futures bounce 9% from lows, testing resistance at 7,400 points.",
+   "hashtags": [
+    "#Nasdaq",
+    "#SP500",
+    "#Stocks",
+    "#Trading",
+    "#Markets",
+    "#Finance"
+   ]
+  },
+  {
+   "levels": [
+    4800.0,
+    43.0,
+    49.0,
+    56.0
+   ],
+   "history": {
+    "symbol": "GC=F",
+    "start": "2024-08",
+    "end": "2024-11"
+   },
+   "title": "Gold at $4,800: Key Levels for Precious Metals",
+   "hook": "Gold $4,800",
+   "beats": [
+    {
+     "say": "Gold targets key retracement level at 4,800 dollars.",
+     "show": "Gold $4,800",
+     "figure": "$4,800"
+    },
+    {
+     "say": "Gold futures are recovering toward resistance near 4,800 dollars.",
+     "show": "Gold $4,800",
+     "figure": "$4,800"
+    },
+    {
+     "say": "Trading volume remains weak on the bounce, mirroring the August pullback.",
+     "show": "Low Volume",
+     "figure": ""
+    },
+    {
+     "say": "Silver holds support at 43 dollars but faces heavy resistance from 49 to 56 dollars.",
+     "show": "Silver $43",
+     "figure": "$43"
+    },
+    {
+     "say": "Strong volume above 49 dollars is needed to validate a full breakout.",
+     "show": "Barrier $49",
+     "figure": "$49"
+    },
+    {
+     "say": "Follow for tomorrow's update.",
+     "show": "Follow 360",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Nasdaq & S&P 500 Worst November Since 2008: Dec 9 Trap",
+   "narration": "Gold targets key retracement level at 4,800 dollars. Gold futures are recovering toward resistance near 4,800 dollars. Trading volume remains weak on the bounce, mirroring the August pullback. Silver holds support at 43 dollars but faces heavy resistance from 49 to 56 dollars. Strong volume above 49 dollars is needed to validate a full breakout. Follow for tomorrow's update.",
+   "ticker": "GC=F",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Gold and silver test crucial technical resistance levels amid light volume.",
+   "hashtags": [
+    "#Gold",
+    "#Silver",
+    "#Commodities",
+    "#Trading",
+    "#Markets",
+    "#Finance"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "^GSPC",
+    "start": "1933-03",
+    "end": "2008-10"
+   },
+   "title": "S&P 500 Up 16.6%: The Bear Market Rally Trap",
+   "hook": "S&P 500 +16.6%",
+   "beats": [
+    {
+     "say": "S&P 500 saw 90% of biggest rallies in bear markets.",
+     "show": "S&P 500 +16.6%",
+     "figure": "90%"
+    },
+    {
+     "say": "Nine out of ten largest single-day rallies occurred during major crashes.",
+     "show": "Record Bounces",
+     "figure": "90%"
+    },
+    {
+     "say": "In March 1933 the market surged 16.6%, and in October 2008 it jumped 11.5%.",
+     "show": "October 2008 +11.5%",
+     "figure": "+11.5%"
+    },
+    {
+     "say": "From October 2007 to October 2008 the S&P 500 plunged 44% in 12 months.",
+     "show": "S&P 500 -44%",
+     "figure": "-44%"
+    },
+    {
+     "say": "Massive daily bounces signal extreme volatility rather than a sustainable recovery.",
+     "show": "Bull Trap",
+     "figure": ""
+    },
+    {
+     "say": "Follow for tomorrow's update.",
+     "show": "Follow 360",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Nasdaq & S&P 500 Worst November Since 2008: Dec 9 Trap",
+   "narration": "S&P 500 saw 90% of biggest rallies in bear markets. Nine out of ten largest single-day rallies occurred during major crashes. In March 1933 the market surged 16.6%, and in October 2008 it jumped 11.5%. From October 2007 to October 2008 the S&P 500 plunged 44% in 12 months. Massive daily bounces signal extreme volatility rather than a sustainable recovery. Follow for tomorrow's update.",
+   "ticker": "^GSPC",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Ninety percent of historical single-day market surges occurred inside bear markets.",
+   "hashtags": [
+    "#SP500",
+    "#Stocks",
+    "#BearMarket",
+    "#Markets",
+    "#Investing",
+    "#Finance"
+   ]
+  },
+  {
+   "levels": [
+    56.0
+   ],
+   "history": null,
+   "title": "Nvidia & AI Chips Break Below 200-Day Moving Average",
+   "hook": "Nvidia 200 MA",
+   "beats": [
+    {
+     "say": "Nvidia and AI chips break below 200-day average.",
+     "show": "Nvidia 200 MA",
+     "figure": ""
+    },
+    {
+     "say": "The Global AI ETF is now trading beneath its 200-day moving average.",
+     "show": "AI ETF Sub-200 MA",
+     "figure": ""
+    },
+    {
+     "say": "The semiconductor index broke prior lows and shows lower highs across charts.",
+     "show": "SOXX Lower Lows",
+     "figure": ""
+    },
+    {
+     "say": "Chart patterns across the AI chip sector display clear signs of topping.",
+     "show": "Topping Pattern",
+     "figure": ""
+    },
+    {
+     "say": "Failure to hold key support levels threatens further downside for tech.",
+     "show": "Downside Risk",
+     "figure": ""
+    },
+    {
+     "say": "Follow for tomorrow's update.",
+     "show": "Follow 360",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Nasdaq & S&P 500 Worst November Since 2008: Dec 9 Trap",
+   "narration": "Nvidia and AI chips break below 200-day average. The Global AI ETF is now trading beneath its 200-day moving average. The semiconductor index broke prior lows and shows lower highs across charts. Chart patterns across the AI chip sector display clear signs of topping. Failure to hold key support levels threatens further downside for tech. Follow for tomorrow's update.",
+   "ticker": "NVDA",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "AI ETFs and semiconductor indices breakdown below their 200-day moving averages.",
+   "hashtags": [
+    "#Nvidia",
+    "#AI",
+    "#Semiconductors",
+    "#TechStocks",
+    "#Markets",
+    "#Finance"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Bitcoin Return at 4.5%: 5-Year Holding Lags Inflation",
+   "hook": "Bitcoin +4.5%",
+   "beats": [
+    {
+     "say": "Bitcoin 5-year holding return drops to just 4.5%.",
+     "show": "Bitcoin +4.5%",
+     "figure": "+4.5%"
+    },
+    {
+     "say": "Holding Bitcoin over a five-year period yields only 4.5% total return.",
+     "show": "5-Year Return",
+     "figure": "+4.5%"
+    },
+    {
+     "say": "One-year and two-year investment windows show losses of 32% and 38%.",
+     "show": "Bitcoin -38%",
+     "figure": "-38%"
+    },
+    {
+     "say": "After factoring inflation, medium-term holding returns remain severely negative.",
+     "show": "Real Losses",
+     "figure": "-38%"
+    },
+    {
+     "say": "High price volatility has failed to deliver outperformance over medium timeframes.",
+     "show": "High Volatility",
+     "figure": ""
+    },
+    {
+     "say": "Follow for tomorrow's update.",
+     "show": "Follow 360",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Nasdaq & S&P 500 Worst November Since 2008: Dec 9 Trap",
+   "narration": "Bitcoin 5-year holding return drops to just 4.5%. Holding Bitcoin over a five-year period yields only 4.5% total return. One-year and two-year investment windows show losses of 32% and 38%. After factoring inflation, medium-term holding returns remain severely negative. High price volatility has failed to deliver outperformance over medium timeframes. Follow for tomorrow's update.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Bitcoin multi-year returns show 4.5% gains over 5 years amid heavy drawdown periods.",
+   "hashtags": [
+    "#Bitcoin",
+    "#Crypto",
+    "#Cryptocurrency",
+    "#Investing",
+    "#Markets",
+    "#Finance"
+   ]
+  }
+ ],
+ "carousels": {
+  "it": {
+   "topic": "Analisi S&P 500 e Nasdaq",
+   "caption": "L'indice S&P 500 chiude il peggior novembre dal 2008 mentre i futures tentano un rimbalzo tecnico. Ecco i livelli tecnici e i precedenti storici da monitorare. Segui per l'aggiornamento di domani.",
+   "sentiment": "bearish",
+   "ticker": "^GSPC",
+   "slides": [
+    {
+     "title": "S&P 500: Il peggior novembre dal 2008",
+     "body": "Gli indici azionari registrano chiusure mensili fortemente negative mentre i prezzi testano le medie mobili chiave."
+    },
+    {
+     "title": "Novembre in calo del 3,1%",
+     "body": "L'S&P 500 ha perso il 3,1% a novembre, richiamando le correzioni storiche viste durante la crisi del 2008."
+    },
+    {
+     "title": "Rimbalzo del 9% su Nasdaq",
+     "body": "I futures del Nasdaq sono risaliti del 9% dai minimi fino alla resistenza della media mobile a 200 giorni."
+    },
+    {
+     "title": "I grandi rialzi del passato",
+     "body": "Il 90% dei maggiori rialzi giornalieri della borsa è avvenuto durante bear market come nel 1933 e nel 2008."
+    },
+    {
+     "title": "Debolezza sul settore AI",
+     "body": "L'ETF sull'intelligenza artificiale e l'indice dei semiconduttori hanno scambiato sotto la media a 200 giorni."
+    },
+    {
+     "title": "Oro verso quota 4.800 $",
+     "body": "I futures sull'oro puntano al ritracciamento a 4.800 dollari mentre l'argento difende il supporto a 43 dollari."
+    },
+    {
+     "title": "Priorità alla gestione del rischio",
+     "body": "Senza conferme strutturali la priorità resta la protezione del capitale. Segui per l'aggiornamento di domani."
+    }
+   ],
+   "hashtags": [
+    "#SP500",
+    "#Nasdaq",
+    "#Bitcoin",
+    "#Oro",
+    "#Borsa",
+    "#Mercati",
+    "#Finanza",
+    "#Investimenti"
+   ]
+  },
+  "en": {
+   "topic": "S&P 500 & Nasdaq Market Outlook",
+   "caption": "The S&P 500 recorded its worst November since 2008 as markets test major resistance levels. Here is the full structural breakdown. Follow for tomorrow's update.",
+   "sentiment": "bearish",
+   "ticker": "^GSPC",
+   "slides": [
+    {
+     "title": "S&P 500: Worst November Since 2008",
+     "body": "Major stock indices close out a weak month while testing crucial moving average resistance lines."
+    },
+    {
+     "title": "S&P 500 Plunges 3.1%",
+     "body": "The S&P 500 index dropped 3.1% in November, matching historical drawdowns seen in prior recession cycles."
+    },
+    {
+     "title": "Nasdaq Futures Bounce 9%",
+     "body": "Nasdaq futures surged 9% off monthly lows to test the 200-day moving average near 7,400 points."
+    },
+    {
+     "title": "Bear Market Rally Trap",
+     "body": "Ninety percent of the largest single-day market rallies in history took place inside active bear markets."
+    },
+    {
+     "title": "AI Chip Sector Breakdown",
+     "body": "The Global AI ETF and semiconductor index broken below their respective 200-day moving averages."
+    },
+    {
+     "title": "Gold Targets $4,800 Resistance",
+     "body": "Gold futures test the 50% retracement level near 4,800 dollars while silver holds key support at 43 dollars."
+    },
+    {
+     "title": "Capital Preservation First",
+     "body": "Markets lack confirmation of a new bull run making risk control critical. Follow for tomorrow's update."
+    }
+   ],
+   "hashtags": [
+    "#SP500",
+    "#Nasdaq",
+    "#Bitcoin",
+    "#Gold",
+    "#Stocks",
+    "#Markets",
+    "#Investing",
+    "#Finance"
+   ]
+  }
+ }
+}
