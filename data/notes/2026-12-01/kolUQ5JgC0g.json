@@ -1,0 +1,328 @@
+{
+ "market_relevance": 10,
+ "scope": "global",
+ "kind": "market update",
+ "summary": "The author reviews recent market performance and historical trends, anticipating potential volatility and tax-loss harvesting opportunities in December. He analyzes Bitcoin and commodity indices while critiquing Wall Street banks for consistently underestimating market targets. Long-term valuation projections and compound annual growth rates are evaluated for major companies like Netflix, American Express, and Celsius. Finally, the speaker examines specific stock picks including HNST, RH, and SOFI, highlighting potential takeover appeal and attractive entry valuations.",
+ "digest_it": "L'autore analizza le tendenze storiche e la potenziale volatilità di dicembre, criticando le stime errate di Wall Street e valutando le prospettive di lungo termine di diverse azioni come Netflix, American Express, Celsius, HNST, RH e SOFI.",
+ "author_tone": "cautious",
+ "tone_evidence": "The author balances between anticipating December volatility and assessing long-term investment opportunities with a cautious yet selective approach.",
+ "key_points": [
+  {
+   "point": "Public account grew by $30,000 in November, bringing the total to $46,000 with gains from Celsius Holdings.",
+   "timestamp": ""
+  },
+  {
+   "point": "Nasdaq historical December performance shows drops of 14% in 2018 and 9% in 2022.",
+   "timestamp": ""
+  },
+  {
+   "point": "Wall Street 2023 and 2024 S&P 500 year-end targets consistently underestimated actual market closes.",
+   "timestamp": ""
+  },
+  {
+   "point": "Over the past 10 years, only 3 Decembers ended down for QQQ, representing about a 30% probability.",
+   "timestamp": ""
+  },
+  {
+   "point": "Netflix base case projects roughly $78 billion in revenue and $27 billion in net income by 2030.",
+   "timestamp": ""
+  },
+  {
+   "point": "American Express base case projects $113 billion in revenue and $20 billion in net income by 2030.",
+   "timestamp": ""
+  },
+  {
+   "point": "CELM targets 4.8 billion dollars in revenue and 650 million dollars in net income by 2030.",
+   "timestamp": ""
+  },
+  {
+   "point": "SOFI is described as a steel deal trading around 13 dollars with strong long-term upside.",
+   "timestamp": ""
+  }
+ ],
+ "moments": [
+  {
+   "timestamp": "00:48",
+   "topic": "Nasdaq December historical breakdown",
+   "claim": "Nasdaq December performance shows historical volatility with notable drops in specific years.",
+   "details": "Examining the Nasdaq from December 1st to December 22nd across ten years, 2018 saw a drop of over 14% and 2022 saw a decline of 9%.",
+   "surprise": "Five of the past ten years experienced massive moves, but specific years suffered double-digit percentage drops.",
+   "kind": "history",
+   "ticker": "^IXIC",
+   "conclusion": "December often brings substantial volatility and a possibility of sharp corrections.",
+   "history": {
+    "symbol": "^IXIC",
+    "start": "2018-12",
+    "end": "2018-12",
+    "story": "Dropped over 14% from early December to the 22nd.",
+    "parallel": "Indicates potential for significant downward movement during December."
+   }
+  },
+  {
+   "timestamp": "01:28",
+   "topic": "S&P 500 stocks down from highs",
+   "claim": "Numerous S&P 500 components have suffered steep declines from their 52-week highs.",
+   "details": "Stocks such as Mosaic, PayPal, Lulu Lemon, Nike, and several others are down between 70% and 88% from their peaks.",
+   "surprise": "Companies like Mosaic are down 88% and PayPal is down 82% from their highs.",
+   "kind": "setup",
+   "ticker": "^GSPC",
+   "scenario": "Monitoring these depressed valuations for potential tax-loss harvesting and buying opportunities.",
+   "conclusion": "Widespread declines create a setup for aggressive tax-loss harvesting in December."
+  },
+  {
+   "timestamp": "11:25",
+   "topic": "Bitcoin price action analysis",
+   "claim": "Bitcoin is failing to demonstrate bullish momentum despite broader market conditions.",
+   "details": "Bitcoin sits around $59,052 with ongoing concerns regarding network security and market sentiment lacking bullish participation.",
+   "surprise": "Bitcoin fails to rally even when market participants look for risk-on assets.",
+   "kind": "opinion",
+   "ticker": "BTC-USD",
+   "conclusion": "Bitcoin price action signals underlying weakness rather than strength."
+  },
+  {
+   "timestamp": "12:00",
+   "topic": "Bitcoin price action and sentiment",
+   "claim": "Bitcoin is experiencing general weakness rather than panic sell-offs, indicating a lack of risk appetite.",
+   "details": "Bitcoin sits at 59,052 USD, down 1.5% on the day, with no aggressive capitulation or massive drops like 10-20% seen in previous panics. This reflects a general lack of enthusiasm to take risk rather than panic over systemic failures.",
+   "surprise": "Lack of panic selling despite significant year-to-date losses.",
+   "kind": "opinion",
+   "ticker": "BTC-USD",
+   "conclusion": "Bitcoin is not giving strong bullish hope right now due to cautious investor participation."
+  },
+  {
+   "timestamp": "12:36",
+   "topic": "Commodity index and secondary relief",
+   "claim": "Commodities and oil are dropping, which helps ease inflation and interest rate anxieties.",
+   "details": "The iShares S&P GSCI Commodity Index is down 13.31% over the past year and dropping further. While bullish for easing inflation fears and rate hike concerns, Jeremy considers this secondary compared to semiconductor and spending cycle trends.",
+   "surprise": "Commodity drop is secondary to tech and spending trends.",
+   "kind": "news",
+   "ticker": "GSG",
+   "conclusion": "Commodity deflation eases macroeconomic pressures but remains secondary for stock market drivers."
+  },
+  {
+   "timestamp": "14:19",
+   "topic": "Year-end portfolio reviews and stock ditching",
+   "claim": "Portfolio managers and investors prune underperforming stocks like RH, Wynn, and SoFi ahead of the new year.",
+   "details": "In December, portfolio managers review holdings to eliminate underperformers they do not want to carry into 2027. Stocks like RH (down 44.84%), Wynn Resorts (down 28.38%), and SoFi Technologies (down 51.53%) face potential selling pressure from investors seeking to shed losers.",
+   "surprise": "SoFi down over 51% year to date heading into year-end reviews.",
+   "kind": "opinion",
+   "ticker": "SOFI",
+   "conclusion": "Underperforming high-profile stocks risk further year-end abandonment despite underlying business quality."
+  },
+  {
+   "timestamp": "19:30",
+   "topic": "Wall Street 2023 S&P 500 targets vs reality",
+   "claim": "Wall Street institutions completely underestimated the 2023 S&P 500 market performance.",
+   "details": "Going into 2023, major banks set low S&P 500 targets: Barclays at 3750, UBS and Morgan Stanley at 3900, Goldman Sachs at 4000, Citi and Bank of America at 4000, Wells Fargo at 4200, and Deutsche Bank at 4500. The actual S&P 500 ended the year at 4,764, outperforming all major forecasts.",
+   "surprise": "Every single major institution predicted a bearish year for 2023.",
+   "kind": "history",
+   "ticker": "^GSPC",
+   "conclusion": "Wall Street forecasters proved completely wrong by being overly bearish during a strong market year.",
+   "history": {
+    "symbol": "^GSPC",
+    "start": "2023-01",
+    "end": "2023-12",
+    "story": "Major banks predicted year-end targets between 3750 and 4500, but the index surpassed them all to close at 4,764.",
+    "parallel": "Wall Street consensus forecasts consistently underestimate market strength during bull phases."
+   }
+  },
+  {
+   "timestamp": "20:40",
+   "topic": "Wall Street 2024 S&P 500 targets vs reality",
+   "claim": "Wall Street institutions again predicted a bearish year for 2024 and missed the actual market surge.",
+   "details": "Entering 2024, JPMorgan expected 4200, Barclays and Morgan Stanley 4500, Wells Fargo 4625, and Goldman Sachs 4700. The S&P 500 actually closed at 5,881, beating all institutional estimates by massive margins for a second consecutive year.",
+   "surprise": "Goldman Sachs targeted 4700 while the market surged to 5,881.",
+   "kind": "history",
+   "ticker": "^GSPC",
+   "conclusion": "Wall Street strategists proved entirely unreliable in their short-term market direction forecasts.",
+   "history": {
+    "symbol": "^GSPC",
+    "start": "2024-01",
+    "end": "2024-12",
+    "story": "Institutions targeted 4200 to 4700 for year-end 2024, but the index soared to finish at 5,881.",
+    "parallel": "Financial institutions repeatedly fail to predict strong market upside."
+   }
+  },
+  {
+   "timestamp": "22:12",
+   "topic": "2027 market probability outlook",
+   "claim": "Jeremy assigns a 40% probability to a 5-20% up year for 2027 and rejects expectations of extreme moves.",
+   "details": "Evaluating 2027 probabilities personally, Jeremy gives a 40% chance to a 5-20% up year, a 20% chance to a flat 4% or less move, a 30% chance to a 5-20% down year, and only a 10% chance to a massive 20%+ move in either direction.",
+   "surprise": "Only 10% probability assigned to a major 20%+ move in 2027.",
+   "kind": "opinion",
+   "ticker": "^GSPC",
+   "conclusion": "Expect a moderate market environment in 2027 rather than extreme bull or bear extremes."
+  },
+  {
+   "timestamp": "23:05",
+   "topic": "Pac-Man strategy for long-term investing",
+   "claim": "Long-term investors should view the market like Pac-Man, gobbling up quality companies at attractive valuations regardless of short-term volatility.",
+   "details": "Comparing investing to the Pac-Man video game, Jeremy explains that his approach focuses on collecting shares of high-quality companies when they trade at attractive valuations every single year. Short-term market direction matters less than accumulating great businesses over multiple years.",
+   "surprise": "Treating stock accumulation like eating dots in Pac-Man.",
+   "kind": "opinion",
+   "conclusion": "Focus on accumulating high-quality undervalued companies consistently over time instead of timing macro forecasts."
+  },
+  {
+   "timestamp": "24:00",
+   "topic": "December QQQ performance analysis",
+   "claim": "December historically leans slightly positive for QQQ, but personal bias favors a down month.",
+   "details": "Examining QQQ December performance from 2011 to 2025, only 3 years ended down over the past 10 years, representing a 30% probability of a down December. Groc data indicates a 57% chance of ending higher and 43% lower than the November close.",
+   "surprise": "Only 3 out of the past 10 Decembers ended with a negative return for QQQ.",
+   "kind": "opinion",
+   "ticker": "QQQ",
+   "conclusion": "Prefers a shaky or down December to set up better confidence heading into 2027."
+  },
+  {
+   "timestamp": "28:18",
+   "topic": "Amazon beverage best sellers",
+   "claim": "Celsius maintains a strong position as the second best-selling beverage on Amazon.",
+   "details": "Reviewing Amazon best sellers in beverages during Cyber Monday, Celsius sparkling energy drinks secure the number two spot while facing competition from Prime Protein. Bloom energy products and other flavors also feature prominently across top rankings, though Bloom's overall hype may be beginning to cool.",
+   "surprise": "Celsius ranks higher than many established coffee and energy brands on Amazon.",
+   "kind": "news",
+   "ticker": "CELH",
+   "conclusion": "Celsius continues to demonstrate durable demand across multiple flavors and product lines."
+  },
+  {
+   "timestamp": "33:04",
+   "topic": "Netflix long-term valuation and projections",
+   "claim": "Netflix exhibits strong base and bear case compound growth potential through 2030.",
+   "details": "Under the base case, Netflix is projected to reach approximately $78 billion in revenue and $27 billion in net income by 2030, yielding a 30% compound annual growth rate at a 25 to 30 PE multiple. Even under a conservative bear case, the stock retains a 20% plus compound annual growth rate.",
+   "surprise": "Even a conservative bear case for Netflix still generates a 20% plus annual growth rate.",
+   "kind": "setup",
+   "ticker": "NFLX",
+   "conclusion": "Netflix remains an exceptionally strong long-term investment despite short-term volatility."
+  },
+  {
+   "timestamp": "34:32",
+   "topic": "American Express valuation and outlook",
+   "claim": "American Express offers well-protected business model growth outperforming the S&P 500.",
+   "details": "American Express base case projects $113 billion in revenue and $20 billion in net income by 2030, with a 28 to 33 PE multiple supporting a 30% compound annual growth rate. Even with compressed multiples around 20, the investment achieves a superior return compared to the broader market.",
+   "surprise": "American Express bear case projections still deliver a strong double-digit annual return.",
+   "kind": "setup",
+   "ticker": "AXP",
+   "conclusion": "American Express represents one of the most well-protected business models in the world."
+  },
+  {
+   "timestamp": "36:00",
+   "topic": "CELM financial projections and valuation",
+   "claim": "CELM is modelled with very modest revenue and net income growth assumptions.",
+   "details": "The speaker assumes ten percent average revenue growth and twenty percent net income growth through 2030, arriving at 4.8 billion dollars in revenue and 650 million dollars in net income. The resulting PE multiple between 29 and 34 yields a compound annual growth rate in the mid-twenties.",
+   "surprise": "Growth projections remain in the mid-twenties despite using very conservative assumptions.",
+   "kind": "setup",
+   "ticker": "CELM",
+   "scenario": "Revenues grow to 4.8 billion dollars by 2030 with net income reaching 650 million dollars.",
+   "conclusion": "CELM offers strong compounding growth despite conservative base assumptions.",
+   "levels": [
+    {
+     "value": 4700000000.0,
+     "label": "target"
+    }
+   ]
+  },
+  {
+   "timestamp": "37:26",
+   "topic": "HNST stock performance and buyout potential",
+   "claim": "HNST has strong margins and profitability, making it an attractive acquisition target.",
+   "details": "The speaker notes that HNST has experienced explosive margin growth and an expanding bottom line, with potential to exit the year closer to seven dollars per share. He highlights that larger companies might consider acquiring it due to its strong balance sheet.",
+   "surprise": "HNST could become an acquisition target for a larger company due to its strong balance sheet.",
+   "kind": "setup",
+   "ticker": "HNST",
+   "scenario": "Stock price should exit the year closer to seven dollars per share based on business performance.",
+   "conclusion": "HNST is a ten-dollar-plus stock with strong takeover appeal.",
+   "levels": [
+    {
+     "value": 7.0,
+     "label": "target"
+    }
+   ]
+  },
+  {
+   "timestamp": "38:15",
+   "topic": "RH restoration hardware analysis",
+   "claim": "RH offers significant upside if the housing market thaws out over coming years.",
+   "details": "RH trades at 104 dollars per share, and the speaker hopes for a drop into double digits between 80 and 90 dollars to increase his position. While acknowledging risks in the furniture sector, he believes its long-term potential is underestimated.",
+   "surprise": "RH carries high risk as a furniture company despite massive potential upside.",
+   "kind": "setup",
+   "ticker": "RH",
+   "scenario": "Stock drops to double digits before recovering as the housing market normalises.",
+   "conclusion": "RH is a high-risk furniture play with exceptional upside if housing markets recover.",
+   "levels": [
+    {
+     "value": 90.0,
+     "label": "low"
+    },
+    {
+     "value": 104.0,
+     "label": "range"
+    }
+   ]
+  },
+  {
+   "timestamp": "39:00",
+   "topic": "SOFI stock valuation review",
+   "claim": "SOFI is considered an exceptional steel deal trading in the low tens.",
+   "details": "The speaker evaluates SOFI trading around 13 dollars and states that any price around the twelves represents a great entry point. Portfolio gains have already reached 23000 dollars in the public account.",
+   "surprise": "SOFI is described as an absolute steel deal with plenty of upside remaining.",
+   "kind": "setup",
+   "ticker": "SOFI",
+   "scenario": "Price stays around the twelves before making further upside progress.",
+   "conclusion": "SOFI remains one of the best long-term deals in the portfolio.",
+   "levels": [
+    {
+     "value": 12.0,
+     "label": "range"
+    },
+    {
+     "value": 13.48,
+     "label": "high"
+    }
+   ]
+  }
+ ],
+ "tickers": [
+  "^IXIC",
+  "^GSPC",
+  "BTC-USD",
+  "GSG",
+  "RH",
+  "WYNN",
+  "SOFI",
+  "AXP",
+  "NVDA",
+  "QQQ"
+ ],
+ "predictions": [
+  "Expect significant volatility and tax-loss harvesting throughout December.",
+  "S&P 500 in 2027 has a 40% probability of a 5-20% up year and 30% probability of a 5-20% down year",
+  "QQQ has a 57% probability of ending December higher and 43% lower than November close.",
+  "NFLX projected to reach roughly $78 billion in revenue by 2030.",
+  "AXP projected to reach $113 billion in revenue by 2030.",
+  "CELM revenues to reach 4.8 billion dollars by 2030",
+  "HNST to trade closer to seven dollars per share",
+  "RH to potentially drop into double digits"
+ ],
+ "catalysts": [
+  "December market close and year-end portfolio adjustments",
+  "Year-end portfolio rebalancing in December",
+  "Morgan Stanley Global Consumer & Retail Conference on December 2, 2024"
+ ],
+ "rumors": [
+  "Concerns over code vulnerabilities and new models affecting sentiment"
+ ],
+ "curiosities": [
+  "SanDisk is down nearly 70% from its high yet remains one of the best-performing stocks of the year.",
+  "Analogy of treating stock market accumulation like playing Pac-Man",
+  "The author notes he receives numerous comments about landscape workers at his house, explaining they are simply handling ongoing property projects."
+ ],
+ "promo": true,
+ "language": "en",
+ "video_id": "kolUQ5JgC0g",
+ "title": "The Next huge Move is Coming!",
+ "author": "Jeremy Lefebvre Makes Money",
+ "url": "https://www.youtube.com/watch?v=kolUQ5JgC0g",
+ "published": "2026-12-01T00:57:16+00:00",
+ "duration_min": 40,
+ "partial": false,
+ "analysed_at": "2026-12-01T04:34:32.962453+00:00",
+ "model": "gemini-3.5-flash-lite"
+}

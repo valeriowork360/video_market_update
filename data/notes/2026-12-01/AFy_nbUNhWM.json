@@ -1,0 +1,230 @@
+{
+ "market_relevance": 10,
+ "scope": "global",
+ "kind": "market update",
+ "summary": "Jason Pizzino analyzes the S&P 500, Nasdaq, and Bitcoin futures following historic November closes, noting drawdowns not seen since 2008. He reviews historical single-day rallies during bear markets, discusses volatility clustering, and evaluates price action against 200-day moving averages and Fibonacci retracement levels. He also examines multi-year Bitcoin returns, precious metals, the US dollar index, and US Treasury yields to determine whether recent market rallies indicate a new bull run or an ongoing topping process. Ultimately, he argues that markets lack confirmation of a new bull run and emphasizes the critical need for capital preservation amid uncertain macroeconomic conditions.",
+ "digest_it": "Jason Pizzino analizza la chiusura di novembre per S&P 500 e Nasdaq, definendola la peggiore dal 2008, e discute i rendimenti di lungo periodo di Bitcoin, oro, argento, dollaro e Treasury USA. L'autore evidenzia che i forti rimbalzi avvengono tipicamente nei mercati orso come rally di breve durata, suggerendo che i mercati si trovino in una fase di distribuzione anziché all'inizio di un nuovo ciclo rialzista. Vengono esaminati i livelli chiave dei grafici e dei volumi, invitando gli investitori a dare priorità alla protezione del capitale.",
+ "author_tone": "cautious",
+ "tone_evidence": "He explains that the recent bounce is not enough to confirm a new bull market, questions whether recent market rallies are enough to run into new all-time highs, and stresses the importance of protecting capital.",
+ "key_points": [
+  {
+   "point": "S&P 500 cash index dropped 3.1 percent in November, marking the worst November performance since 2008.",
+   "timestamp": "01:03"
+  },
+  {
+   "point": "S&P 500 futures bounced roughly 7 percent from the November low, while Nasdaq futures and NDX both bounced around 9 percent.",
+   "timestamp": "02:16"
+  },
+  {
+   "point": "Historical analysis shows 9 out of the 10 largest single-day S&P 500 rallies occurred inside active bear markets or acute crisis selloffs.",
+   "timestamp": "05:08"
+  },
+  {
+   "point": "Morgan Stanley suggests buying stocks as the Fed eases risks, but Pizzino argues that markets lack confirmation of a new bull run.",
+   "timestamp": "08:16"
+  },
+  {
+   "point": "Global Artificial Intelligence ETF trades around 56, remaining below its 200-day moving average and prior lows.",
+   "timestamp": "09:37"
+  },
+  {
+   "point": "Investing $10,000 in Bitcoin five years ago yields a 4.5% return, underperforming inflation and opportunity costs.",
+   "timestamp": "12:10"
+  },
+  {
+   "point": "Bitcoin 1-year and 2-year holding windows show losses of 32% and 38% respectively.",
+   "timestamp": "12:45"
+  },
+  {
+   "point": "Gold futures are down 1% with two daily higher highs and higher lows following the November 25 low.",
+   "timestamp": "14:38"
+  }
+ ],
+ "moments": [
+  {
+   "timestamp": "00:33",
+   "topic": "S&P 500 monthly performance analysis",
+   "claim": "November closed as the worst month for the S&P 500 and Nasdaq since 2008.",
+   "details": "The S&P 500 cash index dropped 3.1 percent, matching historical November corrections during major recession periods. Comparing current data to previous years, November 2008 saw a 7.5 percent drop near the GFC low, while 2000 experienced an 8 percent crash.",
+   "surprise": "November 2026 was the worst November for the S&P 500 since 2008.",
+   "kind": "history",
+   "ticker": "ES=F",
+   "conclusion": "Highlights ongoing market vulnerability following a weak November close.",
+   "history": {
+    "symbol": "^GSPC",
+    "start": "2008-11",
+    "end": "2008-11",
+    "story": "The S&P 500 fell 7.5 percent in November 2008 near the Global Financial Crisis low after markets had been falling for 13 months.",
+    "parallel": "Shows how severe November declines historically align with major crisis periods."
+   }
+  },
+  {
+   "timestamp": "02:10",
+   "topic": "S&P 500 and Nasdaq bounce from lows",
+   "claim": "Futures markets experienced strong bounces of 7 to 9 percent off their November lows.",
+   "details": "S&P 500 futures rose 7 percent from the low to the recent high, while Nasdaq and NDX futures rallied about 9 percent. Price is currently testing the 200-day moving average, which acts as a key resistance level.",
+   "surprise": "A rapid 9 percent bounce occurred on Nasdaq futures following the monthly lows.",
+   "kind": "setup",
+   "ticker": "ES=F",
+   "scenario": "Price tests the 200-day moving average and the 50 percent retracement level near 7400 points as short-term recovery is evaluated.",
+   "conclusion": "Treats the bounce cautiously as a potential short-covering rally rather than trend reversal.",
+   "levels": [
+    {
+     "value": 7400.0,
+     "label": "resistance"
+    }
+   ]
+  },
+  {
+   "timestamp": "05:05",
+   "topic": "Why big rallies happen in bear markets",
+   "claim": "Major single-day percentage jumps in stock market history typically occur during active bear markets driven by short squeezes.",
+   "details": "Historical data indicates 9 out of 10 largest S&P 500 percentage gains happened during crisis selloffs or bear markets. Factors include volatility clustering, where extreme negative days pair with extreme positive days, and short-covering squeezes from hedgers and institutions.",
+   "surprise": "90 percent of the largest single-day market rallies took place during active bear markets.",
+   "kind": "opinion",
+   "ticker": "^GSPC",
+   "conclusion": "Warns investors against chasing aggressive rallies during acute market downturns.",
+   "history": {
+    "symbol": "^GSPC",
+    "start": "1933-03",
+    "end": "2008-10",
+    "story": "Major single-day rallies occurred during the Great Depression in 1933 with a 16.6 percent gain, and during October 2008 with an 11.5 percent bounce amid coordinated bank bailouts.",
+    "parallel": "Explains that massive daily percentage jumps reflect extreme volatility rather than safe bull market stability."
+   }
+  },
+  {
+   "timestamp": "08:14",
+   "topic": "Wall Street commentary versus AI stock trends",
+   "claim": "Morgan Stanley advises buying stocks as Fed risks ease, but AI-related sector charts show weakening technical structures.",
+   "details": "While Wall Street strategists claim the correction is over and urge buying AI stocks, the Global Artificial Intelligence ETF trades below its 200-day moving average. The semiconductor sector index SOXX has also breached prior lows and trades under its 200-day moving average.",
+   "surprise": "AI sector ETFs are trading below their 200-day moving averages despite bullish Wall Street commentary.",
+   "kind": "news",
+   "ticker": "NVDA",
+   "conclusion": "Concludes that AI stock charts display lower highs and lower lows, indicating a topping pattern.",
+   "levels": [
+    {
+     "value": 56.0,
+     "label": "resistance"
+    }
+   ]
+  },
+  {
+   "timestamp": "12:00",
+   "topic": "Bitcoin multi-year investment returns",
+   "claim": "Bitcoin long-term holding periods show mediocre returns once inflation and opportunity costs are factored in.",
+   "details": "A five-year investment in Bitcoin yields only 4.5%, which fails to outpace inflation. One-year and two-year investment windows demonstrate losses of 32% and 38% respectively, highlighting weak structure over medium-term horizons.",
+   "surprise": "A 5-year Bitcoin investment returned less than 5% total.",
+   "kind": "opinion",
+   "ticker": "BTC-USD",
+   "conclusion": "Medium-term Bitcoin holding strategies present high volatility without adequate return relative to other asset classes."
+  },
+  {
+   "timestamp": "14:38",
+   "topic": "Gold and Silver futures analysis",
+   "claim": "Gold and silver show short-term local lows and potential consolidation before testing key 50% retracement levels.",
+   "details": "Gold futures dropped 1% after forming local higher highs and higher lows following the November 25 low, with volume lighter on the reversal bar. Silver sits near 43 with decent volume on recent green days, eyeing resistance levels between 49 and 56 USD.",
+   "surprise": "Gold and silver volume remains subdued on recent corrective bounces.",
+   "kind": "setup",
+   "ticker": "GC=F",
+   "scenario": "Gold needs to hold above recent lows and test the 50% level around 4,800 USD, while silver targets 49 to 56 USD upon breaking resistance.",
+   "conclusion": "Precious metals show short-term consolidation but require stronger volume to confirm a macro bullish reversal.",
+   "levels": [
+    {
+     "value": 4800.0,
+     "label": "target"
+    },
+    {
+     "value": 43.0,
+     "label": "support"
+    },
+    {
+     "value": 49.0,
+     "label": "resistance"
+    },
+    {
+     "value": 56.0,
+     "label": "resistance"
+    }
+   ],
+   "history": {
+    "symbol": "GC=F",
+    "start": "2024-08",
+    "end": "2024-11",
+    "story": "Gold formed higher lows and increased volume in August before pushing towards resistance, followed by a recent decline.",
+    "parallel": "Current price action mirrors the August setup where volume preceded a test of the 50% retracement level."
+   }
+  },
+  {
+   "timestamp": "16:36",
+   "topic": "US Dollar Index and Treasury Yields",
+   "claim": "The US dollar remains elevated as global currencies weaken, while bond yields cool off from recent highs.",
+   "details": "The US Dollar Index continues to test highs near 104, with the 50% retracement level at 105. Meanwhile, 2-year yields hold at 4.75%, 10-year yields near 5%, and 30-year yields sit at 5.34%, with yields finally cooling off after aggressive rate expectations.",
+   "surprise": "The US dollar holds strength despite relative weakness across European and Asian currencies.",
+   "kind": "opinion",
+   "ticker": "DX-Y.NYB",
+   "scenario": "If the US dollar sustains levels above 104, it will target the 105 retracement level before any potential pullback.",
+   "conclusion": "Continued dollar strength reflects weakness in major foreign currencies rather than domestic economic outperformance.",
+   "levels": [
+    {
+     "value": 104.0,
+     "label": "resistance"
+    },
+    {
+     "value": 105.0,
+     "label": "target"
+    }
+   ]
+  },
+  {
+   "timestamp": "18:48",
+   "topic": "Nasdaq and S&P 500 market outlook",
+   "claim": "Recent equity market rallies may not be enough to initiate a new bull market, necessitating capital protection.",
+   "details": "S&P 500 and Nasdaq futures show a local low forming after the worst November performance since 2008. The core question is whether this bounce marks the start of a new bull run or merely a temporary top in a topping process.",
+   "surprise": "November marked the worst performance for equities since 2008.",
+   "kind": "opinion",
+   "ticker": "ES=F",
+   "scenario": "If indices fail to maintain support levels following the recent local low, further downside consolidation is likely.",
+   "conclusion": "Investors must prioritize capital preservation and avoid letting profitable positions turn into losses.",
+   "levels": [
+    {
+     "value": 7000.0,
+     "label": "support"
+    }
+   ]
+  }
+ ],
+ "tickers": [
+  "NVDA",
+  "BTC-USD",
+  "^GSPC",
+  "ES=F",
+  "GC=F",
+  "SI=F",
+  "DX-Y.NYB"
+ ],
+ "predictions": [
+  "Expects continued market testing of key moving averages and potential continuation of a topping process.",
+  "Gold futures to test the 50% retracement level around 4,800 USD",
+  "Silver futures to target resistance between 49 and 56 USD",
+  "US Dollar Index to test 105 resistance"
+ ],
+ "catalysts": [
+  "Fed interest rate decision and policy meeting scheduled for December 9",
+  "US interest rate announcements and Fed policy updates in early 2025"
+ ],
+ "rumors": [],
+ "curiosities": [
+  "November equity market performance matched levels last seen during the 2008 financial crisis."
+ ],
+ "promo": false,
+ "language": "en",
+ "video_id": "AFy_nbUNhWM",
+ "title": "Nasdaq & S&P 500 Worst November Since 2008: Dec 9 Trap",
+ "author": "Jason Pizzino",
+ "url": "https://www.youtube.com/watch?v=AFy_nbUNhWM",
+ "published": "2026-12-01T01:41:21+00:00",
+ "duration_min": 20,
+ "partial": false,
+ "analysed_at": "2026-12-01T04:32:55.318602+00:00",
+ "model": "gemini-3.5-flash-lite"
+}

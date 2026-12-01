@@ -664,5 +664,23 @@
   "first_seen": "2026-11-30T23:09:31.779151+00:00",
   "tries": 1,
   "done_at": "2026-11-30T23:09:56.350025+00:00"
+ },
+ "kolUQ5JgC0g": {
+  "status": "done",
+  "attempts": 0,
+  "channel": "Financial Education 2",
+  "title": "The Next huge Move is Coming!",
+  "done_at": "2026-12-01T04:34:32.963065+00:00",
+  "duplicate": true,
+  "tries": 1
+ },
+ "AFy_nbUNhWM": {
+  "status": "done",
+  "attempts": 0,
+  "channel": "Jason Pizzino",
+  "title": "Nasdaq & S&P 500 Worst November Since 2008: Dec 9 Trap",
+  "first_seen": "2026-12-01T04:32:23.727739+00:00",
+  "tries": 1,
+  "done_at": "2026-12-01T04:32:55.319167+00:00"
  }
 }
