@@ -1,8 +1,8 @@
 {
- "day": "2026-11-30",
+ "day": "2026-12-01",
  "requests": {
-  "gemini-3.5-flash-lite": 20
+  "gemini-3.5-flash-lite": 1
  },
  "exhausted": {},
- "video_seconds": 8575
+ "video_seconds": 0
 }
