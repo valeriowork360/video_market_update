@@ -1,0 +1,1008 @@
+{
+ "it": [
+  {
+   "levels": [
+    100.0,
+    600.0,
+    400.0
+   ],
+   "history": null,
+   "title": "AMD a 400 dollari: rotta verso 600",
+   "hook": "AMD VOLA ANCORA",
+   "beats": [
+    {
+     "say": "AMD oscilla tra 100 e 600 dollari con forza enorme.",
+     "show": "AMD VOLA ANCORA",
+     "figure": "600 $"
+    },
+    {
+     "say": "Un singolo giorno ha portato quasi 92.000 dollari di profitto.",
+     "show": "92.000 $ IN UN GIORNO",
+     "figure": "92.000 $"
+    },
+    {
+     "say": "La volatilità spaventa chi guarda solo al breve termine.",
+     "show": "VOLATILITÀ ESTREMA",
+     "figure": ""
+    },
+    {
+     "say": "Se scende dopo i 600 dollari il supporto chiave è a 400.",
+     "show": "SUPPORTO A 400",
+     "figure": "400 $"
+    },
+    {
+     "say": "Tenere posizioni su titoli leader paga sempre. Segui per l'aggiornamento.",
+     "show": "STRATEGIA DI LUNGO",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "Millions will be Made!",
+   "narration": "AMD oscilla tra 100 e 600 dollari con forza enorme. Un singolo giorno ha portato quasi 92.000 dollari di profitto. La volatilità spaventa chi guarda solo al breve termine. Se scende dopo i 600 dollari il supporto chiave è a 400. Tenere posizioni su titoli leader paga sempre. Segui per l'aggiornamento.",
+   "ticker": "AMD",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "AMD mostra oscillazioni violente tra 100 e 600 dollari. Il livello chiave da monitorare in ritracciamento è 400 dollari.",
+   "hashtags": [
+    "#AMD",
+    "#azioni",
+    "#borsa",
+    "#investimenti",
+    "#semiconduttori",
+    "#trading"
+   ]
+  },
+  {
+   "levels": [
+    7.0,
+    40.0,
+    200.0,
+    125.0,
+    180.0
+   ],
+   "history": null,
+   "title": "Palantir a 125 dollari: rotta verso 180",
+   "hook": "PALANTIR +7%",
+   "beats": [
+    {
+     "say": "Palantir balza del 7% e sfiora guadagni storici del 2.360%.",
+     "show": "PALANTIR +7%",
+     "figure": "+7%"
+    },
+    {
+     "say": "Il titolo è crollato da 40 a 7 dollari prima di risalire a 200.",
+     "show": "DA 7 A 200",
+     "figure": "200 $"
+    },
+    {
+     "say": "La maggior parte dei retail vende durante i crolli più duri.",
+     "show": "PANICO RETAIL",
+     "figure": ""
+    },
+    {
+     "say": "Sopra il supporto a 125 dollari l'obiettivo successivo punta a 180.",
+     "show": "TARGET A 180",
+     "figure": "180 $"
+    },
+    {
+     "say": "Servono nervi saldi per gestire la volatilità sui titoli growth. Segui per l'aggiornamento.",
+     "show": "NERVI D'ACCIAIO",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "Millions will be Made!",
+   "narration": "Palantir balza del 7% e sfiora guadagni storici del 2.360%. Il titolo è crollato da 40 a 7 dollari prima di risalire a 200. La maggior parte dei retail vende durante i crolli più duri. Sopra il supporto a 125 dollari l'obiettivo successivo punta a 180. Servono nervi saldi per gestire la volatilità sui titoli growth. Segui per l'aggiornamento.",
+   "ticker": "PLTR",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Palantir si conferma un titolo ad altissima volatilità. Tenendo il supporto a 125 dollari il prossimo target si posiziona a 180 dollari.",
+   "hashtags": [
+    "#Palantir",
+    "#PLTR",
+    "#azioni",
+    "#investimenti",
+    "#intelligenzaartificiale",
+    "#tech"
+   ]
+  },
+  {
+   "levels": [
+    7000.0,
+    8000.0
+   ],
+   "history": null,
+   "title": "S&P 500 a 7.000: rotta verso 8.000",
+   "hook": "S&P 500 A 8.000",
+   "beats": [
+    {
+     "say": "L'indice S&P 500 difende 7.000 punti punta a 8.000.",
+     "show": "S&P 500 A 8.000",
+     "figure": "8.000"
+    },
+    {
+     "say": "I ritracciamenti intermedi sono normali nelle fasi di bull market.",
+     "show": "RITRACCIAMENTO NORMALE",
+     "figure": ""
+    },
+    {
+     "say": "Questi cali spingono oltre il 90% degli investitori retail a uscire.",
+     "show": "FUGA DEI RETAIL",
+     "figure": "90%"
+    },
+    {
+     "say": "Finché regge il supporto a 7.000 il trend resta positivo.",
+     "show": "SUPPORTO 7.000",
+     "figure": "7.000"
+    },
+    {
+     "say": "La pazienza premia chi accumula durante le correzioni. Segui per l'aggiornamento.",
+     "show": "COMPRARE I DIPS",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "Millions will be Made!",
+   "narration": "L'indice S&P 500 difende 7.000 punti punta a 8.000. I ritracciamenti intermedi sono normali nelle fasi di bull market. Questi cali spingono oltre il 90% degli investitori retail a uscire. Finché regge il supporto a 7.000 il trend resta positivo. La pazienza premia chi accumula durante le correzioni. Segui per l'aggiornamento.",
+   "ticker": "^GSPC",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "L'indice S&P 500 mostra la forza di un bull market strutturale. Difendere i 7.000 punti spiana la strada verso il target a 8.000.",
+   "hashtags": [
+    "#SP500",
+    "#azioni",
+    "#borsa",
+    "#mercati",
+    "#investimenti",
+    "#finanza"
+   ]
+  },
+  {
+   "levels": [
+    8400.0,
+    7500.0
+   ],
+   "history": null,
+   "title": "S&P 500 a 7.500: il taglio del target prima del rally",
+   "hook": "TARGET CUT TO 7.500",
+   "beats": [
+    {
+     "say": "Target sull'S&P 500 ridotto da 8.400 a 7.500 punti.",
+     "show": "TARGET CUT TO 7.500",
+     "figure": "7.500"
+    },
+    {
+     "say": "Le correzioni di breve periodo costringono a rivedere le stime ufficiali.",
+     "show": "STIME IN CALO",
+     "figure": "8.400"
+    },
+    {
+     "say": "I tagli dei target arrivano spesso sui minimi prima dei rally.",
+     "show": "MINIMI DI MERCATO",
+     "figure": ""
+    },
+    {
+     "say": "Se l'indice quota 7.500 punti resta spazio per un rally a fine anno.",
+     "show": "RALLY IN ARRIVO",
+     "figure": "7.500"
+    },
+    {
+     "say": "Il bull market strutturale non è compromesso. Segui per l'aggiornamento.",
+     "show": "BULL MARKET REALE",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "Millions will be Made!",
+   "narration": "Target sull'S&P 500 ridotto da 8.400 a 7.500 punti. Le correzioni di breve periodo costringono a rivedere le stime ufficiali. I tagli dei target arrivano spesso sui minimi prima dei rally. Se l'indice quota 7.500 punti resta spazio per un rally a fine anno. Il bull market strutturale non è compromesso. Segui per l'aggiornamento.",
+   "ticker": "^GSPC",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Revisione del target per l'S&P 500 da 8.400 a 7.500 punti. Il mercato conserva una struttura rialzista di fondo.",
+   "hashtags": [
+    "#SP500",
+    "#borsa",
+    "#investimenti",
+    "#mercati",
+    "#wallstreet",
+    "#finanza"
+   ]
+  },
+  {
+   "levels": [
+    49.0,
+    120.0
+   ],
+   "history": null,
+   "title": "ELF Beauty da 49 a 120 dollari in sei mesi",
+   "hook": "ELF VOLA A 120",
+   "beats": [
+    {
+     "say": "ELF Beauty balza da 49 fino a 120 dollari.",
+     "show": "ELF VOLA A 120",
+     "figure": "120 $"
+    },
+    {
+     "say": "Il titolo ha guadagnato un altro 3,5% nella seduta odierna.",
+     "show": "GUADAGNO +3,5%",
+     "figure": "+3,5%"
+    },
+    {
+     "say": "Molti ritenevano il settore beauty troppo saturo per una crescita simile.",
+     "show": "SETTORE IN CRESCITA",
+     "figure": ""
+    },
+    {
+     "say": "Partendo da 49 dollari il prezzo punta ora con forza alla resistenza di 120.",
+     "show": "DA 49 A 120",
+     "figure": "49 $"
+    },
+    {
+     "say": "Le azioni growth di qualità sovraperformano rapidamente. Segui per l'aggiornamento.",
+     "show": "CRESCITA RAPIDA",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "Millions will be Made!",
+   "narration": "ELF Beauty balza da 49 fino a 120 dollari. Il titolo ha guadagnato un altro 3,5% nella seduta odierna. Molti ritenevano il settore beauty troppo saturo per una crescita simile. Partendo da 49 dollari il prezzo punta ora con forza alla resistenza di 120. Le azioni growth di qualità sovraperformano rapidamente. Segui per l'aggiornamento.",
+   "ticker": "ELF",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "ELF Beauty registra un raddoppio in sei mesi passando da 49 a quasi 120 dollari con fondamentali in espansione.",
+   "hashtags": [
+    "#ELF",
+    "#azioni",
+    "#investimenti",
+    "#borsa",
+    "#growth",
+    "#retail"
+   ]
+  },
+  {
+   "levels": [
+    125.0,
+    200.0,
+    274.0
+   ],
+   "history": null,
+   "title": "Palantir a 274 dollari: il target record",
+   "hook": "TARGET A 274 $",
+   "beats": [
+    {
+     "say": "Palantir vede stime target alzate a 274 dollari.",
+     "show": "TARGET A 274 $",
+     "figure": "274 $"
+    },
+    {
+     "say": "Le proiezioni stimano ricavi annuali fino a 100 miliardi di dollari.",
+     "show": "100 B DI RICAVI",
+     "figure": "100 B $"
+    },
+    {
+     "say": "I multipli P/E elevati scatenano continui dibattiti sulla valutazione.",
+     "show": "P/E ELEVATO",
+     "figure": ""
+    },
+    {
+     "say": "Mantener la crescita del 40% annuo sostiene il passaggio da 125 a 274.",
+     "show": "CRESCITA AL 40%",
+     "figure": "40%"
+    },
+    {
+     "say": "La forte adozione dell'intelligenza artificiale guida il rialzo. Segui per l'aggiornamento.",
+     "show": "SPINTA AI",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "Millions will be Made!",
+   "narration": "Palantir vede stime target alzate a 274 dollari. Le proiezioni stimano ricavi annuali fino a 100 miliardi di dollari. I multipli P/E elevati scatenano continui dibattiti sulla valutazione. Mantener la crescita del 40% annuo sostiene il passaggio da 125 a 274. La forte adozione dell'intelligenza artificiale guida il rialzo. Segui per l'aggiornamento.",
+   "ticker": "PLTR",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Nuovo target di 274 dollari su Palantir spinto da stime di crescita del 40% e contratti enterprise pluriennali.",
+   "hashtags": [
+    "#Palantir",
+    "#PLTR",
+    "#azioni",
+    "#investimenti",
+    "#AI",
+    "#tech"
+   ]
+  },
+  {
+   "levels": [
+    203.0,
+    81.0
+   ],
+   "history": null,
+   "title": "Deckers giù a 81 dollari: crollo dal picco",
+   "hook": "DECKERS -60%",
+   "beats": [
+    {
+     "say": "Deckers crolla da oltre 200 a 81 dollari.",
+     "show": "DECKERS -60%",
+     "figure": "81 $"
+    },
+    {
+     "say": "Anche Lululemon è scesa da 500 a 103 dollari dai picchi.",
+     "show": "LULULEMON A 103 $",
+     "figure": "103 $"
+    },
+    {
+     "say": "I marchi che avevano sottratto quote a Nike oggi affrontano contrazioni severe.",
+     "show": "PERDITA DI QUOTE",
+     "figure": ""
+    },
+    {
+     "say": "Il crollo da 203 a 81 dollari segnala debolezza prolungata sui consumi.",
+     "show": "SUPPORTO A 81 $",
+     "figure": "81 $"
+    },
+    {
+     "say": "La ripresa dei titoli footwear richiedera tempo. Segui per l'aggiornamento.",
+     "show": "RECOVERY LENTA",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "Millions will be Made!",
+   "narration": "Deckers crolla da oltre 200 a 81 dollari. Anche Lululemon è scesa da 500 a 103 dollari dai picchi. I marchi che avevano sottratto quote a Nike oggi affrontano contrazioni severe. Il crollo da 203 a 81 dollari segnala debolezza prolungata sui consumi. La ripresa dei titoli footwear richiedera tempo. Segui per l'aggiornamento.",
+   "ticker": "LULU",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Forte correzione nel settore abbigliamento e calzature. Deckers scende da oltre 200 a 81 dollari evidenziando forte pressione sui prezzi.",
+   "hashtags": [
+    "#Deckers",
+    "#Lululemon",
+    "#azioni",
+    "#borsa",
+    "#investimenti",
+    "#retail"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Meta Muse: stime da 213 miliardi di dollari",
+   "hook": "MUSE 213 B $",
+   "beats": [
+    {
+     "say": "Meta Muse punta a generare 213 miliardi di dollari entro il 2030.",
+     "show": "MUSE 213 B $",
+     "figure": "213 B $"
+    },
+    {
+     "say": "L'assistente AI ha raggiunto 5,2 milioni di utenti attivi giornalieri.",
+     "show": "5,2 M UTENTI",
+     "figure": "5,2 M"
+    },
+    {
+     "say": "Non è una semplice chat ma un sistema che esegue azioni reali.",
+     "show": "AI OPERATIVA",
+     "figure": ""
+    },
+    {
+     "say": "I download giornalieri sono risaliti a quota 600.000 unita.",
+     "show": "600K DOWNLOAD",
+     "figure": "600.000"
+    },
+    {
+     "say": "Meta sta costruendo la nuova piattaforma hardware e software. Segui per l'aggiornamento.",
+     "show": "NUOVA PIATTAFORMA",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "Millions will be Made!",
+   "narration": "Meta Muse punta a generare 213 miliardi di dollari entro il 2030. L'assistente AI ha raggiunto 5,2 milioni di utenti attivi giornalieri. Non è una semplice chat ma un sistema che esegue azioni reali. I download giornalieri sono risaliti a quota 600.000 unita. Meta sta costruendo la nuova piattaforma hardware e software. Segui per l'aggiornamento.",
+   "ticker": "META",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Meta accelera sull'assistente Muse con 5,2 milioni di utenti attivi e stime di ricavi fino a 213 miliardi entro il 2030.",
+   "hashtags": [
+    "#Meta",
+    "#META",
+    "#intelligenzaartificiale",
+    "#azioni",
+    "#tech",
+    "#investimenti"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Nvidia sotto stress test: resfistenza al -25%",
+   "hook": "Nvidia STRESS TEST",
+   "beats": [
+    {
+     "say": "Nvidia supera lo stress test anche con tagli del 25% ai finanziamenti.",
+     "show": "Nvidia STRESS TEST",
+     "figure": "25%"
+    },
+    {
+     "say": "La rotazione di mercato si sposta dall'hardware alle applicazioni AI.",
+     "show": "ROTAZIONE SECTOR",
+     "figure": ""
+    },
+    {
+     "say": "I timori su ritardi nelle infrastrutture creano volatilità nel breve.",
+     "show": "PAURA E VOLATILITÀ",
+     "figure": ""
+    },
+    {
+     "say": "La domanda strutturale di chip resta solida nel lungo periodo.",
+     "show": "DOMANDA SOLIDA",
+     "figure": ""
+    },
+    {
+     "say": "I fondamentali sull'hardware AI continuano a guidare il mercato. Segui per l'aggiornamento.",
+     "show": "FONDAMENTALI AI",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "Millions will be Made!",
+   "narration": "Nvidia supera lo stress test anche con tagli del 25% ai finanziamenti. La rotazione di mercato si sposta dall'hardware alle applicazioni AI. I timori su ritardi nelle infrastrutture creano volatilità nel breve. La domanda strutturale di chip resta solida nel lungo periodo. I fondamentali sull'hardware AI continuano a guidare il mercato. Segui per l'aggiornamento.",
+   "ticker": "NVDA",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Gli stress test confermano la tenuta della domanda per i chip Nvidia anche a fronte di un calo del 25% nei finanziamenti dei data center.",
+   "hashtags": [
+    "#Nvidia",
+    "#NVDA",
+    "#azioni",
+    "#semiconduttori",
+    "#AI",
+    "#investimenti"
+   ]
+  }
+ ],
+ "en": [
+  {
+   "levels": [
+    100.0,
+    600.0,
+    400.0
+   ],
+   "history": null,
+   "title": "AMD at $400: Path to $600",
+   "hook": "AMD SWINGS HARD",
+   "beats": [
+    {
+     "say": "AMD swings rapidly between $100 and $600 in broad cycles.",
+     "show": "AMD SWINGS HARD",
+     "figure": "$600"
+    },
+    {
+     "say": "Recent daily gains added nearly $92,000 to the portfolio.",
+     "show": "$92,000 DAILY GAIN",
+     "figure": "$92,000"
+    },
+    {
+     "say": "Sharp rallies often precede steep intermediate pullbacks.",
+     "show": "EXTREME VOLATILITY",
+     "figure": ""
+    },
+    {
+     "say": "If it drops from $600, key support holds firm at $400.",
+     "show": "SUPPORT AT $400",
+     "figure": "$400"
+    },
+    {
+     "say": "Disciplined accumulation wins over long horizons. Follow for updates.",
+     "show": "LONG TERM WIN",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "Millions will be Made!",
+   "narration": "AMD swings rapidly between $100 and $600 in broad cycles. Recent daily gains added nearly $92,000 to the portfolio. Sharp rallies often precede steep intermediate pullbacks. If it drops from $600, key support holds firm at $400. Disciplined accumulation wins over long horizons. Follow for updates.",
+   "ticker": "AMD",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "AMD exhibits extreme volatility between $100 and $600. Critical support rests at $400 during market pullbacks.",
+   "hashtags": [
+    "#AMD",
+    "#stocks",
+    "#investing",
+    "#semiconductors",
+    "#tech",
+    "#trading"
+   ]
+  },
+  {
+   "levels": [
+    7.0,
+    40.0,
+    200.0,
+    125.0,
+    180.0
+   ],
+   "history": null,
+   "title": "Palantir at $125: Target set at $180",
+   "hook": "PALANTIR UP 7%",
+   "beats": [
+    {
+     "say": "Palantir jumps 7% with long-term gains reaching 2,360%.",
+     "show": "PALANTIR UP 7%",
+     "figure": "+7%"
+    },
+    {
+     "say": "Shares crashed from $40 down to $7 before surging to $200.",
+     "show": "FROM $7 TO $200",
+     "figure": "$200"
+    },
+    {
+     "say": "Most retail investors panic during steep cyclical drawdowns.",
+     "show": "RETAIL PANIC",
+     "figure": ""
+    },
+    {
+     "say": "Holding support at $125 opens the way toward $180.",
+     "show": "TARGET AT $180",
+     "figure": "$180"
+    },
+    {
+     "say": "Strong stomach discipline turns volatility into major profits. Follow for updates.",
+     "show": "STAY DISCIPLINED",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "Millions will be Made!",
+   "narration": "Palantir jumps 7% with long-term gains reaching 2,360%. Shares crashed from $40 down to $7 before surging to $200. Most retail investors panic during steep cyclical drawdowns. Holding support at $125 opens the way toward $180. Strong stomach discipline turns volatility into major profits. Follow for updates.",
+   "ticker": "PLTR",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Palantir historical swings highlight deep drawdowns and explosive recoveries. Holding $125 points to a target of $180.",
+   "hashtags": [
+    "#Palantir",
+    "#PLTR",
+    "#stocks",
+    "#investing",
+    "#AI",
+    "#growthstocks"
+   ]
+  },
+  {
+   "levels": [
+    7000.0,
+    8000.0
+   ],
+   "history": null,
+   "title": "S&P 500 at 7,000: Target set at 8,000",
+   "hook": "S&P 500 TO 8,000",
+   "beats": [
+    {
+     "say": "S&P 500 holds 7,000 points targeting 8,000 next.",
+     "show": "S&P 500 TO 8,000",
+     "figure": "8,000"
+    },
+    {
+     "say": "Intermediate pullbacks are standard inside broader structural bull markets.",
+     "show": "NORMAL CORRECTION",
+     "figure": ""
+    },
+    {
+     "say": "Longer drawdowns force 90% of retail traders out of position.",
+     "show": "90% RETAIL EXIT",
+     "figure": "90%"
+    },
+    {
+     "say": "Holding key support at 7,000 maintains strong long-term upside.",
+     "show": "SUPPORT AT 7,000",
+     "figure": "7,000"
+    },
+    {
+     "say": "Disciplined buying through pullbacks creates long-term wealth. Follow for updates.",
+     "show": "LONG TERM WIN",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "Millions will be Made!",
+   "narration": "S&P 500 holds 7,000 points targeting 8,000 next. Intermediate pullbacks are standard inside broader structural bull markets. Longer drawdowns force 90% of retail traders out of position. Holding key support at 7,000 maintains strong long-term upside. Disciplined buying through pullbacks creates long-term wealth. Follow for updates.",
+   "ticker": "^GSPC",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "The S&P 500 index builds momentum toward 8,000 points while holding key support around 7,000.",
+   "hashtags": [
+    "#SP500",
+    "#stocks",
+    "#markets",
+    "#investing",
+    "#finance",
+    "#economy"
+   ]
+  },
+  {
+   "levels": [
+    8400.0,
+    7500.0
+   ],
+   "history": null,
+   "title": "S&P 500 at 7,500: Target trimmed from 8,400",
+   "hook": "TARGET CUT 7,500",
+   "beats": [
+    {
+     "say": "S&P 500 target lowered from 8,400 to 7,500 points.",
+     "show": "TARGET CUT 7,500",
+     "figure": "7,500"
+    },
+    {
+     "say": "Recent market volatility forced Wall Street to adjust short-term projections.",
+     "show": "PROJECTIONS REDUCED",
+     "figure": "8,400"
+    },
+    {
+     "say": "Lowering targets frequently marks sentiment bottoms ahead of sharp recoveries.",
+     "show": "SENTIMENT BOTTOM",
+     "figure": ""
+    },
+    {
+     "say": "At 7,500 points the risk-reward ratio strongly favors upside momentum.",
+     "show": "RISK REWARD HIGH",
+     "figure": "7,500"
+    },
+    {
+     "say": "Structural bull trends remain fully intact despite noise. Follow for updates.",
+     "show": "BULL TREND INTACT",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "Millions will be Made!",
+   "narration": "S&P 500 target lowered from 8,400 to 7,500 points. Recent market volatility forced Wall Street to adjust short-term projections. Lowering targets frequently marks sentiment bottoms ahead of sharp recoveries. At 7,500 points the risk-reward ratio strongly favors upside momentum. Structural bull trends remain fully intact despite noise. Follow for updates.",
+   "ticker": "^GSPC",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "S&P 500 price targets recalibrated to 7,500 points following recent pullbacks, laying groundwork for recovery.",
+   "hashtags": [
+    "#SP500",
+    "#stocks",
+    "#investing",
+    "#markets",
+    "#wallstreet",
+    "#economy"
+   ]
+  },
+  {
+   "levels": [
+    49.0,
+    120.0
+   ],
+   "history": null,
+   "title": "ELF Beauty from $49 to $120: Rapid surge",
+   "hook": "ELF SURGES TO $120",
+   "beats": [
+    {
+     "say": "ELF Beauty surges from $49 toward $120 per share.",
+     "show": "ELF SURGES TO $120",
+     "figure": "$120"
+    },
+    {
+     "say": "Shares added another 3.5% in today's trading session.",
+     "show": "GAINS 3.5% TODAY",
+     "figure": "+3.5%"
+    },
+    {
+     "say": "Skeptics doubted cosmetic brands could sustain aggressive growth rates.",
+     "show": "CASH FLOW GROWTH",
+     "figure": ""
+    },
+    {
+     "say": "Rising from the $49 low the chart targets $120 next.",
+     "show": "LOW $49 TO $120",
+     "figure": "$49"
+    },
+    {
+     "say": "Quality consumer growth stocks re-rate faster than expected. Follow for updates.",
+     "show": "FAST RERATING",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "Millions will be Made!",
+   "narration": "ELF Beauty surges from $49 toward $120 per share. Shares added another 3.5% in today's trading session. Skeptics doubted cosmetic brands could sustain aggressive growth rates. Rising from the $49 low the chart targets $120 next. Quality consumer growth stocks re-rate faster than expected. Follow for updates.",
+   "ticker": "ELF",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "ELF Beauty more than doubled in six months climbing from $49 to near $120 as momentum accelerating.",
+   "hashtags": [
+    "#ELF",
+    "#stocks",
+    "#investing",
+    "#retail",
+    "#growthstocks",
+    "#trading"
+   ]
+  },
+  {
+   "levels": [
+    125.0,
+    200.0,
+    274.0
+   ],
+   "history": null,
+   "title": "Palantir at $274 Target: Aggressive upside",
+   "hook": "$274 PRICE TARGET",
+   "beats": [
+    {
+     "say": "Palantir receives a massive target of $274 per share.",
+     "show": "$274 PRICE TARGET",
+     "figure": "$274"
+    },
+    {
+     "say": "Long-term projections model annual recurring revenue reaching $100 billion.",
+     "show": "$100B REVENUE TARGET",
+     "figure": "$100B"
+    },
+    {
+     "say": "Elevated valuation multiples spark fierce debates among market participants.",
+     "show": "HIGH MULTIPLES",
+     "figure": ""
+    },
+    {
+     "say": "Sustaining 40% annual revenue growth validates the move from $125 to $274.",
+     "show": "40% ANNUAL GROWTH",
+     "figure": "40%"
+    },
+    {
+     "say": "Enterprise AI contract expansion remains the primary driver. Follow for updates.",
+     "show": "AI ADOPTION WIN",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "Millions will be Made!",
+   "narration": "Palantir receives a massive target of $274 per share. Long-term projections model annual recurring revenue reaching $100 billion. Elevated valuation multiples spark fierce debates among market participants. Sustaining 40% annual revenue growth validates the move from $125 to $274. Enterprise AI contract expansion remains the primary driver. Follow for updates.",
+   "ticker": "PLTR",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Palantir target set to $274 backed by long-term expectations of 40% annual growth and $100B revenue potential.",
+   "hashtags": [
+    "#Palantir",
+    "#PLTR",
+    "#stocks",
+    "#investing",
+    "#AI",
+    "#tech"
+   ]
+  },
+  {
+   "levels": [
+    203.0,
+    81.0
+   ],
+   "history": null,
+   "title": "Deckers drops to $81: Apparel selloff",
+   "hook": "DECKERS DROPS TO $81",
+   "beats": [
+    {
+     "say": "Deckers collapses from over $200 down to $81 per share.",
+     "show": "DECKERS DROPS TO $81",
+     "figure": "$81"
+    },
+    {
+     "say": "Lululemon similarly plummeted from $500 down to $103 from highs.",
+     "show": "LULULEMON AT $103",
+     "figure": "$103"
+    },
+    {
+     "say": "Challenger brands that took Nike share now face steep growth deceleration.",
+     "show": "GROWTH SLOWDOWN",
+     "figure": ""
+    },
+    {
+     "say": "Breaking below $200 down to $81 marks an ongoing deep correction.",
+     "show": "SLIDE TO $81",
+     "figure": "$81"
+    },
+    {
+     "say": "Rebuilding valuation momentum in retail will take time. Follow for updates.",
+     "show": "SLOW RECOVERY",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "Millions will be Made!",
+   "narration": "Deckers collapses from over $200 down to $81 per share. Lululemon similarly plummeted from $500 down to $103 from highs. Challenger brands that took Nike share now face steep growth deceleration. Breaking below $200 down to $81 marks an ongoing deep correction. Rebuilding valuation momentum in retail will take time. Follow for updates.",
+   "ticker": "LULU",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Apparel and footwear stocks suffer heavy drawdowns. Deckers dropped from $203 to $81 as pandemic trends normalize.",
+   "hashtags": [
+    "#Deckers",
+    "#Lululemon",
+    "#stocks",
+    "#investing",
+    "#retail",
+    "#apparel"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Meta Muse: $213 Billion Revenue Forecast",
+   "hook": "MUSE $213B POTENTIAL",
+   "beats": [
+    {
+     "say": "Meta Muse could generate $213 billion in annual revenue by 2030.",
+     "show": "MUSE $213B POTENTIAL",
+     "figure": "$213B"
+    },
+    {
+     "say": "The AI assistant hit 5.2 million daily active users in November.",
+     "show": "5.2M DAILY USERS",
+     "figure": "5.2M"
+    },
+    {
+     "say": "It functions as an active agent performing tasks rather than simple chat.",
+     "show": "TASK AUTOMATION",
+     "figure": ""
+    },
+    {
+     "say": "Daily downloads recovered to roughly 600,000 units.",
+     "show": "600K DAILY DOWNLOADS",
+     "figure": "600,000"
+    },
+    {
+     "say": "Autonomous AI integration boosts long-term hardware adoption. Follow for updates.",
+     "show": "NEXT GEN AI",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "Millions will be Made!",
+   "narration": "Meta Muse could generate $213 billion in annual revenue by 2030. The AI assistant hit 5.2 million daily active users in November. It functions as an active agent performing tasks rather than simple chat. Daily downloads recovered to roughly 600,000 units. Autonomous AI integration boosts long-term hardware adoption. Follow for updates.",
+   "ticker": "META",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Meta's Muse assistant reaches 5.2 million daily users with projections pointing toward $213 billion annual revenue potential by 2030.",
+   "hashtags": [
+    "#Meta",
+    "#META",
+    "#AI",
+    "#stocks",
+    "#tech",
+    "#investing"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Nvidia Stress Test: Resilient at -25%",
+   "hook": "Nvidia HOLDING FIRM",
+   "beats": [
+    {
+     "say": "Nvidia infrastructure demand holds firm under a 25% funding cut.",
+     "show": "Nvidia HOLDING FIRM",
+     "figure": "25%"
+    },
+    {
+     "say": "Market sector rotations shift capital from chips into AI applications.",
+     "show": "AI ROTATION SHIFT",
+     "figure": ""
+    },
+    {
+     "say": "Geopolitical noise and data center delays cause temporary market anxiety.",
+     "show": "TEMPORARY ANXIETY",
+     "figure": ""
+    },
+    {
+     "say": "Long-term supply and demand dynamics remain structural and positive.",
+     "show": "STRONG DEMAND",
+     "figure": ""
+    },
+    {
+     "say": "Core hardware dominance underpins the semiconductor expansion. Follow for updates.",
+     "show": "SEMICONDUCTOR LEAD",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "Millions will be Made!",
+   "narration": "Nvidia infrastructure demand holds firm under a 25% funding cut. Market sector rotations shift capital from chips into AI applications. Geopolitical noise and data center delays cause temporary market anxiety. Long-term supply and demand dynamics remain structural and positive. Core hardware dominance underpins the semiconductor expansion. Follow for updates.",
+   "ticker": "NVDA",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Nvidia stress test proves semiconductor demand remains robust despite prospective 25% reductions in data center financing.",
+   "hashtags": [
+    "#Nvidia",
+    "#NVDA",
+    "#semiconductors",
+    "#stocks",
+    "#AI",
+    "#investing"
+   ]
+  }
+ ],
+ "carousels": {
+  "it": {
+   "topic": "S&P 500 e Titoli Tech",
+   "caption": "Analisi dei livelli chiave su S&P 500, AMD, Palantir e Meta tra volatilità e stime di crescita. Segui per l'aggiornamento di domani.",
+   "sentiment": "bullish",
+   "ticker": "^GSPC",
+   "slides": [
+    {
+     "title": "S&P 500 E TECH A 8.000",
+     "body": "Ecco i livelli chiave e le proiezioni fondamentali sui principali titoli dei mercati finanziari."
+    },
+    {
+     "title": "AMD: SUPPORTO A 400 $",
+     "body": "AMD oscilla tra 100 e 600 dollari. Un eventuale ritracciamento trova il primo supporto critico a quota 400 dollari."
+    },
+    {
+     "title": "PALANTIR: TARGET A 274 $",
+     "body": "Con il 40% di crescita annua e il supporto a 125 dollari, le stime puntano al target di 274 dollari."
+    },
+    {
+     "title": "S&P 500: TARGET 8.000",
+     "body": "L'indice S&P 500 difende i 7.000 punti. I cali intermedi non intaccano la rotta verso quota 8.000."
+    },
+    {
+     "title": "META MUSE: 213 B $",
+     "body": "L'assistente AI di Meta supera 5,2 milioni di utenti giornalieri con potenziale fino a 213 miliardi entro il 2030."
+    },
+    {
+     "title": "S&P 500 E AI CRESPONO",
+     "body": "I ritracciamenti di breve offrono opportunità su aziende leader con forte crescita. Segui per l'aggiornamento di domani."
+    }
+   ],
+   "hashtags": [
+    "#SP500",
+    "#AMD",
+    "#Palantir",
+    "#Meta",
+    "#Nvidia",
+    "#azioni",
+    "#investimenti",
+    "#borsa"
+   ]
+  },
+  "en": {
+   "topic": "S&P 500 and Tech Outlook",
+   "caption": "Key technical levels and structural updates on S&P 500, AMD, Palantir, and Meta amid market pullbacks. Follow for tomorrow's update.",
+   "sentiment": "bullish",
+   "ticker": "^GSPC",
+   "slides": [
+    {
+     "title": "S&P 500 AND TECH LEVELS",
+     "body": "Key setup levels and growth projections driving the current equity market."
+    },
+    {
+     "title": "AMD: $400 CRITICAL SUPPORT",
+     "body": "AMD moves between $100 and $600. A pullback from high levels targets support around $400."
+    },
+    {
+     "title": "PALANTIR: $274 TARGET",
+     "body": "Backed by 40% growth rates and strong contract velocity, upside targets expand toward $274."
+    },
+    {
+     "title": "S&P 500: PATH TO 8,000",
+     "body": "Holding key support at 7,000 points keeps the long-term target of 8,000 firmly in sight."
+    },
+    {
+     "title": "META MUSE: $213B POTENTIAL",
+     "body": "Meta Muse hits 5.2 million daily users with revenue estimates reaching $213 billion by 2030."
+    },
+    {
+     "title": "DISCIPLINED INVESTING WINS",
+     "body": "Market volatility creates prime entry windows for quality market leaders. Follow for tomorrow's update."
+    }
+   ],
+   "hashtags": [
+    "#SP500",
+    "#AMD",
+    "#Palantir",
+    "#Meta",
+    "#Nvidia",
+    "#stocks",
+    "#investing",
+    "#markets"
+   ]
+  }
+ }
+}

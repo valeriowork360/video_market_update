@@ -1,0 +1,818 @@
+{
+ "it": [
+  {
+   "levels": [
+    7400.0
+   ],
+   "history": null,
+   "title": "S&P 500 a quota 7.400: bivio decisivo sui future",
+   "hook": "S&P 500 7.400",
+   "beats": [
+    {
+     "say": "S&P 500 future a quota 7.400: siamo al test del ritracciamento.",
+     "show": "S&P 500 7.400",
+     "figure": "7.400"
+    },
+    {
+     "say": "Il rimbalzo dai minimi locali ha riportato le quotazioni al 50% esatto della discesa recente.",
+     "show": "FIBONACCI 50%",
+     "figure": "50%"
+    },
+    {
+     "say": "Non è ancora una rottura rialzista confermata, ma un test tecnico cruciale.",
+     "show": "TEST CRUCIALE",
+     "figure": ""
+    },
+    {
+     "say": "Se il prezzo supera 7.400 punti con volumi, la strada verso i massimi resta aperta.",
+     "show": "SOPRA 7.400",
+     "figure": "7.400"
+    },
+    {
+     "say": "Un rifiuto netto su questo livello confermerebbe un nuovo massimo decrescente.",
+     "show": "RISCHIO RIGETTO",
+     "figure": ""
+    },
+    {
+     "say": "La chiusura settimanale definirà la direzione del trend. Segui per aggiornamenti.",
+     "show": "TREND DECISIVO",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "The Hidden Trigger Breaking US Stocks and Crushing US Housing",
+   "narration": "S&P 500 future a quota 7.400: siamo al test del ritracciamento. Il rimbalzo dai minimi locali ha riportato le quotazioni al 50% esatto della discesa recente. Non è ancora una rottura rialzista confermata, ma un test tecnico cruciale. Se il prezzo supera 7.400 punti con volumi, la strada verso i massimi resta aperta. Un rifiuto netto su questo livello confermerebbe un nuovo massimo decrescente. La chiusura settimanale definirà la direzione del trend. Segui per aggiornamenti.",
+   "ticker": "ES=F",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "S&P 500 futures al test cruciale di quota 7.400 punti. Una violazione apre a nuovi massimi, un rigetto chiama correzione.",
+   "hashtags": [
+    "#SP500",
+    "#trading",
+    "#future",
+    "#finanza",
+    "#borsa"
+   ]
+  },
+  {
+   "levels": [
+    28300.0
+   ],
+   "history": null,
+   "title": "Nasdaq a 28.300 punti: la resistenza che blocca il rally",
+   "hook": "Nasdaq 28.300",
+   "beats": [
+    {
+     "say": "Nasdaq future fermo a 28.300 punti: il rally incontra il muro.",
+     "show": "Nasdaq 28.300",
+     "figure": "28.300"
+    },
+    {
+     "say": "Il recupero degli ultimi giorni ha costruito minimi crescenti nel breve periodo.",
+     "show": "MINIMI CRESCENTI",
+     "figure": ""
+    },
+    {
+     "say": "Questo movimento resta una semplice oscillazione all'interno di un canale laterale.",
+     "show": "RANGE LATERALE",
+     "figure": ""
+    },
+    {
+     "say": "Senza una chiusura decisa sopra 28.300 punti non esiste inversione strutturale.",
+     "show": "MURO RESISTENZA",
+     "figure": "28.300"
+    },
+    {
+     "say": "Se la resistenza respinge il prezzo, la liquidità tornerà a cercare i minimi.",
+     "show": "RISCHIO PULLBACK",
+     "figure": ""
+    },
+    {
+     "say": "Osserviamo la reazione volumetrica sui massimi. Segui per aggiornamenti.",
+     "show": "VOLUMI CHIAVE",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "The Hidden Trigger Breaking US Stocks and Crushing US Housing",
+   "narration": "Nasdaq future fermo a 28.300 punti: il rally incontra il muro. Il recupero degli ultimi giorni ha costruito minimi crescenti nel breve periodo. Questo movimento resta una semplice oscillazione all'interno di un canale laterale. Senza una chiusura decisa sopra 28.300 punti non esiste inversione strutturale. Se la resistenza respinge il prezzo, la liquidità tornerà a cercare i minimi. Osserviamo la reazione volumetrica sui massimi. Segui per aggiornamenti.",
+   "ticker": "NQ=F",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Il Nasdaq tenta il rimbalzo ma la resistenza a 28.300 punti resta inviolata. Servono volumi per confermare il trend.",
+   "hashtags": [
+    "#Nasdaq",
+    "#tecnologia",
+    "#future",
+    "#investimenti",
+    "#trading"
+   ]
+  },
+  {
+   "levels": [
+    105.0
+   ],
+   "history": {
+    "symbol": "DX-Y.NYB",
+    "start": "2022-01",
+    "end": "2027-12"
+   },
+   "title": "Dollaro a quota 105: rimbalzo anomalo senza volumi",
+   "hook": "DOLLARO A 105",
+   "beats": [
+    {
+     "say": "Indice del dollaro verso quota 105: rimbalzo del 15% dai minimi.",
+     "show": "DOLLARO A 105",
+     "figure": "105"
+    },
+    {
+     "say": "Dal picco di 113 nel 2022 il dollaro era sceso a 97 in 40 mesi.",
+     "show": "CICLO 2022",
+     "figure": "113"
+    },
+    {
+     "say": "Quota 105 rappresenta esattamente la metà dell'intera discesa pluriennale.",
+     "show": "METÀ RECUPERATA",
+     "figure": "-15%"
+    },
+    {
+     "say": "I volumi mensili sono in netto calo: la forza riflette la debolezza di euro e yen.",
+     "show": "VOLUMI DEBOLI",
+     "figure": ""
+    },
+    {
+     "say": "Sopra 105 la stretta monetaria globale aumenterà la pressione sui mercati.",
+     "show": "LIQUIDITÀ STRETTA",
+     "figure": "105"
+    },
+    {
+     "say": "La rotazione valutaria globale è già in corso. Segui per aggiornamenti.",
+     "show": "ROTAZIONE VALUTE",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "The Hidden Trigger Breaking US Stocks and Crushing US Housing",
+   "narration": "Indice del dollaro verso quota 105: rimbalzo del 15% dai minimi. Dal picco di 113 nel 2022 il dollaro era sceso a 97 in 40 mesi. Quota 105 rappresenta esattamente la metà dell'intera discesa pluriennale. I volumi mensili sono in netto calo: la forza riflette la debolezza di euro e yen. Sopra 105 la stretta monetaria globale aumenterà la pressione sui mercati. La rotazione valutaria globale è già in corso. Segui per aggiornamenti.",
+   "ticker": "DX-Y.NYB",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Il Dollar Index risale verso quota 105 nonostante i volumi deboli. La salita è guidata dalla debolezza di euro e yen.",
+   "hashtags": [
+    "#dollaro",
+    "#DXY",
+    "#valute",
+    "#forex",
+    "#macroeconomia"
+   ]
+  },
+  {
+   "levels": [
+    5.07,
+    5.5
+   ],
+   "history": null,
+   "title": "Rendimenti USA al 5,07%: minaccia concreta a quota 5,5%",
+   "hook": "RENDIMENTI AL 5%",
+   "beats": [
+    {
+     "say": "Rendimento decennale USA al 5,07%: i tassi puntano a quota 5,5%.",
+     "show": "RENDIMENTI AL 5%",
+     "figure": "5,07%"
+    },
+    {
+     "say": "Il trentennale americano viaggia già al 5,42%, vicino alla resistenza critica.",
+     "show": "TRENTENNALE 5,42%",
+     "figure": "5,42%"
+    },
+    {
+     "say": "Un rendimento privo di rischio oltre il 5% drena liquidità da azioni e metalli.",
+     "show": "LIQUIDITÀ IN FUGA",
+     "figure": "5%"
+    },
+    {
+     "say": "Se i dati sull'inflazione spingono i rendimenti sopra il 5,5%, la correzione accelera.",
+     "show": "RESISTENZA 5,5%",
+     "figure": "5,5%"
+    },
+    {
+     "say": "L'obbligazionario domina la scena macroeconomica attuale. Segui per aggiornamenti.",
+     "show": "TASSI DECISIVI",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "The Hidden Trigger Breaking US Stocks and Crushing US Housing",
+   "narration": "Rendimento decennale USA al 5,07%: i tassi puntano a quota 5,5%. Il trentennale americano viaggia già al 5,42%, vicino alla resistenza critica. Un rendimento privo di rischio oltre il 5% drena liquidità da azioni e metalli. Se i dati sull'inflazione spingono i rendimenti sopra il 5,5%, la correzione accelera. L'obbligazionario domina la scena macroeconomica attuale. Segui per aggiornamenti.",
+   "ticker": "US10Y",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "I rendimenti obbligazionari americani salgono oltre il 5% e puntano alla soglia del 5,5%, prosciugando liquidità dai mercati azionari.",
+   "hashtags": [
+    "#obbligazioni",
+    "#tassi",
+    "#fed",
+    "#inflazione",
+    "#mercati"
+   ]
+  },
+  {
+   "levels": [
+    5600.0,
+    3600.0
+   ],
+   "history": null,
+   "title": "Oro da 5.600 a 3.600 dollari: la pressione dei rendimenti",
+   "hook": "ORO 5.600$",
+   "beats": [
+    {
+     "say": "Oro respinto dai 5.600 dollari: il supporto chiave scende a 3.600.",
+     "show": "ORO 5.600$",
+     "figure": "5.600 $"
+    },
+    {
+     "say": "La salita dei tassi sui titoli di Stato drena flussi dai metalli preziosi.",
+     "show": "PRESSIONE TASSI",
+     "figure": ""
+    },
+    {
+     "say": "Le vendite sui contratti cartacei superano la domanda fisica fino a 300 volte.",
+     "show": "CARTA VS FISICO",
+     "figure": "300x"
+    },
+    {
+     "say": "Se il rendimento obbligazionario resta elevato, il prezzo rischia un test a 3.600.",
+     "show": "SUPPORTO 3.600$",
+     "figure": "3.600 $"
+    },
+    {
+     "say": "Senza rendimento cedolare l'oro fatica contro i bond. Segui per aggiornamenti.",
+     "show": "ORO SOTTO TIRO",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "The Hidden Trigger Breaking US Stocks and Crushing US Housing",
+   "narration": "Oro respinto dai 5.600 dollari: il supporto chiave scende a 3.600. La salita dei tassi sui titoli di Stato drena flussi dai metalli preziosi. Le vendite sui contratti cartacei superano la domanda fisica fino a 300 volte. Se il rendimento obbligazionario resta elevato, il prezzo rischia un test a 3.600. Senza rendimento cedolare l'oro fatica contro i bond. Segui per aggiornamenti.",
+   "ticker": "GC=F",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "L'oro ritraccia dal picco di 5.600 dollari mentre i rendimenti obbligazionari salgono. Livello di supporto a 3.600 dollari.",
+   "hashtags": [
+    "#oro",
+    "#materieprime",
+    "#investimenti",
+    "#metalli",
+    "#inflazione"
+   ]
+  },
+  {
+   "levels": [
+    5.0,
+    7.1
+   ],
+   "history": null,
+   "title": "Mutui USA sopra il 7%: blocco totale sull'immobiliare",
+   "hook": "MUTUI AL 7,1%",
+   "beats": [
+    {
+     "say": "Mutui americani al 7,1%: il costo del debito immobiliare esplode.",
+     "show": "MUTUI AL 7,1%",
+     "figure": "7,1%"
+    },
+    {
+     "say": "I tassi fissi a 30 anni hanno abbandonato definitivamente l'era sotto il 5%.",
+     "show": "ADDIO AL 5%",
+     "figure": "5,0%"
+    },
+    {
+     "say": "L'accessibilità economica è crollata, bloccando sia i compratori sia le vendite.",
+     "show": "MERCATO FERMO",
+     "figure": ""
+    },
+    {
+     "say": "Con tassi sopra il 7% le transazioni crollano e la liquidità scompare.",
+     "show": "LIQUIDITÀ ZERO",
+     "figure": "7%"
+    },
+    {
+     "say": "L'impatto sui valori immobiliari sarà inevitabile. Segui per aggiornamenti.",
+     "show": "IMPATTO PREZZI",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "The Hidden Trigger Breaking US Stocks and Crushing US Housing",
+   "narration": "Mutui americani al 7,1%: il costo del debito immobiliare esplode. I tassi fissi a 30 anni hanno abbandonato definitivamente l'era sotto il 5%. L'accessibilità economica è crollata, bloccando sia i compratori sia le vendite. Con tassi sopra il 7% le transazioni crollano e la liquidità scompare. L'impatto sui valori immobiliari sarà inevitabile. Segui per aggiornamenti.",
+   "ticker": null,
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "I tassi sui mutui a 30 anni negli Stati Uniti toccano il 7,1%. Il mercato immobiliare affronta una pesante crisi di liquidità.",
+   "hashtags": [
+    "#mutui",
+    "#immobiliare",
+    "#tassi",
+    "#economia",
+    "#realestate"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Immobiliare USA: 750 miliardi di debito in scadenza",
+   "hook": "DEBITO 750 MLD",
+   "beats": [
+    {
+     "say": "Immobiliare commerciale USA: 750 miliardi di debito scadono entro il 2028.",
+     "show": "DEBITO 750 MLD",
+     "figure": "750 mld $"
+    },
+    {
+     "say": "Tra il 2026 e il 2028 scatta la concentrazione massima di rifinanziamenti.",
+     "show": "FINESTRA 2026-2028",
+     "figure": "2026-2028"
+    },
+    {
+     "say": "Rifinanziare prestiti stipulati con tassi all'1% a tassi attuali oltre il 6% genera perdite enormi.",
+     "show": "TASSI TRIPLICATI",
+     "figure": ">6%"
+    },
+    {
+     "say": "Il volume di crediti deteriorati rischia di sfiorare mille miliardi di dollari.",
+     "show": "RISCHIO 1.000 MLD",
+     "figure": "1.000 mld $"
+    },
+    {
+     "say": "Questa scadenza rappresenta il principale rischio sistemico. Segui per aggiornamenti.",
+     "show": "RISCHIO SISTEMICO",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "The Hidden Trigger Breaking US Stocks and Crushing US Housing",
+   "narration": "Immobiliare commerciale USA: 750 miliardi di debito scadono entro il 2028. Tra il 2026 e il 2028 scatta la concentrazione massima di rifinanziamenti. Rifinanziare prestiti stipulati con tassi all'1% a tassi attuali oltre il 6% genera perdite enormi. Il volume di crediti deteriorati rischia di sfiorare mille miliardi di dollari. Questa scadenza rappresenta il principale rischio sistemico. Segui per aggiornamenti.",
+   "ticker": null,
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Circa 750 miliardi di dollari di debito immobiliare commerciale scadono tra il 2026 e il 2028: il nodo tassi minaccia il settore.",
+   "hashtags": [
+    "#immobiliare",
+    "#banche",
+    "#debito",
+    "#crisi",
+    "#finanza"
+   ]
+  }
+ ],
+ "en": [
+  {
+   "levels": [
+    7400.0
+   ],
+   "history": null,
+   "title": "S&P 500 at 7,400: Critical Retracement Test",
+   "hook": "S&P 500 7,400",
+   "beats": [
+    {
+     "say": "S&P 500 futures hit 7,400: the critical midpoint test is here.",
+     "show": "S&P 500 7,400",
+     "figure": "7,400"
+    },
+    {
+     "say": "The recovery off recent lows brings price right to the 50% retracement level.",
+     "show": "50% RETRACEMENT",
+     "figure": "50%"
+    },
+    {
+     "say": "This bounce is not a full trend reversal until resistance breaks convincingly.",
+     "show": "NO BREAKOUT YET",
+     "figure": ""
+    },
+    {
+     "say": "If price pushes above 7,400, momentum targets the cycle highs immediately.",
+     "show": "ABOVE 7,400",
+     "figure": "7,400"
+    },
+    {
+     "say": "Rejection at 7,400 sets up another lower high across daily charts.",
+     "show": "REJECTION RISK",
+     "figure": ""
+    },
+    {
+     "say": "The weekly close will confirm the next macro move. Follow for updates.",
+     "show": "CRITICAL CLOSE",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "The Hidden Trigger Breaking US Stocks and Crushing US Housing",
+   "narration": "S&P 500 futures hit 7,400: the critical midpoint test is here. The recovery off recent lows brings price right to the 50% retracement level. This bounce is not a full trend reversal until resistance breaks convincingly. If price pushes above 7,400, momentum targets the cycle highs immediately. Rejection at 7,400 sets up another lower high across daily charts. The weekly close will confirm the next macro move. Follow for updates.",
+   "ticker": "ES=F",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "S&P 500 futures are testing the key 50% retracement at 7,400 points. Watch the daily close for confirmation.",
+   "hashtags": [
+    "#SP500",
+    "#futures",
+    "#stocks",
+    "#trading",
+    "#markets"
+   ]
+  },
+  {
+   "levels": [
+    28300.0
+   ],
+   "history": null,
+   "title": "Nasdaq at 28,300: Heavy Resistance Stalls the Rally",
+   "hook": "Nasdaq 28,300",
+   "beats": [
+    {
+     "say": "Nasdaq futures test 28,300: buyers face a wall of supply.",
+     "show": "Nasdaq 28,300",
+     "figure": "28,300"
+    },
+    {
+     "say": "Recent daily gains formed a higher low inside the ongoing correction.",
+     "show": "SHORT-TERM BOUNCE",
+     "figure": ""
+    },
+    {
+     "say": "The entire advance remains a consolidation bounce inside a wider trading range.",
+     "show": "TRADING RANGE",
+     "figure": ""
+    },
+    {
+     "say": "A breakout above 28,300 points is required to re-establish bullish momentum.",
+     "show": "KEY CEILING",
+     "figure": "28,300"
+    },
+    {
+     "say": "Failure to clear 28,300 exposes the index to renewed downside pressure.",
+     "show": "PULLBACK RISK",
+     "figure": ""
+    },
+    {
+     "say": "Watch volume confirmation closely around this ceiling. Follow for updates.",
+     "show": "WATCH SUPPLY",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "The Hidden Trigger Breaking US Stocks and Crushing US Housing",
+   "narration": "Nasdaq futures test 28,300: buyers face a wall of supply. Recent daily gains formed a higher low inside the ongoing correction. The entire advance remains a consolidation bounce inside a wider trading range. A breakout above 28,300 points is required to re-establish bullish momentum. Failure to clear 28,300 exposes the index to renewed downside pressure. Watch volume confirmation closely around this ceiling. Follow for updates.",
+   "ticker": "NQ=F",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Nasdaq futures rebound into key resistance at 28,300 points. Bullish continuation requires a clean daily breakout.",
+   "hashtags": [
+    "#Nasdaq",
+    "#techstocks",
+    "#trading",
+    "#markets",
+    "#futures"
+   ]
+  },
+  {
+   "levels": [
+    105.0
+   ],
+   "history": {
+    "symbol": "DX-Y.NYB",
+    "start": "2022-01",
+    "end": "2027-12"
+   },
+   "title": "Dollar Index at 105: Volume Declines as Price Rallies",
+   "hook": "DOLLAR HITS 105",
+   "beats": [
+    {
+     "say": "Dollar Index approaches 105: reclaiming half of its 40-month decline.",
+     "show": "DOLLAR HITS 105",
+     "figure": "105"
+    },
+    {
+     "say": "After topping at 113 in late 2022, the index dropped 15% to 97.",
+     "show": "CYCLE CORRECTION",
+     "figure": "-15%"
+    },
+    {
+     "say": "The 105 level marks the exact midpoint of that multi-year correction.",
+     "show": "50% RETRACEMENT",
+     "figure": "105"
+    },
+    {
+     "say": "Monthly volume is drying up, proving this move stems from foreign currency weakness.",
+     "show": "WEAK VOLUME",
+     "figure": ""
+    },
+    {
+     "say": "Holding above 105 drains liquidity directly from risk assets and precious metals.",
+     "show": "LIQUIDITY DRAIN",
+     "figure": ""
+    },
+    {
+     "say": "Watch currency stress spill across asset classes. Follow for updates.",
+     "show": "MONITOR DXY",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "The Hidden Trigger Breaking US Stocks and Crushing US Housing",
+   "narration": "Dollar Index approaches 105: reclaiming half of its 40-month decline. After topping at 113 in late 2022, the index dropped 15% to 97. The 105 level marks the exact midpoint of that multi-year correction. Monthly volume is drying up, proving this move stems from foreign currency weakness. Holding above 105 drains liquidity directly from risk assets and precious metals. Watch currency stress spill across asset classes. Follow for updates.",
+   "ticker": "DX-Y.NYB",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "The U.S. Dollar Index pushes toward 105 on falling volume, fueled by euro and yen weakness rather than aggressive buying.",
+   "hashtags": [
+    "#DollarIndex",
+    "#DXY",
+    "#forex",
+    "#macro",
+    "#currencies"
+   ]
+  },
+  {
+   "levels": [
+    5.07,
+    5.5
+   ],
+   "history": null,
+   "title": "US 10-Year Yield at 5.07%: Approaching 5.5% Danger Zone",
+   "hook": "YIELDS HIT 5.07%",
+   "beats": [
+    {
+     "say": "U.S. 10-year yield hits 5.07%: closing in on 5.5% resistance.",
+     "show": "YIELDS HIT 5.07%",
+     "figure": "5.07%"
+    },
+    {
+     "say": "The 30-year bond yield has already reached 5.42% across fixed income.",
+     "show": "30-YEAR AT 5.42%",
+     "figure": "5.42%"
+    },
+    {
+     "say": "Risk-free yields above 5% pull capital straight out of stocks and crypto.",
+     "show": "LIQUIDITY SQUEEZE",
+     "figure": "5%"
+    },
+    {
+     "say": "A breakout above 5.5% on hot inflation data signals broader economic tightening.",
+     "show": "5.5% CEILING",
+     "figure": "5.5%"
+    },
+    {
+     "say": "Bond yields dictate the direction of equities. Follow for updates.",
+     "show": "YIELDS LEAD",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "The Hidden Trigger Breaking US Stocks and Crushing US Housing",
+   "narration": "U.S. 10-year yield hits 5.07%: closing in on 5.5% resistance. The 30-year bond yield has already reached 5.42% across fixed income. Risk-free yields above 5% pull capital straight out of stocks and crypto. A breakout above 5.5% on hot inflation data signals broader economic tightening. Bond yields dictate the direction of equities. Follow for updates.",
+   "ticker": "US10Y",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "U.S. government bond yields surge past 5% toward major resistance at 5.5%, increasing the drag on equity valuations.",
+   "hashtags": [
+    "#BondYields",
+    "#bonds",
+    "#interestrates",
+    "#Fed",
+    "#macro"
+   ]
+  },
+  {
+   "levels": [
+    5600.0,
+    3600.0
+   ],
+   "history": null,
+   "title": "Gold Drops from $5,600: Watching the $3,600 Support Level",
+   "hook": "GOLD AT $5,600",
+   "beats": [
+    {
+     "say": "Gold rejected at $5,600: the next major support sits at $3,600.",
+     "show": "GOLD AT $5,600",
+     "figure": "$5,600"
+    },
+    {
+     "say": "Soaring government bond yields are creating severe headwinds for non-yielding assets.",
+     "show": "RISING YIELDS",
+     "figure": ""
+    },
+    {
+     "say": "Paper market volume is outpacing physical buying by up to 300 times.",
+     "show": "PAPER SELLING",
+     "figure": "300x"
+    },
+    {
+     "say": "If yields hold their highs, gold faces extended consolidation toward $3,600.",
+     "show": "KEY SUPPORT",
+     "figure": "$3,600"
+    },
+    {
+     "say": "The yield spike keeps precious metals defensive. Follow for updates.",
+     "show": "METALS SQUEEZE",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "The Hidden Trigger Breaking US Stocks and Crushing US Housing",
+   "narration": "Gold rejected at $5,600: the next major support sits at $3,600. Soaring government bond yields are creating severe headwinds for non-yielding assets. Paper market volume is outpacing physical buying by up to 300 times. If yields hold their highs, gold faces extended consolidation toward $3,600. The yield spike keeps precious metals defensive. Follow for updates.",
+   "ticker": "GC=F",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Gold pulls back from $5,600 highs as competitive bond yields reduce demand for zero-yield commodities. Support rests near $3,600.",
+   "hashtags": [
+    "#gold",
+    "#preciousmetals",
+    "#commodities",
+    "#yields",
+    "#trading"
+   ]
+  },
+  {
+   "levels": [
+    5.0,
+    7.1
+   ],
+   "history": null,
+   "title": "US Mortgages Hit 7.1%: Housing Freeze Deepens",
+   "hook": "MORTGAGES 7.1%",
+   "beats": [
+    {
+     "say": "U.S. mortgage rates hit 7.1%: borrowing costs crush property demand.",
+     "show": "MORTGAGES 7.1%",
+     "figure": "7.1%"
+    },
+    {
+     "say": "The era of sub-5% fixed borrowing rates is definitively behind us.",
+     "show": "SUB-5% ERA ENDS",
+     "figure": "5.0%"
+    },
+    {
+     "say": "Severe affordability constraints have frozen transactions for both buyers and sellers.",
+     "show": "HOUSING FROZEN",
+     "figure": ""
+    },
+    {
+     "say": "Maintaining rates above 7% guarantees depressed sales volumes across the sector.",
+     "show": "VOLUME SQUEEZE",
+     "figure": "7.1%"
+    },
+    {
+     "say": "Valuation adjustments across real estate are underway. Follow for updates.",
+     "show": "WATCH PRICES",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "The Hidden Trigger Breaking US Stocks and Crushing US Housing",
+   "narration": "U.S. mortgage rates hit 7.1%: borrowing costs crush property demand. The era of sub-5% fixed borrowing rates is definitively behind us. Severe affordability constraints have frozen transactions for both buyers and sellers. Maintaining rates above 7% guarantees depressed sales volumes across the sector. Valuation adjustments across real estate are underway. Follow for updates.",
+   "ticker": null,
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "U.S. 30-year fixed mortgages surge to 7.1%, locking up transaction volume and putting heavy pressure on property valuations.",
+   "hashtags": [
+    "#mortgages",
+    "#realestate",
+    "#housingmarket",
+    "#interestrates",
+    "#macro"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Commercial Real Estate: $750B Debt Cliff Looms",
+   "hook": "$750B CLIFF",
+   "beats": [
+    {
+     "say": "Commercial real estate faces $750 billion in maturing debt by 2028.",
+     "show": "$750B CLIFF",
+     "figure": "$750B"
+    },
+    {
+     "say": "The peak window of loan maturities hits hard between 2026 and 2028.",
+     "show": "2026-2028 WINDOW",
+     "figure": "2026-2028"
+    },
+    {
+     "say": "Refinancing low-rate debt in a high-rate environment forces distressed asset sales.",
+     "show": "REFINANCING RISK",
+     "figure": ""
+    },
+    {
+     "say": "Total distressed loan exposure could reach up to $1 trillion.",
+     "show": "$1 TRILLION AT RISK",
+     "figure": "$1T"
+    },
+    {
+     "say": "Commercial debt maturities remain a major systemic trigger. Follow for updates.",
+     "show": "SYSTEMIC THREAT",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "The Hidden Trigger Breaking US Stocks and Crushing US Housing",
+   "narration": "Commercial real estate faces $750 billion in maturing debt by 2028. The peak window of loan maturities hits hard between 2026 and 2028. Refinancing low-rate debt in a high-rate environment forces distressed asset sales. Total distressed loan exposure could reach up to $1 trillion. Commercial debt maturities remain a major systemic trigger. Follow for updates.",
+   "ticker": null,
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Three-quarters of a trillion dollars in commercial property loans must refinance into high interest rates by 2028.",
+   "hashtags": [
+    "#commercialrealestate",
+    "#debt",
+    "#banking",
+    "#realestate",
+    "#macro"
+   ]
+  }
+ ],
+ "carousels": {
+  "it": {
+   "topic": "Svolta macro tra tassi e mercati",
+   "caption": "I rendimenti obbligazionari americani oltre il 5% e la stretta sui mutui condizionano azioni, oro e immobiliare. Ecco i livelli tecnici e le scadenze critiche da monitorare. Segui per l'aggiornamento di domani.",
+   "sentiment": "bearish",
+   "ticker": "^GSPC",
+   "slides": [
+    {
+     "title": "Tassi al 5%: mercati sotto assedio",
+     "body": "Rendimenti obbligazionari, dollaro e scadenze di debito mettono alla prova azioni e immobiliare. Ecco i livelli decisivi."
+    },
+    {
+     "title": "S&P 500 al bivio 7.400",
+     "body": "Il future testa il ritracciamento del 50%. Senza un superamento stabile di 7.400 punti il rischio rigetto resta elevato."
+    },
+    {
+     "title": "Nasdaq bloccato a 28.300",
+     "body": "I minimi crescenti non bastano: 28.300 punti segnano il tetto del canale. Solo una rottura decisa confermerà il trend."
+    },
+    {
+     "title": "Rendimenti USA sopra il 5%",
+     "body": "Il decennale al 5,07% e il trentennale al 5,42% sottraggono liquidità a borsa e oro, puntando alla resistenza del 5,5%."
+    },
+    {
+     "title": "Mutui al 7,1% e debito",
+     "body": "I mutui congelano le compravendite, mentre 750 miliardi di debito immobiliare commerciale dovranno essere rifinanziati entro il 2028."
+    },
+    {
+     "title": "La conclusione operativa",
+     "body": "La liquidità si restringe e i rendimenti governativi guidano la direzione dei mercati. Segui per l'aggiornamento di domani."
+    }
+   ],
+   "hashtags": [
+    "#macroeconomia",
+    "#borsa",
+    "#tassi",
+    "#SP500",
+    "#obbligazioni",
+    "#investimenti",
+    "#immobiliare",
+    "#inflazione"
+   ]
+  },
+  "en": {
+   "topic": "Macro Yield Surge Pressure",
+   "caption": "Rising bond yields, Dollar Index strength, and a $750 billion real estate debt maturity window are tightening liquidity across all asset classes. Here are the technical setups to watch. Follow for tomorrow's update.",
+   "sentiment": "bearish",
+   "ticker": "^GSPC",
+   "slides": [
+    {
+     "title": "Yields at 5%: Markets Under Pressure",
+     "body": "Surging bond rates and tightening liquidity put stocks, metals, and real estate at a critical turning point."
+    },
+    {
+     "title": "S&P 500 at 7,400 Resistance",
+     "body": "Futures are testing the 50% retracement level. A clean break higher is required to prevent a lower high setup."
+    },
+    {
+     "title": "Nasdaq Capped at 28,300",
+     "body": "Recent gains are still a range bounce. Price must break through 28,300 points to restart bullish momentum."
+    },
+    {
+     "title": "Treasury Yields Target 5.5%",
+     "body": "The 10-year yield at 5.07% pulls capital away from risk assets, with macro resistance looming at 5.5%."
+    },
+    {
+     "title": "Mortgages Hit 7.1% Peak",
+     "body": "Borrowing costs freeze real estate while $750 billion in commercial property debt matures between 2026 and 2028."
+    },
+    {
+     "title": "The Strategic Takeaway",
+     "body": "Fixed income yields now dictate cross-asset liquidity. Respect resistance levels. Follow for tomorrow's update."
+    }
+   ],
+   "hashtags": [
+    "#macroeconomics",
+    "#stockmarket",
+    "#bondyields",
+    "#SP500",
+    "#realestate",
+    "#investing",
+    "#interestrates",
+    "#trading"
+   ]
+  }
+ }
+}
