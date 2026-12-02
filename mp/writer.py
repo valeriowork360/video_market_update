@@ -117,27 +117,67 @@ SHORT_RULES = """HOW A SHORT IS BUILT - follow exactly:
 - "figure" = the one key number of the beat as written on screen ("-7%", "68.700 $") or "".
 - Every sentence is short. One idea per beat. The viewer decides in the first 2 seconds."""
 
+SHORT_RULES_REASONING = """HOW A SHORT IS BUILT - follow exactly:
+- 5-7 beats, 70-110 words in total: ONE line of reasoning told from start to end, so the viewer
+  understands it and keeps thinking about it.
+  1 HOOK     max 12 words. A striking observation, a fact from the past or a contradiction
+             ("Nel 2000 tutti dicevano che questa volta era diverso."). Never urgency, never a
+             price target, no yes/no question.
+  2 CONTEXT  what is happening today, one sentence.
+  3-5 THE REASONING / THE FLASHBACK  the evidence and the logical steps in order; for a flashback
+             what happened then, step by step, and the link with today; for a correlation what is
+             linked to what and why.
+  6 PAYOFF   the open question the viewer should ask himself, or the signal that would prove the
+             reasoning right or wrong. Then a 3-word follow invite.
+- "show" = 2-4 words shown HUGE on screen. The first beat's "show" is the COVER: an intriguing,
+  honest line that makes people think (a year, a contradiction, a question), never alarm or hype.
+  It must make sense alone, with the sound off.
+- "figure" = a key number or year of the beat as written on screen ("2000", "-78%", "18 anni") or "".
+- NO FOMO, never: no "non perdere", "prima che sia tardi", "ultima occasione", "sta per esplodere",
+  "crollo imminente", "don't miss", "before it's too late", "to the moon", "last chance", no price
+  targets, no "buy now/sell now". Calm, curious, thoughtful tone: we make people reason, we do
+  not push them to act like everybody else.
+- Every sentence is short. One idea per beat."""
+
+FOCUS = {
+    "levels": """WHAT OUR AUDIENCE WATCHES (from our channel data): moves of the big indices (Nasdaq, S&P 500),
+AI chips and Nvidia, Bitcoin, and fear gauges such as the VIX - always with a figure ("Nasdaq DOWN
+15%", "VIX HITS 30", "Nvidia -29%"). Vague hooks without a number ("Dollar strength", "Temporary
+bounce") are rejected. Gold, silver and the dollar get a short ONLY when the move is big (10% or
+more, or a record); otherwise skip them.
+
+THE MOST VALUABLE PARTS are the KEY LEVELS and THE AUTHOR'S OWN VIEW. Parts marked kind "setup"
+(levels drawn on a chart) and "history" (a past period compared with today) each get their own
+short, placed first, and keep ALL their substance:
+- setup: the asset, each level with its number, the path drawn step by step with its
+  condition ("if it loses 7.000..."), and the conclusion the author reaches. Do not round the levels away.
+- history: what happened step by step with % and duration, and the parallel with today. When
+  "market_data" is given, use those exact figures (top, low, fall in %, months) and DATE THE
+  EVENT BY THE MONTHS OF THE TOP AND OF THE LOW in market_data, never by the start of the window.
+The carousel must also walk through the main setup and the main historical case, if any.""",
+    "reasoning": """THIS AUTHOR IS USED FOR HIS REASONING, NOT FOR HIS LEVELS. Do NOT build shorts or slides around
+price levels, supports, resistances or targets: mention a price only when it is a fact needed to
+follow the reasoning. Instead pick the parts that make the viewer THINK:
+- kind "reasoning": the question, the evidence and the logical steps, and what would prove it wrong.
+- kind "history": his flashbacks to the past to explain the present - the period with its years,
+  what people believed then, what happened step by step (with % and duration when known), how it
+  ended, and the link with today. When "market_data" is given, use those exact figures and DATE
+  THE EVENT BY THE MONTHS OF THE TOP AND OF THE LOW in market_data, never by the start of the window.
+- kind "correlation": what is linked to what, the mechanism, and the past evidence.
+- anti-herd points: what everybody is doing and why it may be a mistake, without telling anyone
+  what to buy or sell.
+Strongest reasoning first. Each short is ONE reasoning told completely, not a list of facts.
+The carousel walks through the main reasoning and the main flashback, step by step, and its
+cover makes people think instead of alarming them.""",
+}
+
 V_PROMPT = """You are the shorts editor of "{brand}". Below are private research notes on ONE video
 by a creator we follow. Turn EVERY salient part of it into its own short: one short per part,
 each about a different point. The number follows the content: a long, dense video can give
 {n} shorts, a short or thin one only 2 or 3. NEVER pad: no short without a real point, no two
 shorts on the same point. Skip greetings, promotions and repetition. Strongest first.
 
-WHAT OUR AUDIENCE WATCHES (from our channel data): moves of the big indices (Nasdaq, S&P 500),
-AI chips and Nvidia, Bitcoin, and fear gauges such as the VIX - always with a figure ("Nasdaq DOWN
-15%", "VIX HITS 30", "Nvidia -29%"). Vague hooks without a number ("Dollar strength", "Temporary
-bounce") are rejected. Gold, silver and the dollar get a short ONLY when the move is big (10% or
-more, or a record); otherwise skip them.
-
-THE MOST VALUABLE PARTS are the ones marked kind "setup" (levels drawn on a chart) and
-"history" (a past period compared with today): every one of them gets its own short, placed
-first, and keeps ALL its substance:
-- setup: the asset, each level with its number, the path drawn step by step with its
-  condition ("if it loses 7.000..."), and the conclusion. Do not round the levels away.
-- history: the period with its years, what happened step by step with % and duration, and
-  the parallel with today. When "market_data" is given, use those exact figures (top, low,
-  fall in %, months): they are real market data.
-The carousel must also walk through the main setup and the main historical case, if any.
+{focus}
 
 Write each short in these languages: {langs}. Each version is written natively for that
 language, not translated word by word.
@@ -148,6 +188,17 @@ For Italian use Italian number format ("7.590", "0,4%", "68.700 dollari").
 {short_rules}
 
 Also make ONE Instagram carousel that sums up the whole video, in each language.
+THE CAROUSEL IS ALSO NARRATED AS A VIDEO, so it must never repeat itself:
+- every slide carries a NEW idea or fact: no fact, number or level appears on two slides, and the
+  cover title is not repeated by slide 2;
+- the full name of an asset (S&P 500, Bitcoin) appears once per slide at most; after the first
+  slide use "l'indice", "il mercato", "the index", "it";
+- the follow invite appears ONLY on the last slide, never in the middle.
+- "say" = what the voice says over that slide: 12-35 words, natural spoken language, that
+  COMPLETES the slide instead of reading it aloud (it explains the why, the step, the link).
+  The "say" lines read one after another form ONE flowing story with connecting words, no
+  slide-by-slide listing, no "slide", no "in questa slide". The first "say" is the hook, the
+  last one closes the story and invites to follow in 3 words.
 
 Return ONE JSON object:
 {{"shorts": [
@@ -162,7 +213,7 @@ Return ONE JSON object:
 }}
 where every carousel language block is:
   {{"topic": "max 6 words", "caption": "Instagram caption, 2-3 sentences, ends with a follow invite",
-    "hashtags": ["#8-12"], "slides": [{{"title": "...", "body": "..."}}]}}
+    "hashtags": ["#8-12"], "slides": [{{"title": "...", "body": "...", "say": "..."}}]}}
   5-7 slides. Slide 1 is the COVER: title = a scroll-stopping, click-bait style hook of max 7
   words with the key name or number; body = one sentence promising what the next slides reveal.
   Middle slides: title max 5 words, body max 26 words, one idea with its number or fact.
@@ -218,6 +269,12 @@ def _note_view(n, level):
                   "predictions": n["predictions"][:2], "rumors": n["rumors"][:1]})
     if n.get("scope") == "italy":
         v["scope"] = "Italy only"
+    if style_of(n.get("author", "")) == "reasoning":
+        v["use"] = ("use this author's REASONING, his flashbacks to the past and the correlations he "
+                    "draws, to make the viewer think; do not quote his price levels or targets; no FOMO")
+        if level < 2:
+            v["reasoning"] = [m.get("reasoning") or m.get("claim") for m in (n.get("moments") or [])
+                              if m.get("kind") in ("reasoning", "history", "correlation")][:4]
     return v
 
 
@@ -429,6 +486,27 @@ def _voice_check(text):
                            "direct affirmative statements in the channel's own voice, without saying who says it")
 
 
+_FOMO = re.compile(
+    r"\b(?:non perder\w*|prima che sia (?:troppo )?tardi|ultim[ao] (?:occasione|chiamata|treno)|sta per esplodere|"
+    r"esploder\w*|crollo imminente|occasione d'oro|compra (?:ora|subito)|vendi (?:ora|subito)|"
+    r"don'?t miss|before it'?s too late|last chance|to the moon|about to explode|buy now|sell now|"
+    r"get in now|imminent crash|once in a lifetime)", re.I)
+
+
+def _fomo_check(text):
+    """Reasoning-style authors: we make people think, we never push them (the user's rule)."""
+    found = sorted({m.group(0).lower() for m in _FOMO.finditer(text)})
+    if found:
+        raise llm.LLMError("FOMO wording found (" + ", ".join(found[:5]) + "): rewrite with a calm, "
+                           "thoughtful tone that makes the viewer reason, with no urgency and no targets")
+
+
+def style_of(author):
+    """"levels" or "reasoning", from the channel settings (config.yaml, channels > style)."""
+    from .watch import style
+    return style(next((c for c in CFG["channels"] if c["name"] == author), {}))
+
+
 def _t(x, n=None):
     """Clean on-screen text: no emoji/markdown, correct spelling of market terms."""
     x = tidy(clean(x))
@@ -481,11 +559,14 @@ def _check_long(d):
             "mood": mood if mood in MOODS else "neutral", "segments": segs, "words": words}
 
 
-def _short_ok(sh, lang):
+def _short_ok(sh, lang, style="levels"):
     blob = sh["narration"] + " " + sh["caption"] + " " + sh["title"] + " " + " ".join(b["show"] for b in sh["beats"])
     _language_check(blob, lang)
     _names_check(blob)
     _voice_check(blob)
+    if style == "reasoning":
+        _fomo_check(blob)
+        return
     b0 = sh["beats"][0]
     if not re.search(r"\d", b0["show"] + " " + b0.get("figure", "")):
         raise llm.LLMError(f"hook without a number or level: \"{b0['show']}\" - the first beat's show must "
@@ -544,9 +625,10 @@ def _history_facts(h):
 def video_shorts(note, langs):
     """Several shorts from ONE creator video: one per salient part. Returns {lang: [short, ...]}."""
     parts_n = len(note.get("moments") or note.get("key_points") or []) or 3
-    n = max(2, min(CFG["daily"].get("shorts_per_video", 15), parts_n))
     ch = next((c for c in CFG["channels"] if c["name"] == note["author"]), {})
+    n = max(2, min(ch.get("shorts_per_video") or CFG["daily"].get("shorts_per_video", 15), parts_n))
     origin = ch.get("group") or note["author"]
+    style = style_of(note["author"])
     parts = [dict(m) for m in (note.get("moments") or [])]
     for m in parts:
         if m.get("history"):
@@ -559,7 +641,8 @@ def video_shorts(note, langs):
             "predictions": note.get("predictions", [])[:6], "catalysts": note.get("catalysts", [])[:5],
             "rumors": note.get("rumors", [])[:3], "tickers": note.get("tickers", [])[:8]}
     body = V_PROMPT.format(brand=CFG["brand"]["name"], n=n, langs=", ".join(LANG[l] for l in langs),
-                           rules=_rules("en"), short_rules=SHORT_RULES,
+                           rules=_rules("en"), focus=FOCUS[style],
+                           short_rules=SHORT_RULES_REASONING if style == "reasoning" else SHORT_RULES,
                            lang_fields=", ".join(f'"{l}": {{...}}' for l in langs),
                            car_fields=", ".join(f'"{l}": {{...}}' for l in langs),
                            note=json.dumps(view, ensure_ascii=False))
@@ -571,19 +654,25 @@ def video_shorts(note, langs):
         car = data.get("carousel") if isinstance(data.get("carousel"), dict) else {}
         for l in langs:
             c = car.get(l) or {}
-            slides = [{"title": _t(x.get("title"), 60), "body": _t(x.get("body"), 230)}
+            slides = [{"title": _t(x.get("title"), 60), "body": _t(x.get("body"), 230), "say": _t(x.get("say"), 400)}
                       for x in (c.get("slides") or []) if isinstance(x, dict) and clean(x.get("title"))][:8]
             if len(slides) < 3:
                 continue
+            for x in slides:
+                if not x["say"]:
+                    x.pop("say")
             one = {"topic": _t(c.get("topic"), 60), "caption": tidy(str(c.get("caption") or "").strip()),
                    "sentiment": _sent(car.get("sentiment")), "ticker": _ticker(car.get("ticker")), "slides": slides,
                    "hashtags": [h if h.startswith("#") else "#" + h
                                 for h in (clean(x).replace(" ", "") for x in (c.get("hashtags") or [])) if h][:14]}
             try:
-                blob = one["caption"] + " " + " ".join(x["title"] + " " + x["body"] for x in slides)
+                blob = one["caption"] + " " + " ".join(x["title"] + " " + x["body"] + " " + x.get("say", "")
+                                                       for x in slides)
                 _language_check(blob, l)
                 _names_check(blob)
                 _voice_check(blob)
+                if style == "reasoning":
+                    _fomo_check(blob)
                 out["carousels"][l] = one
             except llm.LLMError as e:
                 bad.append(str(e))
@@ -594,8 +683,10 @@ def video_shorts(note, langs):
                 sh = _one_short(raw.get(l) or {}, raw, origin, note["title"][:80])
                 if not sh:
                     continue
+                if style == "reasoning":
+                    sh["levels"] = []           # this author is told through his reasoning, not his levels
                 try:
-                    _short_ok(sh, l)
+                    _short_ok(sh, l, style)
                     out[l].append(sh)
                 except llm.LLMError as e:
                     bad.append(str(e))

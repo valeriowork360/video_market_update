@@ -12,10 +12,8 @@ from .core import CFG, clean, log, now
 V = CFG["video"]
 TONES = ["very bearish", "bearish", "cautious", "neutral", "optimistic", "bullish", "euphoric"]
 
-PROMPT = """You are a sceptical financial research assistant. Watch this video by "{author}".
-Published title (may be clickbait - judge the content, not the title): "{title}".
-{hint}{part}
-WHAT OUR AUDIENCE VALUES MOST (capture these in full, they are the reason we watch):
+FOCUS = {
+    "levels": """WHAT OUR AUDIENCE VALUES MOST (capture these in full, they are the reason we watch):
 1. CHART SETUPS: when the author draws or points at levels on a chart (support, resistance,
    ranges, highs/lows, trend lines, W / M shapes, retests, Fibonacci levels), record the asset,
    the timeframe, EVERY level with its number, the path he draws ("drop to 6.450, retest 7.000
@@ -24,8 +22,32 @@ WHAT OUR AUDIENCE VALUES MOST (capture these in full, they are the reason we wat
 2. HISTORICAL CASES: when he compares today with a past period (2000, 2008, 2011, 2022...),
    record the asset, the dates, what the chart did step by step (top, range, failed retest,
    depth of the fall in %, how long it took, how it ended) and the parallel he draws with today.
-These two are worth more than general commentary: never summarise them away.
+3. HIS OWN VIEW: what the author himself thinks will happen and why, in his words' meaning.
+These are worth more than general commentary: never summarise them away.
+""",
+    "reasoning": """WHAT OUR AUDIENCE VALUES MOST in this author (capture these in full, they are the reason we watch).
+We do NOT use his price levels or targets: we use HOW HE THINKS, so the viewer learns to think too.
+1. REASONING: every time he builds an argument about the market, record the question he starts
+   from, the evidence he uses (data, indicators, behaviour of people and money), the logical
+   steps in order, and where he lands - also what would prove him wrong. Kind "reasoning".
+2. FLASHBACKS TO THE PAST: he often goes back in time to explain what is happening now. Record
+   the period with its years, what happened step by step (what people believed then, what the
+   market and the economy did, with % and duration when said), how it ended, and the exact link
+   he draws with today. Kind "history".
+3. CORRELATIONS: when he links two things (an asset and liquidity, rates and property, a cycle of
+   N years, sentiment and price, one market leading another), record what is linked to what,
+   the mechanism that connects them, and the past evidence he gives. Kind "correlation".
+4. ANTI-HERD POINTS: where he warns against doing what everybody does (chasing, panic, FOMO,
+   headlines) and what he suggests looking at instead.
+Price levels may be noted in "levels" only if they are central, but they are secondary here:
+never let them replace the reasoning. Never summarise these away.
+""",
+}
 
+PROMPT = """You are a sceptical financial research assistant. Watch this video by "{author}".
+Published title (may be clickbait - judge the content, not the title): "{title}".
+{hint}{part}
+{focus}
 Report what the author ACTUALLY says. Strip hype, self-promotion, sponsors, course/Discord/
 newsletter pitches and referral links: none of that belongs in the notes.
 
@@ -49,7 +71,10 @@ Return ONE JSON object with exactly these keys:
      "claim": "the point the author makes, one sentence",
      "details": "2-3 sentences with ALL the numbers, levels, dates and the reasoning given",
      "surprise": "the most striking fact or number of this part",
-     "kind": "setup" | "history" | "news" | "opinion",
+     "kind": "setup" | "history" | "reasoning" | "correlation" | "news" | "opinion",
+     "reasoning": "the chain of logic in 2-4 steps: question -> evidence -> conclusion (what would prove it wrong)",
+     "correlation": "what he links to what, and the mechanism, or null",
+     "question": "the question this part leaves the viewer to think about, or null",
      "ticker": "Yahoo Finance symbol of the chart discussed (^GSPC, ES=F, BTC-USD, NVDA) or null",
      "levels": [{{"value": 7000, "label": "support|resistance|target|low|high|range"}}],   // setups only
      "scenario": "setups: the path he draws, step by step, with the levels and the condition",
@@ -58,7 +83,8 @@ Return ONE JSON object with exactly these keys:
                   "parallel": "how he links it to today"}} or null,
      "conclusion": "where he lands on this point, also if said later in the video"}}],
    // Cover the whole portion: no gap of more than 3 minutes between two moments unless that
-   // stretch is only greetings or ads. Every chart setup and every historical case is its own moment.
+   // stretch is only greetings or ads. Every chart setup, every reasoning, every correlation and
+   // every historical case is its own moment.
  "tickers": ["NVDA", "BTC"],          // only assets actually discussed
  "predictions": ["explicit calls: direction, price levels, dates"],
  "catalysts": ["upcoming events the author flags, with date if said"],
@@ -84,10 +110,17 @@ def _tokens_per_second(fps):
     return 66 * (fps or 1.0) + 34
 
 
+def style(ch):
+    """How a channel's videos are told: "levels" (chart levels + the author's view, default)
+    or "reasoning" (the author's reasoning, flashbacks to the past and correlations)."""
+    s = str((ch or {}).get("style") or "levels").lower()
+    return s if s in FOCUS else "levels"
+
+
 def _one(v, ch, start, end, fps, part_txt):
     hint = f'Channel note: {ch["hint"]}\n' if ch.get("hint") else ""
     span = (end - start) if end is not None else (v.get("duration") or 20 * 60)
-    prompt = PROMPT.format(author=ch["name"], title=v["title"], hint=hint, part=part_txt,
+    prompt = PROMPT.format(author=ch["name"], title=v["title"], hint=hint, part=part_txt, focus=FOCUS[style(ch)],
                            tones=json.dumps(TONES), moments=max(4, min(14, round(span / 60 / 2.5))))
     video = {"url": v["url"], "fps": fps, "start": start if start else None, "end": end,
              "est_tokens": int(span * _tokens_per_second(fps))}
@@ -136,7 +169,11 @@ def _norm(n):
 
 def _moment(m):
     out = {k: clean(m.get(k) or "") for k in ("timestamp", "topic", "claim", "details", "surprise",
-                                              "kind", "ticker", "scenario", "conclusion")}
+                                              "kind", "ticker", "scenario", "conclusion",
+                                              "reasoning", "correlation", "question")}
+    for k in ("correlation", "question"):
+        if out[k].lower() in ("null", "none", "n/a"):
+            out[k] = ""
     lv = []
     for x in (m.get("levels") or [])[:8]:
         try:

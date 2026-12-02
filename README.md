@@ -12,6 +12,7 @@ Gira gratis su GitHub, anche a computer spento. Tu ricevi tutto su Telegram, app
 | Sabato, 07:00 UTC (14:00 Bangkok) | **Video lungo di riepilogo** della settimana e carosello di riepilogo. |
 
 Il tono della voce narrante viene scelto ogni giorno in base al mercato (pacato, da telegiornale, incalzante, energico).
+Ogni canale ha il suo stile (`style` in `config.yaml`): per Michael Pizzino short e caroselli raccontano i livelli chiave e il pensiero dell'autore; per Jason Pizzino niente livelli, ma i suoi ragionamenti, i salti nel passato per spiegare il presente e le correlazioni, senza FOMO. Il video del carosello ha un copione parlato suo, che completa le slide invece di rileggerle.
 I video che riguardano solo l'Italia (per esempio le tasse italiane di Marco Casario) entrano nell'edizione italiana e restano fuori da quella inglese.
 
 ### Sugli orari

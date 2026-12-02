@@ -357,16 +357,48 @@ def test_video_shorts():
     assert "Coin Ticker 360" in seen["p"] and "Italian, English" in seen["p"]
     from mp import motion
     assert motion.origin_color("Jeremy Lefebvre") == motion.origin_color("Financial Education")
+    # reasoning style (Jason Pizzino): no levels, no FOMO, hook without a number is fine
+    think = [{"say": "Nel 2000 tutti dicevano che questa volta era diverso.", "show": "Questa volta è diverso?", "figure": ""},
+             {"say": "Oggi si sente la stessa frase sulle aziende dell'intelligenza artificiale.", "show": "La stessa frase", "figure": ""},
+             {"say": "Allora i profitti non arrivarono e il Nasdaq perse gran parte del valore.", "show": "Profitti mancati", "figure": "2000"},
+             {"say": "Il punto è capire se oggi gli utili crescono davvero insieme ai prezzi.", "show": "Utili e prezzi", "figure": ""},
+             {"say": "Tu cosa guardi, il prezzo o gli utili? Segui per domani.", "show": "Cosa guardi?", "figure": ""}]
+    calm = {"title": "Questa volta è diverso?", "beats": think, "caption": "c", "hashtags": ["borsa"]}
+    fomo = dict(calm, beats=think[:4] + [dict(think[4], say="Non perdere questo treno prima che sia tardi. Segui per domani.")])
+    slides = [{"title": "Questa volta è diverso?", "body": "Il 2000 insegna.", "say": "Nel 2000 la frase era la stessa."},
+              {"title": "Gli utili", "body": "Contano gli utili.", "say": "Il prezzo da solo non basta a spiegare il mercato."},
+              {"title": "La domanda", "body": "Tu cosa guardi?", "say": "Prova a guardare gli utili. Segui per domani."}]
+    car = {"topic": "t", "caption": "c", "hashtags": ["#a"], "slides": slides}
+
+    def fake2(task, make, video=None, temperature=0.5, patience=1):
+        seen["p"] = make(400_000)
+        return {"shorts": [{"ticker": "^IXIC", "sentiment": "neutral", "levels": [7000], "it": calm, "en": calm},
+                           {"ticker": None, "sentiment": "neutral", "it": fomo, "en": calm}],
+                "carousel": {"ticker": None, "sentiment": "neutral", "it": car, "en": car}}, {"model": "m"}
+
+    writer.llm.ask = fake2
+    out, _ = writer.video_shorts(dict(note, author="Jason Pizzino"), ["it", "en"])
+    assert "HIS REASONING, NOT FOR HIS LEVELS" in seen["p"] and "NO FOMO" in seen["p"]
+    assert len(out["it"]) == 1 and len(out["en"]) == 2, (len(out["it"]), len(out["en"]))   # FOMO one dropped
+    assert out["it"][0]["levels"] == [] and out["it"][0]["origin"] == "Jason Pizzino"
+    assert out["carousels"]["it"]["slides"][1]["say"].startswith("Il prezzo")
+    writer.llm.ask = fake
+    writer.video_shorts(dict(note, author="Michael Pizzino"), ["it"])
+    assert "KEY LEVELS and THE AUTHOR'S OWN VIEW" in seen["p"] and "HIS REASONING" not in seen["p"]
+    from mp import video
+    assert video.slide_voice(slides[1], 1) == slides[1]["say"]
+    assert video.slide_voice({"title": "Test", "body": "Il testo."}, 1) == "Il testo."
+    assert video.slide_voice({"title": "Cover", "body": "Il testo."}, 0) == "Cover. Il testo."
     print("video shorts ok")
 
 
 def test_speech():
     from mp import speech
     it = speech.speakable("L'S&P 500 chiude a 7.590 punti (-0,4%), BTC a $68.700 e ETH -6,6%. Conti del Q3 di Nvidia (NVDA).", "it")
-    assert it == ("L'esse e pi cinquecento chiude a 7.590 punti (meno 0,4 per cento), Bitcoin a 68.700 dollari e "
+    assert it == ("L'es en pi chiude a 7.590 punti (meno 0,4 per cento), Bitcoin a 68.700 dollari e "
                   "Ethereum meno 6,6 per cento. Conti del terzo trimestre di Nvidia."), it
     en = speech.speakable("The S&P 500 fell 0.4% and BTC hit $68,700; volume $5.6 billion.", "en")
-    assert en == "The ess and pee five hundred fell 0.4 percent and Bitcoin hit 68,700 dollars; volume 5.6 billion dollars.", en
+    assert en == "The ess and pee fell 0.4 percent and Bitcoin hit 68,700 dollars; volume 5.6 billion dollars.", en
     assert speech.tidy("l's and p 500 sale dello 0,4 per cento, btc debole") == "l'S&P 500 sale dello 0,4%, BTC debole"
     written = "L'S&P 500 chiude a 7.590 punti (-0,4%) e BTC scende."
     said = speech.speakable(written, "it")

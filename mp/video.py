@@ -131,7 +131,9 @@ def short_video(short, idx, lang, folder, date_label, mood):
 
 
 def carousel_video(car, lang, folder, date_label, mood, prices=None, origin=None):
-    """The carousel as a narrated vertical video: every slide is read (title, then text)."""
+    """The carousel as a narrated vertical video. The voice follows the flowing "say" line of each
+    slide (written to complete the slide, not to read it); older carousels without it read the
+    cover in full and only the text of the other slides, whose title is already on screen."""
     from . import motion
     tmp = folder / "_tmp_carvideo"
     shutil.rmtree(tmp, ignore_errors=True)
@@ -139,7 +141,7 @@ def carousel_video(car, lang, folder, date_label, mood, prices=None, origin=None
     slides = draw.carousel(car, lang, tmp, date_label, prices, swipe=False)
     wavs, segs, t = [], [], 0.0
     for i, s in enumerate(car["slides"]):
-        text = s["title"].strip().rstrip(".:!?") + ". " + s.get("body", "").strip()
+        text = slide_voice(s, i)
         said = speech.speakable(text, lang)
         wav = tmp / f"v{i}.wav"
         heard = tts.speak(said, lang, mood, wav)
@@ -158,6 +160,16 @@ def carousel_video(car, lang, folder, date_label, mood, prices=None, origin=None
     total = motion.render_carousel(car, lang, motion.origin_color(origin), slides, segs, audio, dst)
     shutil.rmtree(tmp, ignore_errors=True)
     return dst, total
+
+
+def slide_voice(s, i):
+    """What the voice says over slide i of a carousel video."""
+    if (s.get("say") or "").strip():
+        return s["say"].strip()
+    body = (s.get("body") or "").strip()
+    if i == 0 or not body:
+        return (s["title"].strip().rstrip(".:!?") + ". " + body).strip()
+    return body
 
 
 def _pad_front(wav, secs):

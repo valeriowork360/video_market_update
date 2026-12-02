@@ -1,7 +1,7 @@
 """Two forms of the same text.
 
 The scripts are written the way they must APPEAR ("S&P 500", "BTC", "-0,4%", "$68.700").
-  speakable() turns that into what the voice should SAY ("S and P 500", "Bitcoin",
+  speakable() turns that into what the voice should SAY ("es en pi", "Bitcoin",
               "meno 0,4 per cento", "68.700 dollari").
   tidy()      repairs on-screen text if a model spelled something phonetically anyway.
   timings()   puts the voice's word timings back on the written words, so captions show
@@ -17,8 +17,8 @@ SAY = {
     "NVDA": "Nvidia", "TSLA": "Tesla", "AAPL": "Apple", "MSFT": "Microsoft", "GOOGL": "Alphabet",
     "GOOG": "Alphabet", "AMZN": "Amazon", "META": "Meta", "NFLX": "Netflix", "PLTR": "Palantir",
     "MSTR": "MicroStrategy", "COIN": "Coinbase", "INTC": "Intel", "AVGO": "Broadcom",
-    "SPX": {"it": "esse e pi cinquecento", "en": "ess and pee five hundred"},
-    "SPY": {"it": "esse e pi cinquecento", "en": "ess and pee five hundred"}, "NDX": "Nasdaq 100", "QQQ": "Nasdaq 100",
+    "SPX": {"it": "es en pi", "en": "ess and pee"},
+    "SPY": {"it": "es en pi", "en": "ess and pee"}, "NDX": "Nasdaq 100", "QQQ": "Nasdaq 100",
     "DJI": "Dow Jones", "DXY": "Dollar Index",
     "FTSE MIB": {"it": "Futsi Mib", "en": "Footsie MIB"},
     "YoY": {"it": "anno su anno", "en": "year over year"},
@@ -48,9 +48,10 @@ def speakable(text, lang):
     t = " " + text + " "
     t = re.sub(r"\s*\((?:(?:NASDAQ|NYSE|Nasdaq)\s*:\s*)?[A-Z]{1,5}(?:[-.][A-Z]{1,4})?\)", "", t)   # "(NVDA)"
     # spelled out phonetically: the multilingual voices read "S&P" / "S and P" with a foreign
-    # (even French) accent, so the letters are written the way they sound in each language
-    sp = {"it": "esse e pi", "en": "ess and pee"}[lang]
-    t = re.sub(r"S\s?&\s?P\s?500", sp + (" cinquecento" if lang == "it" else " five hundred"), t)
+    # (even French) accent, so the letters are written the way they sound in each language.
+    # The "500" is not said: "es en pi" is how the index is called aloud (the user's choice).
+    sp = {"it": "es en pi", "en": "ess and pee"}[lang]
+    t = re.sub(r"S\s?&\s?P\s?500", sp, t)
     t = re.sub(r"S\s?&\s?P", sp, t)
     for key in sorted(SAY, key=len, reverse=True):
         t = re.sub(rf"(?<![\w&]){re.escape(key)}(?![\w&])", lambda m: _say(key, lang), t)
@@ -78,6 +79,7 @@ def speakable(text, lang):
 
 _FIX = [  # phonetic spellings a model may still produce -> the correct written form
     (r"\bS\s?(?:and|e|&)\s?P\s?(?:500|cinquecento|five hundred)\b", "S&P 500"),
+    (r"\b(?:esse e pi|es en pi|ess and pee)(?:\s(?:cinquecento|five hundred))?\b", "S&P 500"),
     (r"\bS&P\s?500\b", "S&P 500"), (r"\bSP\s?500\b", "S&P 500"),
     (r"\bStandard (?:and|&) Poor'?s 500\b", "S&P 500"),
     (r"\bS\s(?:and|e)\sP\b", "S&P"),

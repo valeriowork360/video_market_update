@@ -34,22 +34,24 @@ def one_video(note, st, offline):
         log(f"  scritti: " + ", ".join(f"{len(data.get(l, []))} short {l}" for l in langs)
             + f", {len(data.get('carousels', {}))} caroselli ({meta['model']})")
     origin = (data.get(langs[0]) or [{}])[0].get("origin") or note["author"]
+    ch = next((c for c in CFG["channels"] if c["name"] == note["author"]), {})
+    mode = ch.get("shorts_mode") or CFG.get("shorts_mode", "hooks")
     day, mood, sent, problems = local_day(), MOOD.get(note.get("author_tone"), "neutral"), st["sent"], []
     for lang in langs:
         shorts = writer.upgrade({"shorts": data.get(lang, [])})["shorts"]
         label = produce.date_label(day, lang, False)
         folder = OUT / "social" / vid / lang
-        todo = [1] if shorts and CFG.get("shorts_mode", "hooks") == "hooks" and f"{lang}:h" not in sent else []
-        if CFG.get("shorts_mode", "hooks") != "hooks":
+        todo = [1] if shorts and mode == "hooks" and f"{lang}:h" not in sent else []
+        if mode != "hooks":
             todo = [i for i in range(1, len(shorts) + 1) if f"{lang}:s{i}" not in sent]
         car = data.get("carousels", {}).get(lang)
         if todo or (car and f"{lang}:c" not in sent):  # the carousel video follows the carousel
             telegram.message(f"{produce.FLAG[lang]} <b>{telegram.esc(origin)}</b> · nuovo video\n"
                              f"{telegram.esc(note['title'])}\n"
-                             + (f"1 short con {len(shorts)} punti" if CFG.get("shorts_mode", "hooks") == "hooks"
+                             + (f"1 short con {len(shorts)} punti" if mode == "hooks"
                                 else f"{len(shorts)} short")
                              + (" e 1 carosello" if car else ""), html_mode=True)
-        if CFG.get("shorts_mode", "hooks") == "hooks" and todo:
+        if mode == "hooks" and todo:
             try:
                 s = hooks_short(shorts, car)
                 mp4, secs = video.short_video(s, 0, lang, folder, label, mood)

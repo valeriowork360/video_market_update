@@ -39,15 +39,24 @@ schedule:
 # ------------------------------------------------------------
 # "color" = colore degli short nati dai video di quel canale (cosi' riconosci l'origine a colpo d'occhio).
 # "group" = canali dello stesso autore, trattati come uno solo (stesso colore, stessa origine).
+# "style" = come si raccontano i suoi video:
+#    levels    = livelli chiave sul grafico e il pensiero dell'autore (predefinito)
+#    reasoning = niente livelli: i ragionamenti che fanno pensare chi guarda, i salti nel passato
+#                per spiegare il presente e le correlazioni. Nessun FOMO.
+# "shorts_mode" / "shorts_per_video" = come il valore generale piu' sotto, ma solo per quel canale.
 channels:
   - name: Jason Pizzino
     color: "#FF6B35"
     id: UCIb34uXDsfTq4PJKW0eztkA
     url: https://www.youtube.com/@JasonPizzinoOfficial
+    style: reasoning
+    shorts_mode: single           # ogni short racconta un ragionamento intero, non solo l'apertura
+    shorts_per_video: 3
   - name: Michael Pizzino
     color: "#FFC233"
     id: UCz2wzs4KacqHth7R_N5grgA
     url: https://www.youtube.com/@MichaelPizzino
+    style: levels
   - name: Marco Casario
     color: "#2EC4FF"
     id: UCZp2KqGRkO1goEAaxX5Huyg
