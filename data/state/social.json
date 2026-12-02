@@ -936,10 +936,17 @@
   "done": true
  },
  "6jIipw139c0": {
-  "sent": [],
-  "tries": 1,
+  "sent": [
+   "it:h",
+   "it:c",
+   "it:cv",
+   "en:h",
+   "en:c",
+   "en:cv"
+  ],
+  "tries": 2,
   "title": "The Market Isn't Out of Trouble Yet... This Is Why",
-  "done": false
+  "done": true
  },
  "ZeIweVtBVYk": {
   "sent": [

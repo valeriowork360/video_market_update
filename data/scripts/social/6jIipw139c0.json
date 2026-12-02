@@ -1,0 +1,546 @@
+{
+ "it": [
+  {
+   "levels": [
+    7400.0,
+    7100.0
+   ],
+   "history": null,
+   "title": "S&P 500 a 7.400: Il Rimbalzo Avviene con Volumi Bassi",
+   "hook": "S&P 500 7.400",
+   "beats": [
+    {
+     "say": "L'S&P 500 si avvicina alla resistenza chiave di 7.400 punti.",
+     "show": "S&P 500 7.400",
+     "figure": "7.400"
+    },
+    {
+     "say": "L'indice sta risalendo verso i recenti massimi di periodo.",
+     "show": "RIMBALZO INDICE",
+     "figure": ""
+    },
+    {
+     "say": "I volumi di scambio restano ai minimi storici durante questo rialzo.",
+     "show": "VOLUMI BASSI",
+     "figure": ""
+    },
+    {
+     "say": "Sopra 7.400 punti l'indice può puntare a un finale d'anno positivo.",
+     "show": "LIVELLO 7.400",
+     "figure": "7.400"
+    },
+    {
+     "say": "In caso di rifiuto a 7.400, il supporto successivo è a 7.100.",
+     "show": "SUPPORTO 7.100",
+     "figure": "7.100"
+    },
+    {
+     "say": "Senza volumi d'acquisto il rischio di ritracciamento aumenta. Segui per l'aggiornamento di domani.",
+     "show": "SEGUI AGGIORNAMENTO",
+     "figure": ""
+    }
+   ],
+   "origin": "Michael Pizzino",
+   "source_video": "The Market Isn't Out of Trouble Yet... This Is Why",
+   "narration": "L'S&P 500 si avvicina alla resistenza chiave di 7.400 punti. L'indice sta risalendo verso i recenti massimi di periodo. I volumi di scambio restano ai minimi storici durante questo rialzo. Sopra 7.400 punti l'indice può puntare a un finale d'anno positivo. In caso di rifiuto a 7.400, il supporto successivo è a 7.100. Senza volumi d'acquisto il rischio di ritracciamento aumenta. Segui per l'aggiornamento di domani.",
+   "ticker": "ES=F",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "L'S&P 500 testa la resistenza a 7.400 punti ma i volumi scarsi sollevano dubbi sulla tenuta del movimento.",
+   "hashtags": [
+    "#SP500",
+    "#Borsa",
+    "#Mercati",
+    "#Finanza",
+    "#Investimenti",
+    "#Trading"
+   ]
+  },
+  {
+   "levels": [
+    63000.0,
+    52000.0,
+    49000.0
+   ],
+   "history": null,
+   "title": "Bitcoin a 63.000 $: Resistenza Chiave Frena il Prezzo",
+   "hook": "Bitcoin 63.000 $",
+   "beats": [
+    {
+     "say": "Bitcoin fatica al di sotto della resistenza a 63.000 dollari.",
+     "show": "Bitcoin 63.000 $",
+     "figure": "63.000 $"
+    },
+    {
+     "say": "I prezzi restano bloccati sotto dense zone di consolidamento.",
+     "show": "RESISTENZA FORTE",
+     "figure": ""
+    },
+    {
+     "say": "Il rischio di deflussi aumenta se i mercati azionari correggono.",
+     "show": "RISCHIO DEFLUSSI",
+     "figure": ""
+    },
+    {
+     "say": "Un superamento di 63.000 dollari aprirebbe la strada a 67.000 e 71.000.",
+     "show": "TARGET 71.000 $",
+     "figure": "71.000 $"
+    },
+    {
+     "say": "Senza superare 63.000 dollari, i supporti successivi sono a 52.000 e 49.000.",
+     "show": "SUPPORTO 52.000 $",
+     "figure": "52.000 $"
+    },
+    {
+     "say": "Serve una spinta decisiva sopra la resistenza per invertire la rotta. Segui per l'aggiornamento di domani.",
+     "show": "SEGUI AGGIORNAMENTO",
+     "figure": ""
+    }
+   ],
+   "origin": "Michael Pizzino",
+   "source_video": "The Market Isn't Out of Trouble Yet... This Is Why",
+   "narration": "Bitcoin fatica al di sotto della resistenza a 63.000 dollari. I prezzi restano bloccati sotto dense zone di consolidamento. Il rischio di deflussi aumenta se i mercati azionari correggono. Un superamento di 63.000 dollari aprirebbe la strada a 67.000 e 71.000. Senza superare 63.000 dollari, i supporti successivi sono a 52.000 e 49.000. Serve una spinta decisiva sopra la resistenza per invertire la rotta. Segui per l'aggiornamento di domani.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Bitcoin rimane sotto la resistenza di 63.000 dollari mentre cresce la pressione dai mercati tradizionali.",
+   "hashtags": [
+    "#Bitcoin",
+    "#BTC",
+    "#Cripto",
+    "#Crypto",
+    "#Trading",
+    "#Mercati"
+   ]
+  },
+  {
+   "levels": [
+    3620.0,
+    3900.0,
+    2800.0
+   ],
+   "history": null,
+   "title": "Oro a 3.620 $: La Resistenza Mette alla Prova il Trend",
+   "hook": "ORO 3.620 $",
+   "beats": [
+    {
+     "say": "L'oro fatica alla resistenza di 3.620 dollari l'oncia.",
+     "show": "ORO 3.620 $",
+     "figure": "3.620 $"
+    },
+    {
+     "say": "Il metallo prezioso resta bloccato in una fase correttiva da 300 giorni.",
+     "show": "FASE CORRETTIVA",
+     "figure": ""
+    },
+    {
+     "say": "L'incertezza macroeconomica non è bastata a spingere i prezzi.",
+     "show": "DEBOLEZZA ORO",
+     "figure": ""
+    },
+    {
+     "say": "Tenere i 3.620 dollari permetterebbe un allungo verso 3.900.",
+     "show": "TARGET 3.900 $",
+     "figure": "3.900 $"
+    },
+    {
+     "say": "Il cedimento dei 3.620 dollari apre la strada verso i 2.800.",
+     "show": "SUPPORTO 2.800 $",
+     "figure": "2.800 $"
+    },
+    {
+     "say": "Servono volumi d'acquisto importanti per invertire la tendenza. Segui per l'aggiornamento di domani.",
+     "show": "SEGUI AGGIORNAMENTO",
+     "figure": ""
+    }
+   ],
+   "origin": "Michael Pizzino",
+   "source_video": "The Market Isn't Out of Trouble Yet... This Is Why",
+   "narration": "L'oro fatica alla resistenza di 3.620 dollari l'oncia. Il metallo prezioso resta bloccato in una fase correttiva da 300 giorni. L'incertezza macroeconomica non è bastata a spingere i prezzi. Tenere i 3.620 dollari permetterebbe un allungo verso 3.900. Il cedimento dei 3.620 dollari apre la strada verso i 2.800. Servono volumi d'acquisto importanti per invertire la tendenza. Segui per l'aggiornamento di domani.",
+   "ticker": "GC=F",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "L'oro rimane all'interno della sua struttura correttiva alla prova della resistenza a 3.620 dollari.",
+   "hashtags": [
+    "#Oro",
+    "#Gold",
+    "#Mercati",
+    "#MateriaPrime",
+    "#Finanza",
+    "#Trading"
+   ]
+  },
+  {
+   "levels": [
+    82.0,
+    105.0
+   ],
+   "history": null,
+   "title": "Dollaro a 105: Ostacolo Macro per i Mercati",
+   "hook": "DOLLARO 105",
+   "beats": [
+    {
+     "say": "L'indice del dollaro punta a 105 mentre il petrolio tiene 82 dollari.",
+     "show": "DOLLARO 105",
+     "figure": "105"
+    },
+    {
+     "say": "Costi energetici e forza valutaria crescono contemporaneamente.",
+     "show": "DOPPIO OSTACOLO",
+     "figure": ""
+    },
+    {
+     "say": "La spinta combinata di dollaro e petrolio frena i mercati azionari.",
+     "show": "PRESSIONE MACRO",
+     "figure": ""
+    },
+    {
+     "say": "Se il petrolio tiene il supporto a 82 dollari, il target salirebbe a 100.",
+     "show": "PETROLIO 100 $",
+     "figure": "100 $"
+    },
+    {
+     "say": "Sopra quota 105 il dollaro mantiene la sua forza sui mercati globali.",
+     "show": "PIVOT 105",
+     "figure": "105"
+    },
+    {
+     "say": "Valuta ed energia forti riducono lo spazio di salita dei titoli. Segui per l'aggiornamento di domani.",
+     "show": "SEGUI AGGIORNAMENTO",
+     "figure": ""
+    }
+   ],
+   "origin": "Michael Pizzino",
+   "source_video": "The Market Isn't Out of Trouble Yet... This Is Why",
+   "narration": "L'indice del dollaro punta a 105 mentre il petrolio tiene 82 dollari. Costi energetici e forza valutaria crescono contemporaneamente. La spinta combinata di dollaro e petrolio frena i mercati azionari. Se il petrolio tiene il supporto a 82 dollari, il target salirebbe a 100. Sopra quota 105 il dollaro mantiene la sua forza sui mercati globali. Valuta ed energia forti riducono lo spazio di salita dei titoli. Segui per l'aggiornamento di domani.",
+   "ticker": "DX=F",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "La forza simultanea di petrolio e dollaro crea pressione sugli asset di rischio sui mercati globali.",
+   "hashtags": [
+    "#Dollaro",
+    "#Petrolio",
+    "#Macro",
+    "#Mercati",
+    "#Finanza",
+    "#Economia"
+   ]
+  }
+ ],
+ "en": [
+  {
+   "levels": [
+    7400.0,
+    7100.0
+   ],
+   "history": null,
+   "title": "S&P 500 at 7,400: Retracement Level Tests Rally",
+   "hook": "S&P 500 7,400",
+   "beats": [
+    {
+     "say": "S&P 500 is approaching the key 7,400 midpoint retracement.",
+     "show": "S&P 500 7,400",
+     "figure": "7,400"
+    },
+    {
+     "say": "The index is rising back towards recent peak levels.",
+     "show": "INDEX RALLY",
+     "figure": ""
+    },
+    {
+     "say": "Trading volume during this move remains at historic lows.",
+     "show": "LOW VOLUME",
+     "figure": ""
+    },
+    {
+     "say": "Holding above 7,400 is required for a year-end push.",
+     "show": "LEVEL 7,400",
+     "figure": "7,400"
+    },
+    {
+     "say": "If price is rejected at 7,400, support sits at 7,100.",
+     "show": "SUPPORT 7,100",
+     "figure": "7,100"
+    },
+    {
+     "say": "Without buyer volume, lower levels will be tested soon. Follow for tomorrow's update.",
+     "show": "WATCH LEVELS",
+     "figure": ""
+    }
+   ],
+   "origin": "Michael Pizzino",
+   "source_video": "The Market Isn't Out of Trouble Yet... This Is Why",
+   "narration": "S&P 500 is approaching the key 7,400 midpoint retracement. The index is rising back towards recent peak levels. Trading volume during this move remains at historic lows. Holding above 7,400 is required for a year-end push. If price is rejected at 7,400, support sits at 7,100. Without buyer volume, lower levels will be tested soon. Follow for tomorrow's update.",
+   "ticker": "ES=F",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "S&P 500 rallies into 7,400 resistance while low trading volume signals potential retest risk.",
+   "hashtags": [
+    "#SP500",
+    "#Stocks",
+    "#Markets",
+    "#Trading",
+    "#Finance",
+    "#Investing"
+   ]
+  },
+  {
+   "levels": [
+    63000.0,
+    52000.0,
+    49000.0
+   ],
+   "history": null,
+   "title": "Bitcoin at $63,000: Key Resistance Holds Price",
+   "hook": "Bitcoin $63,000",
+   "beats": [
+    {
+     "say": "Bitcoin struggles below its major resistance at $63,000.",
+     "show": "Bitcoin $63,000",
+     "figure": "$63,000"
+    },
+    {
+     "say": "Prices remain trapped under heavy overhead consolidation zones.",
+     "show": "HEAVY RESISTANCE",
+     "figure": ""
+    },
+    {
+     "say": "Capital outflow risk grows if stock indices face a correction.",
+     "show": "OUTFLOW RISK",
+     "figure": ""
+    },
+    {
+     "say": "A breakout above $63,000 targets $67,000 and $71,000.",
+     "show": "TARGET $71,000",
+     "figure": "$71,000"
+    },
+    {
+     "say": "If $63,000 holds as resistance, support lies at $52,000 and $49,000.",
+     "show": "SUPPORT $52,000",
+     "figure": "$52,000"
+    },
+    {
+     "say": "Bitcoin needs clear momentum above resistance to reverse direction. Follow for tomorrow's update.",
+     "show": "WATCH Bitcoin",
+     "figure": ""
+    }
+   ],
+   "origin": "Michael Pizzino",
+   "source_video": "The Market Isn't Out of Trouble Yet... This Is Why",
+   "narration": "Bitcoin struggles below its major resistance at $63,000. Prices remain trapped under heavy overhead consolidation zones. Capital outflow risk grows if stock indices face a correction. A breakout above $63,000 targets $67,000 and $71,000. If $63,000 holds as resistance, support lies at $52,000 and $49,000. Bitcoin needs clear momentum above resistance to reverse direction. Follow for tomorrow's update.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Bitcoin trades under dense resistance at $63,000 as broad market correlations remain critical.",
+   "hashtags": [
+    "#Bitcoin",
+    "#BTC",
+    "#Crypto",
+    "#Markets",
+    "#Trading",
+    "#Finance"
+   ]
+  },
+  {
+   "levels": [
+    3620.0,
+    3900.0,
+    2800.0
+   ],
+   "history": null,
+   "title": "Gold at $3,620: Resistance Level Tests Trend",
+   "hook": "GOLD $3,620",
+   "beats": [
+    {
+     "say": "Gold struggles at $3,620 per ounce after 300 days of weakness.",
+     "show": "GOLD $3,620",
+     "figure": "$3,620"
+    },
+    {
+     "say": "The metal remains inside a protracted corrective structure.",
+     "show": "BEAR STRUCTURE",
+     "figure": ""
+    },
+    {
+     "say": "Macro uncertainty has not driven gold past resistance.",
+     "show": "WEAK BOUNCE",
+     "figure": ""
+    },
+    {
+     "say": "Holding above $3,620 allows a potential target at $3,900.",
+     "show": "TARGET $3,900",
+     "figure": "$3,900"
+    },
+    {
+     "say": "Failing at $3,620 risks a move lower toward $2,800.",
+     "show": "SUPPORT $2,800",
+     "figure": "$2,800"
+    },
+    {
+     "say": "Strong buying volume is needed to break the downward trend. Follow for tomorrow's update.",
+     "show": "WATCH GOLD",
+     "figure": ""
+    }
+   ],
+   "origin": "Michael Pizzino",
+   "source_video": "The Market Isn't Out of Trouble Yet... This Is Why",
+   "narration": "Gold struggles at $3,620 per ounce after 300 days of weakness. The metal remains inside a protracted corrective structure. Macro uncertainty has not driven gold past resistance. Holding above $3,620 allows a potential target at $3,900. Failing at $3,620 risks a move lower toward $2,800. Strong buying volume is needed to break the downward trend. Follow for tomorrow's update.",
+   "ticker": "GC=F",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Gold tests key midpoint resistance at $3,620 while remaining in a long-term corrective channel.",
+   "hashtags": [
+    "#Gold",
+    "#Commodities",
+    "#Markets",
+    "#Trading",
+    "#Finance",
+    "#Investing"
+   ]
+  },
+  {
+   "levels": [
+    82.0,
+    105.0
+   ],
+   "history": null,
+   "title": "US Dollar at 105: Macro Headwind Hits Markets",
+   "hook": "DOLLAR 105",
+   "beats": [
+    {
+     "say": "US Dollar index approaches 105 as Crude Oil holds $82.",
+     "show": "DOLLAR 105",
+     "figure": "105"
+    },
+    {
+     "say": "Both energy costs and currency strength are rising together.",
+     "show": "DOUBLE HEADWIND",
+     "figure": ""
+    },
+    {
+     "say": "Dual momentum in oil and dollar slows down rallies in equities.",
+     "show": "RISK PRESSURE",
+     "figure": ""
+    },
+    {
+     "say": "If crude oil holds $82 support, energy costs can push to $100.",
+     "show": "OIL $100",
+     "figure": "$100"
+    },
+    {
+     "say": "Holding above 105 keeps dollar strength active across global markets.",
+     "show": "PIVOT 105",
+     "figure": "105"
+    },
+    {
+     "say": "Higher currency and energy levels limit risk asset upside. Follow for tomorrow's update.",
+     "show": "MACRO WATCH",
+     "figure": ""
+    }
+   ],
+   "origin": "Michael Pizzino",
+   "source_video": "The Market Isn't Out of Trouble Yet... This Is Why",
+   "narration": "US Dollar index approaches 105 as Crude Oil holds $82. Both energy costs and currency strength are rising together. Dual momentum in oil and dollar slows down rallies in equities. If crude oil holds $82 support, energy costs can push to $100. Holding above 105 keeps dollar strength active across global markets. Higher currency and energy levels limit risk asset upside. Follow for tomorrow's update.",
+   "ticker": "DX=F",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Simultaneous strength in crude oil and the US dollar maintains broad macro headwinds for risk assets.",
+   "hashtags": [
+    "#USDollar",
+    "#CrudeOil",
+    "#Macro",
+    "#Markets",
+    "#Finance",
+    "#Trading"
+   ]
+  }
+ ],
+ "carousels": {
+  "it": {
+   "topic": "Livelli di Mercato e Segnali Macro",
+   "caption": "Gli indici azionari e le criptovalute affrontano resistenze chiave con volumi contenuti. La forza del dollaro e del petrolio mette pressione sugli asset di rischio. Segui per l'aggiornamento di domani.",
+   "sentiment": "bearish",
+   "ticker": "^GSPC",
+   "slides": [
+    {
+     "title": "S&P 500 a 7.400: Rischi Macro",
+     "body": "Ecco cosa indicano i principali livelli tecnici e la situazione macroeconomica attuale."
+    },
+    {
+     "title": "Test dell'S&P 500",
+     "body": "L'S&P 500 testa i 7.400 punti con volumi bassi. Servono i 7.400 per spingere a fine anno, altrimenti il supporto è a 7.100."
+    },
+    {
+     "title": "Segnale sulla Partecipazione",
+     "body": "La partecipazione è crollata come nel 2021, quando l'S&P 500 perse il 25% da 4.766 a 3.586 punti in 9 mesi."
+    },
+    {
+     "title": "Bitcoin sotto Resistenza",
+     "body": "Bitcoin resta bloccato sotto 63.000 dollari. Sopra 63.000 punta a 71.000, altrimenti rischia di scendere verso 52.000 dollari."
+    },
+    {
+     "title": "Oro e Pressione Macro",
+     "body": "L'oro fatica a 3.620 dollari dopo 300 giorni correttivi. Petrolio a 82 dollari e dollaro a 105 aumentano la pressione."
+    },
+    {
+     "title": "Quadro Generale",
+     "body": "I livelli tecnici chiave e il contesto macro guideranno i prossimi movimenti. Segui per l'aggiornamento di domani."
+    }
+   ],
+   "hashtags": [
+    "#SP500",
+    "#Bitcoin",
+    "#Oro",
+    "#Mercati",
+    "#Finanza",
+    "#Borsa",
+    "#Economia",
+    "#Investimenti",
+    "#Macro"
+   ]
+  },
+  "en": {
+   "topic": "Market Levels and Macro Signals",
+   "caption": "Stock indices and crypto face critical resistance levels while volume remains low. Macro headwinds from oil and the dollar continue to challenge market momentum. Follow for tomorrow's update.",
+   "sentiment": "bearish",
+   "ticker": "^GSPC",
+   "slides": [
+    {
+     "title": "S&P 500 at 7,400: Macro Risks",
+     "body": "Here is what key level retests and macro headwinds mean for markets right now."
+    },
+    {
+     "title": "S&P 500 Midpoint Test",
+     "body": "S&P 500 tests 7,400 midpoint on low volume. Holding above 7,400 is needed for year-end gains, or support sits at 7,100."
+    },
+    {
+     "title": "Breadth Signal Parallel",
+     "body": "Market breadth dropped sharply like in 2021 when S&P 500 fell -25% from 4,766 to 3,586 over 9 months."
+    },
+    {
+     "title": "Bitcoin Overhead Resistance",
+     "body": "Bitcoin remains under $63,000 resistance. Clearing $63,000 targets $71,000, while failure risks testing support at $52,000."
+    },
+    {
+     "title": "Gold and Macro Headwinds",
+     "body": "Gold struggles at $3,620 resistance after 300 days of weakness. Crude oil holding $82 support and dollar at 105 add pressure."
+    },
+    {
+     "title": "Market Takeaway",
+     "body": "Key technical levels and macro strength will dictate market direction. Follow for tomorrow's update."
+    }
+   ],
+   "hashtags": [
+    "#SP500",
+    "#Bitcoin",
+    "#Gold",
+    "#Markets",
+    "#Investing",
+    "#Trading",
+    "#Macro",
+    "#Economy",
+    "#Finance"
+   ]
+  }
+ }
+}
