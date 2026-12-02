@@ -689,7 +689,34 @@
   "channel": "Jeremy Lefebvre Clips",
   "title": "BULLISH or BEARISH? Don't Trust This Market!",
   "first_seen": "2026-12-01T11:48:34.296972+00:00",
-  "tries": 1,
+  "tries": 2,
   "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
+ },
+ "kZh7f6fmfN0": {
+  "status": "done",
+  "attempts": 0,
+  "channel": "Financial Education 2",
+  "title": "Millions will be Made!",
+  "done_at": "2026-12-02T04:35:25.172160+00:00",
+  "duplicate": true,
+  "tries": 1
+ },
+ "ZeIweVtBVYk": {
+  "status": "done",
+  "attempts": 0,
+  "channel": "Jason Pizzino",
+  "title": "The Hidden Trigger Breaking US Stocks and Crushing US Housing",
+  "first_seen": "2026-12-02T04:32:40.828316+00:00",
+  "tries": 1,
+  "done_at": "2026-12-02T04:33:09.094726+00:00"
+ },
+ "6jIipw139c0": {
+  "status": "done",
+  "attempts": 0,
+  "channel": "Michael Pizzino",
+  "title": "The Market Isn't Out of Trouble Yet... This Is Why",
+  "first_seen": "2026-12-02T04:33:09.095511+00:00",
+  "tries": 1,
+  "done_at": "2026-12-02T04:34:05.646616+00:00"
  }
 }

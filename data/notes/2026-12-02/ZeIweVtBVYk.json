@@ -1,0 +1,235 @@
+{
+ "market_relevance": 10,
+ "scope": "global",
+ "kind": "market update",
+ "summary": "The speaker analyzes equity, commodity, and bond markets at the peak of the economic cycle, highlighting significant corrections in gold, silver, and bitcoin. He evaluates S&P 500 and Nasdaq futures charts, noting current price action around key technical retracement levels and resistance zones. Rising U.S. bond yields are examined as a major liquidity drain, putting direct pressure on non-yielding assets like precious metals. Finally, surging mortgage rates and upcoming commercial real estate debt maturities signal severe potential headwinds for the property market.",
+ "digest_it": "L'autore analizza i mercati azionari, valutari, obbligazionari e immobiliari durante il picco del ciclo economico, evidenziando il forte calo di oro, argento e bitcoin. Vengono esaminati i grafici di S&P 500 e Nasdaq insieme ai rendimenti obbligazionari in forte ascesa che drenano liquidità dagli asset non redditizi. Infine, vengono evidenziate le forti pressioni sul mercato immobiliare dovute ai tassi dei mutui elevati e alle imminenti scadenze del debito commerciale tra il 2026 e il 2028.",
+ "author_tone": "cautious",
+ "tone_evidence": "He expresses concern about the peak of the economic cycle, liquidity pressures, surging mortgage rates, and impending commercial real estate debt maturities.",
+ "key_points": [
+  {
+   "point": "Gold, silver, and bitcoin have suffered major corrections of 40%, nearly 70%, and 50% respectively from their tops.",
+   "timestamp": "01:32"
+  },
+  {
+   "point": "S&P 500 futures are currently testing the 50% retracement level at 7,400 points.",
+   "timestamp": "02:48"
+  },
+  {
+   "point": "Nasdaq needs to break back above 28,300 points to regain upward momentum.",
+   "timestamp": "05:17"
+  },
+  {
+   "point": "The U.S. dollar index is approaching 105, representing the halfway point of the decline from its 2022 cycle top.",
+   "timestamp": "06:18"
+  },
+  {
+   "point": "U.S. 10-year bond yields are nearing 5%, approaching multi-year highs and testing 5.5% resistance.",
+   "timestamp": "10:22"
+  },
+  {
+   "point": "Paper gold selling is currently hundreds of times larger than physical purchasing.",
+   "timestamp": "12:07"
+  },
+  {
+   "point": "Gold peaked around $5,600 following significant price swings.",
+   "timestamp": "12:30"
+  },
+  {
+   "point": "US 30-year fixed mortgage rates are hovering near 7.1 percent.",
+   "timestamp": "15:27"
+  }
+ ],
+ "moments": [
+  {
+   "timestamp": "02:30",
+   "topic": "S&P 500 futures analysis",
+   "claim": "S&P 500 futures are testing the 50 percent retracement level after a short-term correction.",
+   "details": "The speaker reviews the S&P 500 daily chart, noting the recent rally following a local low and a higher low sequence. The price is currently at the 50 percent retracement level around 7,400 points, and the market needs to determine if it will break through or face rejection.",
+   "surprise": "The index is testing a critical 50% retracement level following significant volatility.",
+   "kind": "setup",
+   "ticker": "ES=F",
+   "scenario": "Price is at the 50% level of 7,400; if it carries through, it continues higher, otherwise it gets rejected at the midpoint.",
+   "conclusion": "The market is at a critical juncture to establish either a higher low or break through to higher levels.",
+   "levels": [
+    {
+     "value": 7400.0,
+     "label": "target"
+    }
+   ]
+  },
+  {
+   "timestamp": "03:20",
+   "topic": "Nasdaq E-mini futures analysis",
+   "claim": "Nasdaq futures are showing short-term upward movement but remain below significant resistance.",
+   "details": "Examining the Nasdaq 100 E-mini futures chart, the speaker notes recent recovery days off the low. However, this is classified as a higher low within a trading range rather than a significant cycle low. The key resistance level to watch is 28,300 points.",
+   "surprise": "Recent upward days represent a minor bounce within a broader trading range rather than a trend reversal.",
+   "kind": "setup",
+   "ticker": "NQ=F",
+   "scenario": "If Nasdaq gets back above 28,300, strength returns to test the highs; otherwise, consolidation continues.",
+   "conclusion": "Nasdaq requires a break above 28,300 points to trigger renewed bullish momentum.",
+   "levels": [
+    {
+     "value": 28300.0,
+     "label": "resistance"
+    }
+   ]
+  },
+  {
+   "timestamp": "06:14",
+   "topic": "U.S. Dollar Index rally",
+   "claim": "The U.S. dollar index is rallying toward 105 despite weakening monthly volume.",
+   "details": "Looking at the DXY monthly chart, the dollar is approaching the 105 level, which marks the halfway point of the decline from the 2022 cycle top. Despite the price increase, monthly volume is noticeably subdued, suggesting the rally may be driven more by weakness in other major currencies than underlying dollar strength.",
+   "surprise": "The dollar index is rising despite declining volume on the monthly timeframe.",
+   "kind": "setup",
+   "ticker": "DX-Y.NYB",
+   "scenario": "The dollar continues climbing toward the 105 midpoint resistance level from the 2022 decline.",
+   "conclusion": "The dollar's rise is largely attributed to relative weakness in the euro, pound, and yen rather than strong buying volume.",
+   "levels": [
+    {
+     "value": 105.0,
+     "label": "resistance"
+    }
+   ],
+   "history": {
+    "symbol": "DX-Y.NYB",
+    "start": "2022-01",
+    "end": "2027-12",
+    "story": "The dollar reached a cycle top in 2022 and corrected for about 3.5 to 4 years into January lows.",
+    "parallel": "Current price action mirrors the post-correction recovery phase observed in past cycles."
+   }
+  },
+  {
+   "timestamp": "10:21",
+   "topic": "U.S. Government Bond Yields",
+   "claim": "U.S. bond yields are climbing toward 5%, putting pressure on non-yielding assets.",
+   "details": "The speaker analyzes U.S. 2-year, 10-year, and 30-year government bond yields. The 10-year yield is around 5.07 percent, while the 30-year yield is at 5.42 percent, nearing the 5.5 percent macro resistance level. Rising yields increase the cost of holding non-yielding assets like gold and silver.",
+   "surprise": "Bond yields are rapidly approaching the critical 5.5% threshold amid shifting interest rate expectations.",
+   "kind": "setup",
+   "ticker": "US10Y",
+   "scenario": "If yields break above the 5.5% resistance level following upcoming inflation data, further market slowing is expected.",
+   "conclusion": "Higher yields create a liquidity drain from equities and precious metals toward fixed income.",
+   "levels": [
+    {
+     "value": 5.07,
+     "label": "support"
+    },
+    {
+     "value": 5.5,
+     "label": "resistance"
+    }
+   ]
+  },
+  {
+   "timestamp": "12:00",
+   "topic": "Gold and silver correlation with bond yields",
+   "claim": "Gold and silver prices move inversely to surging government bond yields.",
+   "details": "The speaker contrasts massive paper gold selling with physical demand, noting gold peaked around $5,600 before retracing alongside falling bond yields. As bond yields rise again in inverse fashion, gold and silver experience renewed downward pressure.",
+   "surprise": "Paper gold selling exceeds physical buying by up to 300 times.",
+   "kind": "setup",
+   "ticker": "GC=F",
+   "scenario": "If bond yields maintain their upward trajectory, gold and silver will face continued headwinds following recent consolidation breakouts.",
+   "conclusion": "Long-term charts indicate non-yielding assets struggle when bond yields spike.",
+   "levels": [
+    {
+     "value": 5600.0,
+     "label": "high"
+    },
+    {
+     "value": 3600.0,
+     "label": "support"
+    }
+   ]
+  },
+  {
+   "timestamp": "13:26",
+   "topic": "Inverting bond yields and asset peaks",
+   "claim": "Bond yields and precious metals have diverged significantly over recent years.",
+   "details": "Using daily charts, the author shows how government bond yields bottomed in early 2024 before climbing steeply while precious metals pulled back from their highs. This dynamic signals a potential regime shift driven by shifting capital flows and tightening liquidity.",
+   "surprise": "Government bond yields have broken out of multi-year consolidation ranges.",
+   "kind": "setup",
+   "ticker": "^TNX",
+   "scenario": "If bond yields hold above recent breakout zones, capital will continue rotating away from precious metals.",
+   "conclusion": "Bond market strength correlates directly with weakness in gold and silver.",
+   "levels": [
+    {
+     "value": 3.8,
+     "label": "low"
+    },
+    {
+     "value": 4.8,
+     "label": "resistance"
+    }
+   ]
+  },
+  {
+   "timestamp": "15:14",
+   "topic": "Mortgage rates and real estate cycles",
+   "claim": "US mortgage rates near 7 percent constrain housing market activity and liquidity.",
+   "details": "Reviewing long-term mortgage data from FRED, the speaker shows rates have broken out of the sub-5 percent era. With borrowing costs significantly elevated, both buyers and sellers face severe affordability constraints across the property market.",
+   "surprise": "US 30-year fixed mortgages have surged past 7 percent from prior lows under 4 percent.",
+   "kind": "setup",
+   "scenario": "If mortgage rates stay elevated, transaction volumes will remain depressed throughout the broader real estate sector.",
+   "conclusion": "Higher borrowing costs will weigh heavily on property valuations moving forward.",
+   "levels": [
+    {
+     "value": 5.0,
+     "label": "resistance"
+    },
+    {
+     "value": 7.1,
+     "label": "high"
+    }
+   ]
+  },
+  {
+   "timestamp": "16:20",
+   "topic": "Commercial real estate debt maturities",
+   "claim": "Commercial real estate faces massive debt rollovers between 2026 and 2028.",
+   "details": "The presenter highlights Yardi Matrix data showing approximately three quarters of a trillion dollars in commercial property loans maturing in the 2026-2028 window. This concentration of refinancing needs could introduce severe financial stress into the market.",
+   "surprise": "Up to $1 trillion in commercial real estate debt matures during a narrow multi-year window.",
+   "kind": "news",
+   "scenario": "As these loans mature into high interest rate environments, forced sales and distressed valuations are likely to rise.",
+   "conclusion": "Upcoming debt rollovers represent a major systemic risk for the broader property market."
+  }
+ ],
+ "tickers": [
+  "ES=F",
+  "NQ=F",
+  "DX-Y.NYB",
+  "EURUSD",
+  "GBPUSD",
+  "USDJPY",
+  "US10Y",
+  "GC=F",
+  "SI=F",
+  "BTC-USD"
+ ],
+ "predictions": [
+  "S&P 500 futures will test whether they can hold above the 50% retracement level at 7,400 points.",
+  "U.S. bond yields may push higher toward the 5.5% resistance level depending on upcoming inflation data.",
+  "Gold and silver will face short-term consolidation as bond yields remain elevated",
+  "Commercial real estate will experience peak stress during the 2026-2028 debt maturity window"
+ ],
+ "catalysts": [
+  "U.S. interest rate announcement on December 9th",
+  "U.S. inflation figures following the rate announcement",
+  "Commercial real estate debt maturities between 2026 and 2028"
+ ],
+ "rumors": [],
+ "curiosities": [
+  "Warren Buffett's famous investing rule 'Never lose money' is cited as a core principle during cyclical market peaks.",
+  "Paper gold trading volume is hundreds of times larger than physical supply."
+ ],
+ "promo": true,
+ "language": "en",
+ "video_id": "ZeIweVtBVYk",
+ "title": "The Hidden Trigger Breaking US Stocks and Crushing US Housing",
+ "author": "Jason Pizzino",
+ "url": "https://www.youtube.com/watch?v=ZeIweVtBVYk",
+ "published": "2026-12-02T04:11:32.229406+00:00",
+ "duration_min": 19,
+ "partial": false,
+ "analysed_at": "2026-12-02T04:33:09.094222+00:00",
+ "model": "gemini-3.5-flash-lite"
+}

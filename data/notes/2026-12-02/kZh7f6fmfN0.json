@@ -1,0 +1,364 @@
+{
+ "market_relevance": 10,
+ "scope": "global",
+ "kind": "market update",
+ "summary": "The author reflects on the passing of Warren Buffett and reviews various portfolio positions and market trends in companies like AMD, ELF, Palantir, Meta, and Nike. He analyzes the growth metrics and ambitious future valuations of AI-driven products like Meta's Muse assistant, alongside Waymo's partnership with AMD. The video also explores broader apparel stock corrections, rental trends, and expert market forecasts from Tom Lee and Ed Yardeni regarding the S&P 500. Finally, it examines CNBC interviews with Dan Ives discussing Jensen Huang's Capitol Hill testimony, AI infrastructure rotations, and prediction market odds on NVIDIA's leadership.",
+ "digest_it": "L'autore discute la scomparsa di Warren Buffett e l'impatto sul suo percorso da investitore, analizzando poi l'andamento di vari titoli in portafoglio come AMD, Palantir, Meta e Nike. Vengono esaminate le prospettive dell'intelligenza artificiale con l'assistente Muse di Meta e la partnership di Waymo con AMD, oltre alle valutazioni di mercato e alle previsioni sull'S&P 500 di Tom Lee ed Ed Yardeni. Infine, si commentano le interviste di CNBC sulla testimonianza di Jensen Huang a Capitol Hill e sulle rotazioni nel settore dei semiconduttori.",
+ "author_tone": "cautious",
+ "tone_evidence": "He expresses concern about the prolonged recovery timeline for apparel stocks, the psychological toll of lengthy drawdowns on retail investors, and the need to avoid short-term speculation.",
+ "key_points": [
+  {
+   "point": "Warren Buffett passed away at the age of 96.",
+   "timestamp": ""
+  },
+  {
+   "point": "Waymo selected AMD to power its autonomous driving vehicle platform.",
+   "timestamp": ""
+  },
+  {
+   "point": "Bernstein analysts set a $274 price target for Palantir, projecting $100 billion in recurring revenue.",
+   "timestamp": ""
+  },
+  {
+   "point": "Meta's Muse agent reached 5.2 million daily active users by late November.",
+   "timestamp": ""
+  },
+  {
+   "point": "Meta aims to build 'Muse' as an advanced personal AI assistant capable of real-world tasks across phones and computers.",
+   "timestamp": ""
+  },
+  {
+   "point": "Apparel stocks including Crocs, On, Deckers, and Lululemon have all peaked and pulled back significantly from their all-time highs.",
+   "timestamp": ""
+  },
+  {
+   "point": "Fundstrat's Tom Lee forecasts 2027 could be one of the best years with a potential 20 percent gain for the S&P 500.",
+   "timestamp": ""
+  },
+  {
+   "point": "Ed Yardeni adjusted his S&P 500 year-end targets downward from 8400 to 7900 and later to 7500 before expecting a rebound.",
+   "timestamp": ""
+  }
+ ],
+ "moments": [
+  {
+   "timestamp": "00:00",
+   "topic": "Warren Buffett tribute",
+   "claim": "Warren Buffett's legacy is foundational to modern investing principles and long-term mindset.",
+   "details": "The speaker shares emotional thoughts on Warren Buffett passing away at 96, explaining how his teachings shaped a generation of investors and his own personal journey in the stock market over the past decade.",
+   "surprise": "Buffett reached 96 years of age while remaining active in public interviews.",
+   "kind": "opinion",
+   "conclusion": "Buffett will be remembered most for teaching long-term thinking through market corrections and booms."
+  },
+  {
+   "timestamp": "05:15",
+   "topic": "AMD portfolio review",
+   "claim": "AMD displays extreme volatility with massive price swings between 100 and 600 dollars.",
+   "details": "The speaker highlights AMD's massive daily gains, noting the public account increased by nearly 92,000 dollars. He emphasizes that when AMD moves, it moves rapidly across wide price ranges.",
+   "surprise": "AMD oscillated dramatically between 100 and 600 dollars in past cycles.",
+   "kind": "setup",
+   "ticker": "AMD",
+   "scenario": "Moves from 100 to 600, then pulls back to 400 before continuing upward.",
+   "conclusion": "Keep building and stacking positions in great companies despite volatility.",
+   "levels": [
+    {
+     "value": 100.0,
+     "label": "low"
+    },
+    {
+     "value": 600.0,
+     "label": "high"
+    },
+    {
+     "value": 400.0,
+     "label": "support"
+    }
+   ]
+  },
+  {
+   "timestamp": "06:26",
+   "topic": "ELF Beauty performance",
+   "claim": "ELF grew substantially over six months, moving from 49 to nearly 120 dollars.",
+   "details": "ELF gained another 3.5 percent today, approaching the 120 dollar threshold. The speaker notes the rapid price appreciation from 49 dollars six months prior.",
+   "surprise": "ELF more than doubled in value in less than six months.",
+   "kind": "setup",
+   "ticker": "ELF",
+   "scenario": "Moves from 49 up toward 120 dollars.",
+   "conclusion": "Market sentiment can shift prices rapidly in quality growth stocks.",
+   "levels": [
+    {
+     "value": 49.0,
+     "label": "low"
+    },
+    {
+     "value": 120.0,
+     "label": "target"
+    }
+   ]
+  },
+  {
+   "timestamp": "06:52",
+   "topic": "Palantir massive gains",
+   "claim": "Palantir shares surged 7 percent, continuing a history of dramatic price swings.",
+   "details": "Palantir achieved a 7 percent daily increase with total gains reaching over 2,360 percent. The speaker recalls historical swings from 40 down to 7, then up to 200, and back to 125 dollars.",
+   "surprise": "Palantir shares experienced extreme cyclical swings from 40 down to 7 dollars.",
+   "kind": "setup",
+   "ticker": "PLTR",
+   "scenario": "Swings from 40 down to 7, up to 200, back down to 125, and moving higher again.",
+   "conclusion": "Investors must maintain strong stomach discipline to endure high volatility in growth stocks.",
+   "levels": [
+    {
+     "value": 7.0,
+     "label": "low"
+    },
+    {
+     "value": 40.0,
+     "label": "high"
+    },
+    {
+     "value": 200.0,
+     "label": "high"
+    },
+    {
+     "value": 125.0,
+     "label": "support"
+    },
+    {
+     "value": 180.0,
+     "label": "target"
+    }
+   ]
+  },
+  {
+   "timestamp": "11:18",
+   "topic": "Waymo AMD partnership news",
+   "claim": "Waymo chose AMD embedded processors for its robotaxi autonomous driving fleet.",
+   "details": "Waymo selected AMD x86 processors under a multiyear strategic partnership to power autonomous vehicle computing tasks like sensor data processing and mapping.",
+   "surprise": "Waymo selected AMD over competitors for its core robotaxi computing hardware.",
+   "kind": "news",
+   "ticker": "AMD",
+   "conclusion": "This partnership cements AMD's strong position in the growing robotaxi hardware market."
+  },
+  {
+   "timestamp": "12:00",
+   "topic": "AMD and Waymo partnership",
+   "claim": "Waymo chose AMD chips for its autonomous driving systems to process sensor data instantly.",
+   "details": "Waymo uses customized AMD chips to handle camera, LiDAR, and radar inputs before routing them to the driving brain. The speaker notes that AMD wins the surrounding compute ecosystem rather than competing directly with Nvidia.",
+   "surprise": "Waymo relies on custom AMD hardware for full autonomous driving workloads.",
+   "kind": "news",
+   "ticker": "AMD",
+   "conclusion": "AMD is well-positioned for physical real-world AI applications over the next decade."
+  },
+  {
+   "timestamp": "15:47",
+   "topic": "Palantir valuation and deals",
+   "claim": "Palantir continues securing major multi-year enterprise deals despite its premium valuation multiples.",
+   "details": "Bernstein recently issued a $274 price target for Palantir, suggesting potential annual revenue reaching $100 billion. However, high forward P/E ratios keep the stock controversial among market participants.",
+   "surprise": "Bernstein's price target implies a 63% upside based on aggressive long-term revenue projections.",
+   "kind": "setup",
+   "ticker": "PLTR",
+   "scenario": "If Palantir maintains 30% to 40% annual revenue growth, price targets will align with consensus, but deceleration could trigger severe valuation contraction.",
+   "conclusion": "Palantir will likely remain a controversial stock with high valuation debates for another year or two.",
+   "levels": [
+    {
+     "value": 125.0,
+     "label": "range"
+    },
+    {
+     "value": 200.0,
+     "label": "range"
+    },
+    {
+     "value": 274.0,
+     "label": "target"
+    }
+   ]
+  },
+  {
+   "timestamp": "20:56",
+   "topic": "Meta's Muse growth metrics",
+   "claim": "Meta's Muse AI assistant is experiencing rapid growth in daily active users and downloads.",
+   "details": "Muse reached 5.2 million daily active users by late November, with daily downloads recovering to roughly 600,000 per day. Analysts project massive long-term revenue potential for the product.",
+   "surprise": "Evercore ISI estimates Muse could produce up to $213 billion in annual revenue by 2030.",
+   "kind": "news",
+   "ticker": "META",
+   "conclusion": "Muse represents a massive emerging revenue opportunity for Meta in the coming years."
+  },
+  {
+   "timestamp": "24:00",
+   "topic": "Meta's Muse AI Assistant Strategy",
+   "claim": "Meta is developing Muse to function as a personal AI assistant that handles real-world actions rather than just text chats.",
+   "details": "Lefebvre explains that Muse is designed to execute everyday tasks such as sending emails, booking trips, ordering groceries, and managing budgets across devices. He compares the long-term vision to Tony Stark's Jarvis from Iron Man, noting that widespread adoption could make Meta's future hardware products much more compelling.",
+   "surprise": "Meta intends to integrate Muse deeply enough to handle personal tasks for hundreds of millions of daily active users.",
+   "kind": "opinion",
+   "conclusion": "If successful, Muse could disrupt Apple's ecosystem and elevate Meta's future hardware products."
+  },
+  {
+   "timestamp": "29:00",
+   "topic": "The Collapse of Sneaker Resellers",
+   "claim": "The sneaker resale marketplace has busted after years of inflated prices on limited drops.",
+   "details": "Resellers used to buy up inventory of limited sneakers from brands like Nike and Adidas at drop prices and markup resale prices significantly. Over the past few years, excess supply and changing consumer trends have crashed the resale market, forcing unprofitable resellers out of business.",
+   "surprise": "Resellers drove up secondary prices excessively before the market suffered a complete correction.",
+   "kind": "news",
+   "conclusion": "The sneaker resale bubble has officially burst, leaving the market severely readjusted."
+  },
+  {
+   "timestamp": "30:00",
+   "topic": "Apparel Stocks Peaked and Down",
+   "claim": "Major apparel and footwear stocks like Crocs, On, Deckers, and Lululemon have all peaked from prior highs.",
+   "details": "Lefebvre reviews chart setups for Crocs (revenue growth stalling as kids wear them less to school), On (peaked and down nearly 50% from highs following heavy DTC focus), Deckers/Hoka (peaked at over $200 at the end of 2024 and dropped to $81), and Lululemon (peaked around $500 in late 2023 and dropped to $103). All these competitor brands that gained market share from Nike have experienced steep drawdowns.",
+   "surprise": "Deckers fell from over $200 down to $81 per share following its late 2024 peak.",
+   "kind": "setup",
+   "ticker": "LULU",
+   "scenario": "Stocks surged during pandemic-era trends, peaked between 2023 and 2024, and subsequently experienced heavy multi-month drawdowns of 50% or more.",
+   "conclusion": "These brands have peaked and entered prolonged downtrends, making recovery a slow process.",
+   "levels": [
+    {
+     "value": 203.0,
+     "label": "high"
+    },
+    {
+     "value": 81.0,
+     "label": "low"
+    }
+   ]
+  },
+  {
+   "timestamp": "33:00",
+   "topic": "CNBC S&P 500 Market Outlook",
+   "claim": "Tom Lee discusses potential market pullbacks and ultimate recovery paths for the S&P 500.",
+   "details": "Reviewing a CNBC interview with Fundstrat's Tom Lee, Lefebvre discusses market forecasts for the S&P 500, noting that intermediate pullbacks like 6-handle declines are normal within broader upward trends. Lee highlights that prolonged drawdowns test investor patience, but strong market participants survive and profit over multi-year horizons.",
+   "surprise": "Extended market drawdowns cause approximately 90% of retail investors to lose interest and exit.",
+   "kind": "news",
+   "ticker": "^GSPC",
+   "scenario": "Market experiences intermediate corrections before resuming upward trajectories toward new annual highs.",
+   "conclusion": "Longer drawdowns destroy retail participation, but provide massive long-term buying opportunities for disciplined investors.",
+   "levels": [
+    {
+     "value": 7000.0,
+     "label": "support"
+    },
+    {
+     "value": 8000.0,
+     "label": "target"
+    }
+   ]
+  },
+  {
+   "timestamp": "36:00",
+   "topic": "Tom Lee Fundstrat Outlook",
+   "claim": "Tom Lee discusses expectations for the S&P 500 and inflation hawks.",
+   "details": "The speaker reviews fund manager outlooks regarding Fed rate hikes and AI spending visibility. Concerns about artificial intelligence earnings growth and momentum are evaluated alongside market reactions.",
+   "surprise": "Tom Lee projects 2027 could deliver a 20 percent gain for the S&P 500.",
+   "kind": "opinion",
+   "ticker": "^GSPC",
+   "conclusion": "Market momentum depends heavily on sustained earnings growth and stability."
+  },
+  {
+   "timestamp": "39:00",
+   "topic": "Real Estate Rental Trends",
+   "claim": "Rental prices in Las Vegas are dropping substantially across suburban areas.",
+   "details": "The speaker notes that rental rates for homes built in the past twenty years are declining in suburban markets. Lower housing demand suggests potential relief for inflation metrics if mortgage rates eventually drop.",
+   "surprise": "Suburban rental rates are decreasing significantly compared to previous years.",
+   "kind": "news",
+   "conclusion": "Lowering the ten-year yield is essential to unfreeze the housing market."
+  },
+  {
+   "timestamp": "44:27",
+   "topic": "Ed Yardeni Market Targets",
+   "claim": "Ed Yardeni explains his shifting S&P 500 index targets during market volatility.",
+   "details": "The discussion covers how Ed Yardeni lowered his index target from 8400 down to 7900 and 7500 following short-term corrections. Despite recent adjustments, he maintains a fundamentally bullish long-term perspective.",
+   "surprise": "Yardeni's S&P 500 target was reduced to 7500 before anticipating a Santa Claus rally.",
+   "kind": "interview",
+   "ticker": "^GSPC",
+   "scenario": "The target adjusted from 8400 down to 7900 and 7500 before expecting recovery.",
+   "conclusion": "The market remains in a structural bull market despite frequent target adjustments.",
+   "levels": [
+    {
+     "value": 8400.0,
+     "label": "high"
+    },
+    {
+     "value": 7500.0,
+     "label": "low"
+    }
+   ]
+  },
+  {
+   "timestamp": "48:58",
+   "topic": "AI market rotation and trends",
+   "claim": "Current market volatility is driven by shifts across AI infrastructure and valuation cycles.",
+   "details": "Dan Ives explains that the market is affected by a rotation from chips and data centers up to AI models and applications. He points out that investor sentiment tracks capital access, regulatory policies, and competitive pressures from China daily.",
+   "surprise": "Market sentiment reacts aggressively to short-term changes despite multi-year structural tailwinds.",
+   "kind": "opinion",
+   "conclusion": "Terminal value assumptions will drive market valuations as AI applications scale toward 2030."
+  },
+  {
+   "timestamp": "51:04",
+   "topic": "Stress-testing AI revenue growth",
+   "claim": "Even if thousands of data centers are delayed and funding drops significantly, long-term sentiment remains resilient.",
+   "details": "The panel discusses stress-testing NVIDIA and semiconductor demand against potential revenue slowdowns in Asia and reduced funding. Ives argues that long-term supply and demand fundamentals remain strong despite geopolitical and operational headwinds.",
+   "surprise": "A 25 percent reduction in financing still leaves long-term bullish sentiment intact.",
+   "kind": "opinion",
+   "ticker": "NVDA",
+   "conclusion": "Testimonies and regulatory developments in DC will generate ongoing questions but generally positive initial reactions."
+  },
+  {
+   "timestamp": "52:20",
+   "topic": "Kalshi prediction market for NVIDIA CEO",
+   "claim": "Prediction markets indicate a very low probability of Jensen Huang stepping down within the next year and a half.",
+   "details": "The discussion references Kalshi prediction market odds regarding Jensen Huang's tenure as NVIDIA CEO, showing high confidence that he stays. Lefebvre highlights that his central nervous system role in the company makes near-term departure highly unlikely.",
+   "surprise": "Prediction markets price the chance of Huang leaving within 18 months as extremely low.",
+   "kind": "opinion",
+   "ticker": "NVDA",
+   "conclusion": "Despite industry scrutiny, leadership stability at NVIDIA remains a cornerstone for investors."
+  }
+ ],
+ "tickers": [
+  "AMD",
+  "ELF",
+  "PLTR",
+  "META",
+  "NKE",
+  "NVDA",
+  "LULU",
+  "^GSPC",
+  "BTC-USD"
+ ],
+ "predictions": [
+  "Tom Lee predicts 2027 could be one of the best years with a 20 percent gain for the S&P 500.",
+  "Palantir could reach $100 billion in recurring revenue according to Bernstein analysts.",
+  "Muse could generate between $45 billion and $213 billion in annual revenue by 2030.",
+  "Meta's Muse AI assistant could eventually reach hundreds of millions of daily active users over the next decade.",
+  "Apparel stocks like Nike and Lululemon will eventually recover and perform well over a 5 to 10-year horizon despite current drawdowns.",
+  "S&P 500 may experience intermediate pullbacks but target higher levels over multi-year horizons.",
+  "Jensen Huang will remain NVIDIA CEO through 2026 according to prediction markets."
+ ],
+ "catalysts": [
+  "Private group initiation fee doubles on January 1st.",
+  "Upcoming quarterly earnings reports and enterprise contract announcements",
+  "Upcoming Federal Reserve rate decisions",
+  "Jensen Huang Capitol Hill testimony and regulatory hearings"
+ ],
+ "rumors": [
+  "Speculation regarding potential leadership changes at NVIDIA"
+ ],
+ "curiosities": [
+  "Warren Buffett continued giving major interviews and running Berkshire Hathaway into his nineties.",
+  "Meta utilized billboard advertising to promote the Muse AI assistant.",
+  "A subscriber reportedly used an AI chatbot to purchase a $1,000 subscription on 1000stocks using automated code visible only to bots.",
+  "Mention of Jensen Huang testifying on Capitol Hill in closed-door hearings.",
+  "Reference to Kalshi prediction markets for corporate leadership outcomes."
+ ],
+ "promo": true,
+ "language": "en",
+ "video_id": "kZh7f6fmfN0",
+ "title": "Millions will be Made!",
+ "author": "Jeremy Lefebvre Makes Money",
+ "url": "https://www.youtube.com/watch?v=kZh7f6fmfN0",
+ "published": "2026-12-02T01:59:33+00:00",
+ "duration_min": 53,
+ "partial": false,
+ "analysed_at": "2026-12-02T04:35:25.171602+00:00",
+ "model": "gemini-3.5-flash-lite"
+}
