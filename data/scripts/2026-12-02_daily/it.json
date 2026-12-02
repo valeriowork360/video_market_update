@@ -1,0 +1,160 @@
+{
+ "title": "Warren Buffett ci lascia, Nvidia trema a Washington e i mercati",
+ "description": "L'addio a Warren Buffett chiude un'era straordinaria per la finanza globale. A Washington, il CEO di Nvidia Jensen Huang affronta le domande del Congresso sui chip per la Cina, mentre Rocket Companies si prepara all'ingresso nel listino principale. Sguardo ai dati macroeconomici e alle scadenze della settimana con l'aggiornamento di Coin Ticker 360.",
+ "tags": [
+  "Warren Buffett",
+  "Nvidia",
+  "S&P 500",
+  "Bitcoin",
+  "Rocket Companies",
+  "Wall Street",
+  "Borsa",
+  "Economia",
+  "Mercati",
+  "Finanza"
+ ],
+ "thumbnail_text": "Addio a Buffett",
+ "mood": "neutral",
+ "segments": [
+  {
+   "id": "s1",
+   "kind": "hook",
+   "heading": "Addio a Warren Buffett",
+   "narration": "Il mondo della finanza piange la scomparsa di Warren Buffett a novantasei anni. Nel frattempo, Wall Street digerisce le audizioni di Nvidia al Congresso e guarda alle prossime mosse delle banche centrali.",
+   "bullets": [
+    "Scompare l'Oracolo di Omaha",
+    "Nvidia sotto i riflettori a Washington",
+    "Listini in attesa di nuovi catalizzatori"
+   ],
+   "ticker": null,
+   "sentiment": "neutral",
+   "sources": [
+    "CNBC",
+    "Yahoo Finance"
+   ]
+  },
+  {
+   "id": "s2",
+   "kind": "market",
+   "heading": "I numeri della seduta",
+   "narration": "La seduta vede lo S&P 500 attestarsi a 7.404 punti con un rialzo dello 0,8%. Il Nasdaq Composite avanza dell'1,3% toccando quota 24.800 punti, mentre il Dow Jones guadagna lo 0,2% a 50.935 punti. In Europa, il FTSE MIB sale dell'1,3% a 49.936 punti. L'indice della volatilità VIX cala del 12,3% a 19,2 punti.",
+   "bullets": [
+    "S&P 500 a 7.404 punti",
+    "Nasdaq a 24.800 punti",
+    "FTSE MIB a 49.936 punti",
+    "VIX in calo a 19,2 punti"
+   ],
+   "ticker": "^GSPC",
+   "sentiment": "bullish",
+   "sources": [
+    "Yahoo Finance",
+    "Investing.com"
+   ]
+  },
+  {
+   "id": "s3",
+   "kind": "topic",
+   "heading": "L'eredità di Warren Buffett",
+   "narration": "La scomparsa di Warren Buffett segna la fine di un percorso durato oltre sei decenni alla guida di Berkshire Hathaway. La strategia a lungo termine basata sul valore ha generato ritorni storici incredibili partendo da una ex fabbrica tessile. Le partecipazioni internazionali, inclusi i massicci investimenti storici nelle case commerciali giapponesi, restano tra i pilastri della sua filosofia di investimento. I mercati riflettono sulla fine di un'era, mentre la struttura patrimoniale accumulata continua a rappresentare un punto di riferimento assoluto per gli investitori globali di ogni generazione.",
+   "bullets": [
+    "Guidata Berkshire Hathaway per sei decenni",
+    "Strategia incentrata sul valore a lungo termine",
+    "Grandi investimenti storici in Giappone"
+   ],
+   "ticker": null,
+   "sentiment": "neutral",
+   "sources": [
+    "CNBC",
+    "MarketWatch",
+    "Investing.com"
+   ]
+  },
+  {
+   "id": "s4",
+   "kind": "topic",
+   "heading": "Nvidia e le tensioni sui chip",
+   "narration": "Il CEO di Nvidia Jensen Huang ha affrontato le domande delle commissioni parlamentari a Washington riguardo alle esportazioni di semiconduttori e alle restrizioni commerciali verso la Cina. La discussione si inserisce in un contesto di tensioni regolatorie e indagini sulla catena di fornitura dei componenti per l'intelligenza artificiale. Nel frattempo, i grandi operatori tecnologici asiatici valutano alternative domestiche per i propri chip, mentre i titoli legati alle infrastrutture digitali e al cloud registrano forti movimenti e attenzione crescente da parte degli investitori istituzionali e retail.",
+   "bullets": [
+    "Audizione del CEO Jensen Huang a Washington",
+    "Verifiche su controlli di esportazione e chip",
+    "Rotazione sui data center e neocloud"
+   ],
+   "ticker": "NVDA",
+   "sentiment": "neutral",
+   "sources": [
+    "CNBC",
+    "Investing.com",
+    "MarketWatch"
+   ]
+  },
+  {
+   "id": "s5",
+   "kind": "topic",
+   "heading": "Rocket Companies verso l'indice",
+   "narration": "Il settore immobiliare e fintech registra il movimento di Rocket Companies, pronto a fare il suo ingresso ufficiale nel paniere principale dello S&P 500. La modifica degli indici richiama l'interesse dei fondi passivi e degli operatori di mercato, sebbene le valutazioni attuali richiedano prudenza alla luce dei cicli dei tassi di interesse e dei mutui ipotecari. I titoli del comparto restano sensibili alle variazioni dei rendimenti obbligazionari e alle condizioni della liquidità complessiva del sistema finanziario statunitense.",
+   "bullets": [
+    "Ingresso ufficiale nello S&P 500",
+    "Impatto sui flussi dei fondi passivi",
+    "Riflessi sui tassi e sul settore ipotecario"
+   ],
+   "ticker": null,
+   "sentiment": "bullish",
+   "sources": [
+    "Yahoo Finance",
+    "Investing.com"
+   ]
+  },
+  {
+   "id": "s6",
+   "kind": "topic",
+   "heading": "Materie prime e criptovalute",
+   "narration": "Il mercato delle materie prime mostra l'oro stabile a quota 3.626 dollari l'oncia, mentre il petrolio WTI quota a 86 dollari al barile sostenuto da dinamiche di offerta. Sul fronte delle criptovalute, Bitcoin si muove intorno a quota 60.036 dollari ed Ethereum si attesta a 1.671 dollari, mantenendo una fase di compressione tecnica all'interno dei rispettivi canali di supporto e resistenza dopo le correzioni vissute nelle scorse settimane.",
+   "bullets": [
+    "Oro a 3.626 dollari l'oncia",
+    "Petrolio WTI a 86 dollari al barile",
+    "Bitcoin stabile in area 60.000 dollari"
+   ],
+   "ticker": "BTC-USD",
+   "sentiment": "neutral",
+   "sources": [
+    "Yahoo Finance",
+    "Investing.com"
+   ]
+  },
+  {
+   "id": "s7",
+   "kind": "ahead",
+   "heading": "Gli appuntamenti macroeconomici",
+   "narration": "L'agenda macroeconomica prevede giovedì 3 dicembre la pubblicazione dell'indice ISM servizi alle 16:00 ora italiana. Venerdì 4 dicembre l'attenzione si sposta sui dati del lavoro statunitense, con la variazione dell'occupazione non agricola e il tasso di disoccupazione in uscita alle 14:30 ora italiana, seguiti dalla fiducia dei consumatori dell'università del Michigan alle 16:00.",
+   "bullets": [
+    "ISM servizi giovedì ore 16:00 ora italiana",
+    "Dati sul lavoro venerdì ore 14:30 ora italiana",
+    "Fiducia consumatori venerdì ore 16:00 ora italiana"
+   ],
+   "ticker": "^TNX",
+   "sentiment": "neutral",
+   "sources": [
+    "Investing.com"
+   ]
+  },
+  {
+   "id": "s8",
+   "kind": "outro",
+   "heading": "Aggiornamento quotidiano",
+   "narration": "Questa sintesi non costituisce consulenza finanziaria. Segui per l'aggiornamento di domani.",
+   "bullets": [
+    "Nessun consiglio finanziario",
+    "Segui per i prossimi aggiornamenti"
+   ],
+   "ticker": null,
+   "sentiment": "neutral",
+   "sources": [
+    "Coin Ticker 360"
+   ]
+  }
+ ],
+ "words": 467,
+ "model": "gemini-3.5-flash-lite",
+ "n_notes": 3,
+ "n_news": 212
+}

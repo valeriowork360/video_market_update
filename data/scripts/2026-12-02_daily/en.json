@@ -1,0 +1,161 @@
+{
+ "title": "Markets Rally as Wall Street Mourns Warren Buffett at 96",
+ "description": "Wall Street advances as the S&P 500 pushes higher while markets honor the legendary legacy of Warren Buffett. Nvidia faces intense Capitol Hill scrutiny over export controls, and Bitcoin tests the crucial 60,000 dollar threshold.\nSources: CNBC, Yahoo Finance, Investing.com, MarketWatch",
+ "tags": [
+  "Warren Buffett",
+  "S&P 500",
+  "Nvidia",
+  "Bitcoin",
+  "Stock Market",
+  "Jensen Huang",
+  "Wall Street",
+  "Economy",
+  "Investing",
+  "Tech Stocks"
+ ],
+ "thumbnail_text": "Buffett Legacy & Market Rally",
+ "mood": "neutral",
+ "segments": [
+  {
+   "id": "s1",
+   "kind": "hook",
+   "heading": "Wall Street Rallies On Buffett Legacy",
+   "narration": "Wall Street advances into December as the investing world mourns the passing of Warren Buffett at age 96. Meanwhile, Nvidia faces heavy congressional scrutiny over export controls, and Bitcoin struggles to hold the 60,000 dollar level.",
+   "bullets": [
+    "Warren Buffett dies at age 96",
+    "S&P 500 tests key technical levels",
+    "Nvidia CEO testifies on Capitol Hill"
+   ],
+   "ticker": "^GSPC",
+   "sentiment": "neutral",
+   "sources": [
+    "CNBC",
+    "Yahoo Finance"
+   ]
+  },
+  {
+   "id": "s2",
+   "kind": "market",
+   "heading": "Equities Rise As Volatility Drops",
+   "narration": "Major equity benchmarks post solid gains. The S&P 500 rises 0.8% to 7,404, while the Nasdaq Composite climbs 1.3% to 24,800. The Dow Jones gains 0.2% to reach 50,935. Market volatility drops sharply, with the VIX falling 12.3% down to 19.26. Treasury yields tick upward as the 10-year yield reaches 5.05%, keeping pressure on non-yielding assets.",
+   "bullets": [
+    "S&P 500 climbs to 7,404",
+    "Nasdaq leads with 1.3% gain",
+    "VIX volatility index drops to 19.26"
+   ],
+   "ticker": "^GSPC",
+   "sentiment": "bullish",
+   "sources": [
+    "Yahoo Finance",
+    "Investing.com"
+   ]
+  },
+  {
+   "id": "s3",
+   "kind": "topic",
+   "heading": "Remembering The Oracle Of Omaha",
+   "narration": "The financial world reflects on the remarkable six-decade career of Warren Buffett, who transformed Berkshire Hathaway into a multi-trillion-dollar empire from a struggling textile mill. Berkshire shares trade slightly lower following the news, as investors evaluate the future of the conglomerate. Long-term strategies championed by Buffett remain in focus, including his famous 2013 directive for trustee management consisting of short-term government bonds and broad equities. Meanwhile, major international bets such as his multi-billion dollar venture into Japanese trading houses continue to generate substantial paper gains, cementing a philosophy centered on discipline, patience, and intrinsic business value that shaped generations of market participants worldwide.",
+   "bullets": [
+    "Berkshire Hathaway shares trade lower",
+    "Six decades of investing leadership",
+    "Japanese trading house bets deliver"
+   ],
+   "ticker": "BRK-B",
+   "sentiment": "neutral",
+   "sources": [
+    "CNBC",
+    "Yahoo Finance",
+    "MarketWatch"
+   ]
+  },
+  {
+   "id": "s4",
+   "kind": "topic",
+   "heading": "Nvidia Navigates Capitol Hill Scrutiny",
+   "narration": "Nvidia remains at the center of regulatory and political storms as Chief Executive Jensen Huang testifies before congressional committees regarding U.S. export controls on advanced artificial intelligence chips destined for China. Lawmakers press leadership over compliance with export rules and potential blind spots regarding chip distribution channels. Amid the hearings, Department of Justice subpoenas arrive to assist broader smuggling probes, while tech budgets show regional shifts as major firms pivot toward domestic alternatives. Despite regulatory headwinds, neocloud infrastructure providers and selective AI data center operators experience renewed capital inflows as trading volumes remain elevated across the semiconductor ecosystem.",
+   "bullets": [
+    "Jensen Huang testifies before Congress",
+    "DOJ issues subpoenas for chip probes",
+    "Tech budgets shift toward domestic chips"
+   ],
+   "ticker": "NVDA",
+   "sentiment": "bearish",
+   "sources": [
+    "CNBC",
+    "Investing.com",
+    "Yahoo Finance"
+   ]
+  },
+  {
+   "id": "s5",
+   "kind": "topic",
+   "heading": "Crypto Liquidity And Technical Walls",
+   "narration": "Digital assets face persistent overhead resistance as broader market liquidity remains constrained by rising bond yields. Bitcoin consolidates near the 60,036 dollar mark, posting a modest 0.8% daily gain but remaining caught within a corrective structure. Ethereum holds near 1,671 dollars, reflecting similar consolidation patterns across major altcoins. Market participants note that low trading volume during recent recovery attempts leaves risk assets vulnerable to sudden pullbacks if key technical support levels fail to hold against macroeconomic headwinds and shifting institutional capital flows.",
+   "bullets": [
+    "Bitcoin holds near 60,036 dollars",
+    "Ethereum stabilizes around 1,671 dollars",
+    "Low volume raises pullback risks"
+   ],
+   "ticker": "BTC-USD",
+   "sentiment": "neutral",
+   "sources": [
+    "Yahoo Finance",
+    "Investing.com"
+   ]
+  },
+  {
+   "id": "s6",
+   "kind": "topic",
+   "heading": "Macro Pressures And Index Shifts",
+   "narration": "Commercial real estate and housing sectors grapple with prolonged pressures as debt maturity windows approach and mortgage rates remain elevated. Corporate debt structures continue evolving, with companies increasingly relying on structured special purpose vehicles and asset-backed financing rather than traditional corporate bonds to fund large-scale technology infrastructure. In equity indices, corporate adjustments bring new participants into major benchmarks, exemplified by Rocket Companies preparing for its official inclusion in the S&P 500 index. Meanwhile, employment indicators and service sector data loom large as critical catalysts for upcoming central bank policy decisions.",
+   "bullets": [
+    "Rocket Companies joins S&P 500",
+    "Structured finance replaces corporate bonds",
+    "Commercial real estate debt eyed"
+   ],
+   "ticker": "RKT",
+   "sentiment": "neutral",
+   "sources": [
+    "Yahoo Finance",
+    "MarketWatch",
+    "CNBC"
+   ]
+  },
+  {
+   "id": "s7",
+   "kind": "ahead",
+   "heading": "Key Economic Data Releases Ahead",
+   "narration": "Market participants prepare for critical economic releases later this week. European Central Bank President Christine Lagarde speaks on Wednesday. The United States ISM Services PMI follows on Thursday. Friday brings crucial labor market data, including Average Hourly Earnings, Non-Farm Employment Change projecting ninety-two thousand jobs, and the Unemployment Rate expected at 4.1%. Preliminary University of Michigan Consumer Sentiment data rounds out the weekly economic calendar on Friday afternoon.",
+   "bullets": [
+    "ECB President Lagarde speaks Wednesday",
+    "ISM Services PMI released Thursday",
+    "US Non-Farm Payrolls reported Friday"
+   ],
+   "ticker": "^TNX",
+   "sentiment": "neutral",
+   "sources": [
+    "Investing.com",
+    "CNBC"
+   ]
+  },
+  {
+   "id": "s8",
+   "kind": "outro",
+   "heading": "Stay Informed For Tomorrow",
+   "narration": "This content is for informational purposes only and is not financial advice. Follow for tomorrow's market update.",
+   "bullets": [
+    "Not financial advice",
+    "Follow for daily updates"
+   ],
+   "ticker": null,
+   "sentiment": "neutral",
+   "sources": [
+    "Coin Ticker 360"
+   ]
+  }
+ ],
+ "words": 550,
+ "model": "gemini-3.5-flash-lite",
+ "n_notes": 3,
+ "n_news": 153
+}
