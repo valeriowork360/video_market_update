@@ -6,3 +6,4 @@ Pillow>=10.0
 edge-tts>=7.2
 gTTS>=2.5
 yfinance>=0.2.60
+openpyxl>=3.1

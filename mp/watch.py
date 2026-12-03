@@ -96,6 +96,34 @@ Return ONE JSON object with exactly these keys:
 Paraphrase everything: never copy more than 8 consecutive words from the speaker.
 Use only what is said or shown in the video. If a number is unclear, leave it out."""
 
+PORTFOLIO = """
+EXTRA FOR THIS AUTHOR - HIS OWN PORTFOLIO AND VIEWS (we track how his thinking changes over time).
+He often plays news clips, TV segments and other people's videos and then comments on them:
+the clips themselves are NOT his opinion. Keep each clip to one line (topic + his reaction) and
+capture in full only what HE thinks and what HE does with his money.
+Add to the JSON object one more key:
+ "portfolio": {{
+   "positions_shown": [{{"ticker": "AMD", "name": "", "shares": null, "avg_cost": null,
+                         "value_usd": null, "weight_pct": null, "gain_pct": null}}],
+        // only when he shows or reads his own holdings (brokerage screenshots, "I own X shares")
+   "moves": [{{"ticker": "CAKE", "action": "buy|add|trim|sell|sell_all|short|options",
+               "quantity": null, "price": null, "amount_usd": null,
+               "when": "today | yesterday | this week | YYYY-MM-DD | earlier (re-told)",
+               "reason": "why he did it, in his logic", "timestamp": "mm:ss"}}],
+        // only trades HE made or says he is making now; a trade he already told in an earlier
+        // video and only repeats is "when": "earlier (re-told)"
+   "views": [{{"ticker": "NVDA", "stance": "strong buy|buy|hold|cautious|sell|avoid",
+               "thesis": "his reasons in 1-2 sentences", "target": "price or growth he expects, or null",
+               "horizon": "his time frame, or null", "risks": "what he says could go wrong, or null",
+               "plan": "what he says he will do next (buy more under X, sell if Y), or null",
+               "changed_mind": "if he says he changed his mind: from what, to what and why, else null",
+               "timestamp": "mm:ss"}}],
+   "market_view": "his own view of the overall market in 1-2 sentences, or null",
+   "news_commented": ["one line each: the news topic -> his reaction"]
+ }}
+Use null for any number he does not say or show. Never invent quantities or prices.
+"""
+
 MERGE = """These are notes on consecutive parts of ONE video by "{author}" titled "{title}".
 Merge them into a single JSON object with exactly the same keys as each part
 (summary 4-6 sentences for the whole video, max 8 key_points, and ALL the moments of all parts in order (do not drop or merge moments), one
@@ -117,12 +145,40 @@ def style(ch):
     return s if s in FOCUS else "levels"
 
 
+def tracked(ch):
+    """Channels whose author's portfolio and views we follow over time (config.yaml > thesis)."""
+    t = CFG.get("thesis") or {}
+    ch = ch or {}
+    if ch.get("_track"):            # a video chosen by hand for the starting picture
+        return True
+    return bool(t.get("enabled")) and (ch.get("group") or ch.get("name")) == t.get("group") \
+        and ch.get("name") not in (t.get("skip_channels") or [])
+
+
+def _portfolio(parts):
+    """Join the "portfolio" blocks of every part (the merge step must never lose a trade)."""
+    out = {"positions_shown": [], "moves": [], "views": [], "market_view": "", "news_commented": []}
+    for p in parts:
+        b = p.get("portfolio")
+        if not isinstance(b, dict):
+            continue
+        for k in ("positions_shown", "moves", "views"):
+            out[k] += [x for x in (b.get(k) or []) if isinstance(x, dict) and x.get("ticker")]
+        out["news_commented"] += [clean(x) for x in (b.get("news_commented") or []) if clean(x)]
+        mv = clean(b.get("market_view") or "")
+        if mv and mv.lower() not in ("null", "none"):
+            out["market_view"] = (out["market_view"] + " " + mv).strip()
+    return out
+
+
 def _one(v, ch, start, end, fps, part_txt):
     hint = f'Channel note: {ch["hint"]}\n' if ch.get("hint") else ""
     span = (end - start) if end is not None else (v.get("duration") or 20 * 60)
     prompt = PROMPT.format(author=ch["name"], title=v["title"], hint=hint, part=part_txt, focus=FOCUS[style(ch)],
                            tones=json.dumps(TONES), moments=max(4, min(14, round(span / 60 / 2.5))))
-    video = {"url": v["url"], "fps": fps, "start": start if start else None, "end": end,
+    if tracked(ch):
+        prompt += "\n" + PORTFOLIO.format()
+    video ={"url": v["url"], "fps": fps, "start": start if start else None, "end": end,
              "est_tokens": int(span * _tokens_per_second(fps))}
     return llm.ask("watch", lambda _n: prompt, video=video, temperature=0.3, patience=0)
 
@@ -214,6 +270,7 @@ def analyse(v, ch):
     limit = V["max_minutes"] * 60
     chunk = V["chunk_minutes"] * 60
     parts, start, partial, model = [], 0, False, ""
+    raw_portfolio = []
     while True:
         end = start + chunk
         if dur:
@@ -247,7 +304,9 @@ def analyse(v, ch):
         quota.add_video_seconds(seen_sec)
         if data.get("empty") and parts:
             break
-        parts.append(_norm(data))
+        parts.append(_norm({k: x for k, x in data.items() if k != "portfolio"}))
+        if isinstance(data.get("portfolio"), dict):
+            raw_portfolio.append({"portfolio": data["portfolio"]})
         if dur:
             if end >= min(dur, limit):
                 partial = dur > limit
@@ -272,6 +331,9 @@ def analyse(v, ch):
             log(f"    unione note fatta in locale ({str(e)[:80]})")
             note = _merge_local(parts)
     note.pop("empty", None)
+    note.pop("portfolio", None)
+    if tracked(ch):
+        note["portfolio"] = _portfolio(raw_portfolio)
     note.update({"video_id": v["id"], "title": v["title"], "author": ch["name"], "url": v["url"],
                  "published": v["published"].isoformat() if v.get("published") else None,
                  "duration_min": round(dur / 60) if dur else None, "partial": partial,

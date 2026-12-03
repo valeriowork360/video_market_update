@@ -55,6 +55,15 @@ jobs:
         if: steps.due.outputs.collect == 'true'
         run: |
           scripts/save.sh "dati: raccolta $(date -u +%F_%H%M)"
+      - name: Pensiero di Jeremy (storico, portafoglio, Excel)
+        if: steps.due.outputs.collect == 'true'
+        continue-on-error: true
+        timeout-minutes: 50
+        run: python -m mp.thesis
+      - name: Salva il pensiero di Jeremy
+        if: steps.due.outputs.collect == 'true'
+        run: |
+          scripts/save.sh "dati: pensiero autore $(date -u +%F_%H%M)"
       - if: steps.due.outputs.work == 'true'
         run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - name: Short e caroselli dei video nuovi

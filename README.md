@@ -11,6 +11,16 @@ Gira gratis su GitHub, anche a computer spento. Tu ricevi tutto su Telegram, app
 | Ogni giorno, 04:30 UTC (11:30 Bangkok) | **Video lungo giornaliero** che combina tutti i video degli autori del giorno. |
 | Sabato, 07:00 UTC (14:00 Bangkok) | **Video lungo di riepilogo** della settimana e carosello di riepilogo. |
 
+### Il pensiero di Jeremy Lefebvre nel tempo
+
+Per i video lunghi di Jeremy Lefebvre (sezione `thesis` di `config.yaml`) la lettura annota anche **il suo portafoglio**: titoli mostrati a schermo, acquisti e vendite, tesi per ogni titolo, cosa pensa del mercato. I servizi dei telegiornali che commenta restano in una riga. Poi ogni video viene confrontato con quelli precedenti: l'ultimo vale di più, ma ogni cambio di idea resta registrato con il suo perché.
+
+- Su Telegram, a ogni video: cosa ha comprato o venduto e cosa ha cambiato idea.
+- `data/thesis/portafoglio_jeremy.xlsx`: posizioni e tesi, movimenti, cambi di idea, visione del mercato, video analizzati. Ti arriva su Telegram ogni sabato.
+- Le Clips sono escluse: sono pezzi dei video lunghi pubblicati 2-3 giorni dopo.
+- I video nuovi non costano ore in più: si usa la stessa lettura della raccolta.
+- Storico iniziale: `data/thesis/plan.json` (ultimi 5 giorni tutti, prima un video a settimana, due nelle settimane movimentate, per circa 4 mesi). Si legge con le ore di Gemini avanzate (massimo 4 al giorno, 3 restano sempre alla raccolta). Per rifare l'elenco: `pip install yt-dlp && python scripts/thesis_plan.py`.
+
 Il tono della voce narrante viene scelto ogni giorno in base al mercato (pacato, da telegiornale, incalzante, energico).
 Ogni canale ha il suo stile (`style` in `config.yaml`): per Michael Pizzino short e caroselli raccontano i livelli chiave e il pensiero dell'autore; per Jason Pizzino niente livelli, ma i suoi ragionamenti, i salti nel passato per spiegare il presente e le correlazioni, senza FOMO. Il video del carosello ha un copione parlato suo, che completa le slide invece di rileggerle.
 I video che riguardano solo l'Italia (per esempio le tasse italiane di Marco Casario) entrano nell'edizione italiana e restano fuori da quella inglese.
@@ -86,6 +96,7 @@ mp/draw.py           grafica di video, short, caroselli, miniatura
 mp/video.py          montaggio con ffmpeg
 mp/motion.py         short animati (hook, battute, colore per canale di origine)
 mp/social.py         short e carosello di ogni video, appena trovato
+mp/thesis.py         pensiero e portafoglio di un autore nel tempo (Excel + Telegram)
 mp/produce.py        video lungo giornaliero e recap settimanale
 mp/publish.py        pubblicazione automatica su Instagram e YouTube
 mp/doctor.py         controllo generale
@@ -97,6 +108,7 @@ Prove senza internet:
 
 ```
 python -m tests.test_logic
+python -m tests.test_thesis
 MP_FAKE_TTS=1 MP_FAKE_PRICES=1 python -m mp.produce daily --offline
 ```
 
