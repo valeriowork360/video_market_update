@@ -99,6 +99,32 @@ channels:
     url: https://www.youtube.com/@0xTalks
 
 # ------------------------------------------------------------
+#  Pensiero di un autore nel tempo (mp/thesis.py)
+#  Per i canali del gruppo qui sotto l'AI annota anche il SUO portafoglio:
+#  posizioni mostrate, acquisti e vendite, tesi per titolo e cambi di idea.
+#  I video nuovi costano zero ore in piu': si usa la stessa lettura della raccolta.
+#  Risultato: data/thesis/portafoglio_jeremy.xlsx + messaggio Telegram a ogni video.
+# ------------------------------------------------------------
+thesis:
+  enabled: true
+  group: Jeremy Lefebvre
+  file_name: portafoglio_jeremy.xlsx
+  # Le Clips sono pezzi dei video lunghi pubblicati 2-3 giorni dopo: esclusi (doppioni).
+  skip_channels: [Jeremy Lefebvre Clips]
+  min_hours_between_videos: 0      # 0 = tutti i video lunghi; 48 = al massimo uno ogni 2 giorni
+  excel_on_telegram: saturday      # giorno in cui ti arriva il file Excel aggiornato
+  # Storico iniziale (elenco scelto da scripts/thesis_plan.py, salvato in data/thesis/plan.json)
+  backfill:
+    recent_days: 5                 # ultimi N giorni: tutti i video
+    weeks: 17                      # prima: un video a settimana, a turno tra i suoi canali (~4 mesi)
+    extra_if_nasdaq_move_pct: 3    # settimana movimentata (Nasdaq +/- 3%) ...
+    extra_if_vix_above: 25         # ... o VIX sopra 25: due video invece di uno
+    extra_videos: [AqOWziMo2zg]    # Clip "EVERY STOCK I OWN": portafoglio completo a schermo (punto di partenza)
+    hours_per_day: 4               # ore di video al giorno concesse allo storico
+    videos_per_run: 3              # video dello storico per ogni giro (ogni 3 ore)
+    reserve_hours: 3               # ore lasciate sempre libere alla raccolta normale
+
+# ------------------------------------------------------------
 #  Raccolta (ogni 4 ore)
 # ------------------------------------------------------------
 collect:

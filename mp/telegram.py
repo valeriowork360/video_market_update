@@ -83,6 +83,12 @@ def audio(path, title, caption=""):
     return bool(r and r.ok)
 
 
+def document(path, caption=""):
+    with open(path, "rb") as f:
+        r = _api("sendDocument", files={"document": f}, caption=caption[:1000])
+    return bool(r and r.ok)
+
+
 def album(paths, caption=""):
     paths = list(paths)[:10]
     files = {f"f{i}": open(p, "rb") for i, p in enumerate(paths)}
