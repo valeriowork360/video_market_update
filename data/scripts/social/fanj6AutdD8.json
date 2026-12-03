@@ -1,0 +1,626 @@
+{
+ "it": [
+  {
+   "levels": [],
+   "history": {
+    "symbol": "BRK-A",
+    "start": "1960-12",
+    "end": "1980-12"
+   },
+   "title": "Berkshire Hathaway: vent'anni persi nei tessili",
+   "hook": "20 ANNI PERSI",
+   "beats": [
+    {
+     "say": "Venti anni di capitale bloccato in un affare tessile fallimentare.",
+     "show": "20 ANNI PERSI",
+     "figure": "-9%"
+    },
+    {
+     "say": "Il colosso industriale perse il nove percento nel dicembre del millenovecentottanta.",
+     "show": "CROLLO TESSILE",
+     "figure": "420 $"
+    },
+    {
+     "say": "Molti comprano aziende in declino sperando in un improbabile recupero dei prezzi.",
+     "show": "TRAPPOLA EMOTIVA",
+     "figure": ""
+    },
+    {
+     "say": "Il valore scese da quarantasei a quarantadue mila dollari in un solo mese.",
+     "show": "42.000 $",
+     "figure": "460"
+    },
+    {
+     "say": "La qualità batte sempre il prezzo basso. Segui per l'aggiornamento di domani.",
+     "show": "QUALITà PRIMA",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "L'eredità di Warren Buffet: le 7 REGOLE D'ORO del suo Metodo",
+   "narration": "Venti anni di capitale bloccato in un affare tessile fallimentare. Il colosso industriale perse il nove percento nel dicembre del millenovecentottanta. Molti comprano aziende in declino sperando in un improbabile recupero dei prezzi. Il valore scese da quarantasei a quarantadue mila dollari in un solo mese. La qualità batte sempre il prezzo basso. Segui per l'aggiornamento di domani.",
+   "ticker": "BRK-A",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "La storica lezione sui titoli in declino e il capitale bloccato. Segui per l'aggiornamento di domani.",
+   "hashtags": [
+    "#BerkshireHathaway",
+    "#WarrenBuffett",
+    "#Azioni",
+    "#Borsa",
+    "#Investimenti",
+    "#Trading"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "KO",
+    "start": "2013-05",
+    "end": "2013-09"
+   },
+   "title": "Coca-Cola: sedici anni di prezzo fermo in borsa",
+   "hook": "16 ANNI FERMI",
+   "beats": [
+    {
+     "say": "Sedici anni senza alcun guadagno di prezzo per i massimi azionisti.",
+     "show": "16 ANNI FERMI",
+     "figure": "-12%"
+    },
+    {
+     "say": "Il titolo cedette il dodici percento tra maggio e settembre del duemilatredici.",
+     "show": "CACCIA AL MASSIMO",
+     "figure": "25 $"
+    },
+    {
+     "say": "Un'azienda eccezionale comprata al prezzo sbagliato diventa un pessimo investimento.",
+     "show": "PREZZO ERRATO",
+     "figure": ""
+    },
+    {
+     "say": "La quotazione scese da ventotto a venticinque dollari in cinque mesi esatti.",
+     "show": "DA 28 A 25",
+     "figure": "28"
+    },
+    {
+     "say": "La disciplina sul prezzo è fondamentale. Segui per l'aggiornamento di domani.",
+     "show": "DISCIPLINA PREZZI",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "L'eredità di Warren Buffet: le 7 REGOLE D'ORO del suo Metodo",
+   "narration": "Sedici anni senza alcun guadagno di prezzo per i massimi azionisti. Il titolo cedette il dodici percento tra maggio e settembre del duemilatredici. Un'azienda eccezionale comprata al prezzo sbagliato diventa un pessimo investimento. La quotazione scese da ventotto a venticinque dollari in cinque mesi esatti. La disciplina sul prezzo è fondamentale. Segui per l'aggiornamento di domani.",
+   "ticker": "KO",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Quando pagare troppo un titolo eccellente distrugge i rendimenti. Segui per l'aggiornamento di domani.",
+   "hashtags": [
+    "#CocaCola",
+    "#WarrenBuffett",
+    "#Azioni",
+    "#Borsa",
+    "#Valutazioni",
+    "#Investire"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "^GSPC",
+    "start": "2017-12",
+    "end": "2017-12"
+   },
+   "title": "S&P 500: il fondo passivo batte i gestori",
+   "hook": "SFIDA VINTA",
+   "beats": [
+    {
+     "say": "Il mercato azionario ha stracciato cinque fondi hedge professionali in dieci anni.",
+     "show": "SFIDA VINTA",
+     "figure": "+125%"
+    },
+    {
+     "say": "L'indice principale registrò duemilaseicentonovanta punti nel dicembre del duemiladiciassette.",
+     "show": "INDICE RECORD",
+     "figure": "2.690"
+    },
+    {
+     "say": "Evitare le commissioni di gestione elevate garantisce rendimenti netti superiori nel tempo.",
+     "show": "ZERO COMMISSIONI",
+     "figure": ""
+    },
+    {
+     "say": "Il ribasso si fermò a uno percento in zero mesi con chiusura a duemilaseicentonet.",
+     "show": "2.674 PUNTI",
+     "figure": "-1%"
+    },
+    {
+     "say": "La semplicità batte la complessità. Segui per l'aggiornamento di domani.",
+     "show": "SEMPLICITÀ",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "L'eredità di Warren Buffet: le 7 REGOLE D'ORO del suo Metodo",
+   "narration": "Il mercato azionario ha stracciato cinque fondi hedge professionali in dieci anni. L'indice principale registrò duemilaseicentonovanta punti nel dicembre del duemiladiciassette. Evitare le commissioni di gestione elevate garantisce rendimenti netti superiori nel tempo. Il ribasso si fermò a uno percento in zero mesi con chiusura a duemilaseicentonet. La semplicità batte la complessità. Segui per l'aggiornamento di domani.",
+   "ticker": "^GSPC",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "La celebre scommessa vinta dai fondi passivi contro la gestione attiva. Segui per l'aggiornamento di domani.",
+   "hashtags": [
+    "#SP500",
+    "#IndexFund",
+    "#WarrenBuffett",
+    "#Borsa",
+    "#Investimenti",
+    "#Trading"
+   ]
+  },
+  {
+   "levels": [
+    40.0
+   ],
+   "history": null,
+   "title": "Stellantis: margini lordi sotto la soglia critica",
+   "hook": "MARGINI IN CALO",
+   "beats": [
+    {
+     "say": "I costi di produzione superano i ricavi in diverse fasi industriali.",
+     "show": "MARGINI IN CALO",
+     "figure": "30%"
+    },
+    {
+     "say": "Il settore automotive brucia capitale per mantenere operative le linee produttive.",
+     "show": "CAPITALE INTENSIVE",
+     "figure": "195%"
+    },
+    {
+     "say": "Chi perde la protezione sui prezzi erode tutta la redditività aziendale.",
+     "show": "NESSUN MOAT",
+     "figure": ""
+    },
+    {
+     "say": "La soglia critica del quaranta percento separa i leader dai titoli deboli.",
+     "show": "SOGLIA 40%",
+     "figure": "40%"
+    },
+    {
+     "say": "La pressione sui prezzi non perdona. Segui per l'aggiornamento di domani.",
+     "show": "PREZZI SOTTO PRESSIONE",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "L'eredità di Warren Buffet: le 7 REGOLE D'ORO del suo Metodo",
+   "narration": "I costi di produzione superano i ricavi in diverse fasi industriali. Il settore automotive brucia capitale per mantenere operative le linee produttive. Chi perde la protezione sui prezzi erode tutta la redditività aziendale. La soglia critica del quaranta percento separa i leader dai titoli deboli. La pressione sui prezzi non perdona. Segui per l'aggiornamento di domani.",
+   "ticker": "STLA",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Come la scarsa forza sui prezzi penalizza i titoli industriali. Segui per l'aggiornamento di domani.",
+   "hashtags": [
+    "#Stellantis",
+    "#Automotive",
+    "#Azioni",
+    "#Borsa",
+    "#Investimenti",
+    "#Trading"
+   ]
+  },
+  {
+   "levels": [
+    93.98
+   ],
+   "history": null,
+   "title": "Coca-Cola: rendimento inferiore ai titoli di stato",
+   "hook": "UTILI BASSI",
+   "beats": [
+    {
+     "say": "Il rendimento degli utili scende sotto il tasso dei titoli governativi.",
+     "show": "UTILI BASSI",
+     "figure": "3,2%"
+    },
+    {
+     "say": "I titoli di stato decennali offrono circa il cinque percento garantito.",
+     "show": "STATO AL 5%",
+     "figure": "5,4%"
+    },
+    {
+     "say": "Pagare multipli troppo elevati azzera il vantaggio competitivo dell'azione.",
+     "show": "MULTIPLI ALti",
+     "figure": ""
+    },
+    {
+     "say": "La valutazione punta dritta a novantaquattro dollari come target teorico.",
+     "show": "TARGET 94 $",
+     "figure": "93,98 $"
+    },
+    {
+     "say": "Il prezzo d'acquisto decide tutto. Segui per l'aggiornamento di domani.",
+     "show": "PREZZO CRITICO",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "L'eredità di Warren Buffet: le 7 REGOLE D'ORO del suo Metodo",
+   "narration": "Il rendimento degli utili scende sotto il tasso dei titoli governativi. I titoli di stato decennali offrono circa il cinque percento garantito. Pagare multipli troppo elevati azzera il vantaggio competitivo dell'azione. La valutazione punta dritta a novantaquattro dollari come target teorico. Il prezzo d'acquisto decide tutto. Segui per l'aggiornamento di domani.",
+   "ticker": "KO",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Quando comprare un titolo sicuro rende meno dei bond governativi. Segui per l'aggiornamento di domani.",
+   "hashtags": [
+    "#CocaCola",
+    "#Obbligazioni",
+    "#Azioni",
+    "#Borsa",
+    "#Valutazioni",
+    "#Investire"
+   ]
+  }
+ ],
+ "en": [
+  {
+   "levels": [],
+   "history": {
+    "symbol": "BRK-A",
+    "start": "1960-12",
+    "end": "1980-12"
+   },
+   "title": "Berkshire Hathaway: Twenty Years Trapped in Textiles",
+   "hook": "20 YEARS TRAPPED",
+   "beats": [
+    {
+     "say": "Twenty years of capital trapped in a failing textile business.",
+     "show": "20 YEARS TRAPPED",
+     "figure": "-9%"
+    },
+    {
+     "say": "The industrial firm dropped nine percent in December nineteen eighty.",
+     "show": "TEXTILE CRASH",
+     "figure": "$420"
+    },
+    {
+     "say": "Investors often buy declining companies hoping for an emotional turnaround.",
+     "show": "EMOTIONAL TRAP",
+     "figure": ""
+    },
+    {
+     "say": "Prices fell from forty six to forty two thousand dollars in just one month.",
+     "show": "$42,000",
+     "figure": "460"
+    },
+    {
+     "say": "Quality beats cheap valuations every time. Follow for tomorrow's update.",
+     "show": "QUALITY FIRST",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "L'eredità di Warren Buffet: le 7 REGOLE D'ORO del suo Metodo",
+   "narration": "Twenty years of capital trapped in a failing textile business. The industrial firm dropped nine percent in December nineteen eighty. Investors often buy declining companies hoping for an emotional turnaround. Prices fell from forty six to forty two thousand dollars in just one month. Quality beats cheap valuations every time. Follow for tomorrow's update.",
+   "ticker": "BRK-A",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "The historical lesson on declining businesses and locked capital. Follow for tomorrow's update.",
+   "hashtags": [
+    "#BerkshireHathaway",
+    "#WarrenBuffett",
+    "#Stocks",
+    "#Investing",
+    "#Market",
+    "#Finance"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "KO",
+    "start": "2013-05",
+    "end": "2013-09"
+   },
+   "title": "Coca-Cola: Sixteen Years of Zero Price Growth",
+   "hook": "16 YEARS FLAT",
+   "beats": [
+    {
+     "say": "Sixteen years of zero price appreciation for peak equity buyers.",
+     "show": "16 YEARS FLAT",
+     "figure": "-12%"
+    },
+    {
+     "say": "The stock dropped twelve percent between May and September twenty thirteen.",
+     "show": "PEAK VALUATION",
+     "figure": "$25"
+    },
+    {
+     "say": "A wonderful business at the wrong price makes a mediocre investment.",
+     "show": "WRONG PRICE",
+     "figure": ""
+    },
+    {
+     "say": "Prices fell from twenty eight to twenty five dollars in five months.",
+     "show": "28 TO 25",
+     "figure": "28"
+    },
+    {
+     "say": "Purchase price discipline is everything. Follow for tomorrow's update.",
+     "show": "PRICE DISCIPLINE",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "L'eredità di Warren Buffet: le 7 REGOLE D'ORO del suo Metodo",
+   "narration": "Sixteen years of zero price appreciation for peak equity buyers. The stock dropped twelve percent between May and September twenty thirteen. A wonderful business at the wrong price makes a mediocre investment. Prices fell from twenty eight to twenty five dollars in five months. Purchase price discipline is everything. Follow for tomorrow's update.",
+   "ticker": "KO",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Why buying a great company at inflated multiples destroys returns. Follow for tomorrow's update.",
+   "hashtags": [
+    "#CocaCola",
+    "#WarrenBuffett",
+    "#Stocks",
+    "#Investing",
+    "#Valuation",
+    "#Finance"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "^GSPC",
+    "start": "2017-12",
+    "end": "2017-12"
+   },
+   "title": "S&P 500: Passive Indexing Beats Active Funds",
+   "hook": "BET WON",
+   "beats": [
+    {
+     "say": "The broad stock market crushed five professional hedge funds over a decade.",
+     "show": "BET WON",
+     "figure": "+125%"
+    },
+    {
+     "say": "The major index hit twenty-six ninety points in December twenty seventeen.",
+     "show": "INDEX RECORD",
+     "figure": "2,690"
+    },
+    {
+     "say": "Avoiding heavy management fees secures superior net returns over the long term.",
+     "show": "LOW FEES",
+     "figure": ""
+    },
+    {
+     "say": "The minimal drawdown stayed at one percent with twenty-six seventy-four close.",
+     "show": "2,674 POINTS",
+     "figure": "-1%"
+    },
+    {
+     "say": "Simplicity triumphs over complex strategies. Follow for tomorrow's update.",
+     "show": "SIMPLICITY",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "L'eredità di Warren Buffet: le 7 REGOLE D'ORO del suo Metodo",
+   "narration": "The broad stock market crushed five professional hedge funds over a decade. The major index hit twenty-six ninety points in December twenty seventeen. Avoiding heavy management fees secures superior net returns over the long term. The minimal drawdown stayed at one percent with twenty-six seventy-four close. Simplicity triumphs over complex strategies. Follow for tomorrow's update.",
+   "ticker": "^GSPC",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "The famous hedge fund bet proving passive indexing wins. Follow for tomorrow's update.",
+   "hashtags": [
+    "#SP500",
+    "#IndexFund",
+    "#WarrenBuffett",
+    "#Stocks",
+    "#Investing",
+    "#Finance"
+   ]
+  },
+  {
+   "levels": [
+    40.0
+   ],
+   "history": null,
+   "title": "Stellantis: Gross Margins Below the Critical Level",
+   "hook": "FALLING MARGINS",
+   "beats": [
+    {
+     "say": "Production costs exceed revenues during difficult industrial operating phases.",
+     "show": "FALLING MARGINS",
+     "figure": "30%"
+    },
+    {
+     "say": "The automotive sector burns capital just to keep active manufacturing lines running.",
+     "show": "HIGH CAPEX",
+     "figure": "195%"
+    },
+    {
+     "say": "Firms lacking pricing protection quickly watch their profitability erode away.",
+     "show": "NO MOAT",
+     "figure": ""
+    },
+    {
+     "say": "The forty percent critical threshold separates market leaders from weak stocks.",
+     "show": "40% LEVEL",
+     "figure": "40%"
+    },
+    {
+     "say": "Pricing pressure leaves no room for error. Follow for tomorrow's update.",
+     "show": "PRICE PRESSURE",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "L'eredità di Warren Buffet: le 7 REGOLE D'ORO del suo Metodo",
+   "narration": "Production costs exceed revenues during difficult industrial operating phases. The automotive sector burns capital just to keep active manufacturing lines running. Firms lacking pricing protection quickly watch their profitability erode away. The forty percent critical threshold separates market leaders from weak stocks. Pricing pressure leaves no room for error. Follow for tomorrow's update.",
+   "ticker": "STLA",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Why weak pricing power hurts capital-intensive manufacturing. Follow for tomorrow's update.",
+   "hashtags": [
+    "#Stellantis",
+    "#Automotive",
+    "#Stocks",
+    "#Investing",
+    "#Market",
+    "#Finance"
+   ]
+  },
+  {
+   "levels": [
+    93.98
+   ],
+   "history": null,
+   "title": "Coca-Cola: Earnings Yield Trails Government Bonds",
+   "hook": "LOW YIELD",
+   "beats": [
+    {
+     "say": "The equity earnings yield drops well below risk-free government bonds.",
+     "show": "LOW YIELD",
+     "figure": "3.2%"
+    },
+    {
+     "say": "Ten-year sovereign bonds deliver roughly five and a half percent return.",
+     "show": "BONDS AT 5%",
+     "figure": "5.4%"
+    },
+    {
+     "say": "Paying excessive valuation multiples eliminates any prospective advantage.",
+     "show": "HIGH MULTIPLE",
+     "figure": ""
+    },
+    {
+     "say": "Valuation metrics point directly toward ninety-four dollars as a target level.",
+     "show": "$94 TARGET",
+     "figure": "$93.98"
+    },
+    {
+     "say": "Entry price determines everything. Follow for tomorrow's update.",
+     "show": "ENTRY PRICE",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "L'eredità di Warren Buffet: le 7 REGOLE D'ORO del suo Metodo",
+   "narration": "The equity earnings yield drops well below risk-free government bonds. Ten-year sovereign bonds deliver roughly five and a half percent return. Paying excessive valuation multiples eliminates any prospective advantage. Valuation metrics point directly toward ninety-four dollars as a target level. Entry price determines everything. Follow for tomorrow's update.",
+   "ticker": "KO",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Why buying stable stocks yielding less than bonds makes little sense. Follow for tomorrow's update.",
+   "hashtags": [
+    "#CocaCola",
+    "#Bonds",
+    "#Stocks",
+    "#Investing",
+    "#Valuation",
+    "#Finance"
+   ]
+  }
+ ],
+ "carousels": {
+  "it": {
+   "topic": "Le regole d'oro del metodo Buffett",
+   "caption": "Analizziamo i pilastri della strategia di Warren Buffett, dai margini lordi alla disciplina sui prezzi d'acquisto. Segui per l'aggiornamento di domani.",
+   "sentiment": "neutral",
+   "ticker": null,
+   "slides": [
+    {
+     "title": "Il metodo Buffett svelato in borsa",
+     "body": "Ecco le regole fondamentali per valutare aziende eccezionali senza commettere errori di prezzo.",
+     "say": "Scopriamo come il celebre investitore ha costruito una fortuna miliardaria acquistando imprese eccezionali a prezzi equi e detenendole per decenni."
+    },
+    {
+     "title": "La forza dei margini",
+     "body": "Il margine lordo superiore al quaranta percento dimostra un vantaggio competitivo duraturo nel tempo.",
+     "say": "Analizzando i bilanci aziendali, un margine sopra la soglia critica rivela un vero potere di prezzo, proteggendo la redditività da ogni concorrenza."
+    },
+    {
+     "title": "Trappole a elevata intensità di capitale",
+     "body": "Le aziende manifatturiere richiedono continui reinvestimenti che prosciugano il flusso di cassa libero.",
+     "say": "Al contrario dei beni di consumo, i settori industriali pesanti bruciano gran parte degli utili solo per mantenere gli impianti in funzione."
+    },
+    {
+     "title": "Il confronto con i titoli di stato",
+     "body": "Valutazioni troppo alte riducono il rendimento degli utili sotto il tasso dei bond governativi.",
+     "say": "Quando un titolo eccellente tratta a multipli eccessivi, il rendimento potenziale diventa inferiore a quello privo di rischio offerto dal mercato obbligazionario."
+    },
+    {
+     "title": "La lezione dei mercati passati",
+     "body": "Pagare Coca-Cola cinquanta volte gli utili nel millenovecentonovantotto costò sedici anni di prezzo immobile.",
+     "say": "La storia dimostra che anche la migliore azienda del mondo si trasforma in un pessimo investimento se viene acquistata al prezzo sbagliato."
+    },
+    {
+     "title": "La vittoria della gestione passiva",
+     "body": "Un semplice fondo sull'indice principale ha battuto sistematicamente i gestori hedge più costosi.",
+     "say": "Evitare le alte commissioni di gestione e puntare sulla semplicità rappresenta la scelta migliore per preservare il capitale nel lungo termine."
+    },
+    {
+     "title": "La semplicità vince sempre",
+     "body": "Pazienza e costi ridotti battono qualsiasi strategia di trading complessa.",
+     "say": "Le istruzioni testamentarie confermano che la diversificazione passiva resta imbattibile. Segui per l'aggiornamento di domani."
+    }
+   ],
+   "hashtags": [
+    "#WarrenBuffett",
+    "#Investimenti",
+    "#Azioni",
+    "#Borsa",
+    "#Finanza",
+    "#Trading",
+    "#Economia",
+    "#Mercati"
+   ]
+  },
+  "en": {
+   "topic": "The Golden Rules of Buffett's Method",
+   "caption": "We break down the core pillars of Warren Buffett's long-term investing strategy and valuation metrics. Follow for tomorrow's update.",
+   "sentiment": "neutral",
+   "ticker": null,
+   "slides": [
+    {
+     "title": "Mastering Buffett's Investment Framework",
+     "body": "Here are the core screening rules used to evaluate wonderful businesses without overpaying.",
+     "say": "Let us examine how legendary long-term success was built on purchasing exceptional businesses at fair prices and holding them through market cycles."
+    },
+    {
+     "title": "The Power of Gross Margins",
+     "body": "A gross margin exceeding forty percent signals a durable economic moat and pricing power.",
+     "say": "Reviewing financial statements reveals that true competitive advantages protect profit margins from rising production costs and direct competition."
+    },
+    {
+     "title": "Avoiding Capital Intensive Traps",
+     "body": "Heavy manufacturing companies require constant capital reinvestments that crush free cash flow.",
+     "say": "Unlike asset-light compounding machines, heavy industrial firms demand massive reinvestment just to keep operations running smoothly."
+    },
+    {
+     "title": "Beating Bond Yields Matters",
+     "body": "High equity multiples can push prospective earnings yields below risk-free government bonds.",
+     "say": "When stock prices get too high relative to earnings, holding risk-free sovereign debt becomes a more attractive alternative."
+    },
+    {
+     "title": "The Danger of Inflated Multiples",
+     "body": "Buying Coca-Cola at fifty times earnings in 1998 led to sixteen years of flat prices.",
+     "say": "Historical peaks prove that paying the wrong price for a wonderful business destroys capital gains for over a decade."
+    },
+    {
+     "title": "Passive Indexing Wins Out",
+     "body": "A low-cost broad market index fund consistently outperforms expensive active hedge funds.",
+     "say": "Eliminating management fee drag and embracing simple index exposure delivers superior risk-adjusted performance over time."
+    },
+    {
+     "title": "Simplicity and Long-Term Patience",
+     "body": "Low costs and disciplined holding periods outperform complex trading strategies every time.",
+     "say": "Ultimate estate planning advice prioritizes simplicity and passive compounding above all else. Follow for tomorrow's update."
+    }
+   ],
+   "hashtags": [
+    "#WarrenBuffett",
+    "#Investing",
+    "#Stocks",
+    "#Market",
+    "#Finance",
+    "#Trading",
+    "#Economy",
+    "#Wealth"
+   ]
+  }
+ }
+}

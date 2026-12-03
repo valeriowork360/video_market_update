@@ -1,0 +1,430 @@
+{
+ "it": [
+  {
+   "levels": [],
+   "history": null,
+   "title": "VIX a Picco: Cosa Significa per i Mercati",
+   "hook": "Paura in Crollo",
+   "beats": [
+    {
+     "say": "Un crollo improvviso della paura anticipa spesso una risalita dei prezzi.",
+     "show": "Paura in Crollo",
+     "figure": ""
+    },
+    {
+     "say": "Il VIX ha appena registrato il secondo calo più rapido della storia.",
+     "show": "Secondo Record",
+     "figure": "2°"
+    },
+    {
+     "say": "I picchi di volatilità coincidono storicamente con i minimi del mercato azionario.",
+     "show": "Minimi Storici",
+     "figure": ""
+    },
+    {
+     "say": "Quando l'indice S&P 500 risale, la volatilità tende a contrarsi in modo costante.",
+     "show": "Contrazione VIX",
+     "figure": ""
+    },
+    {
+     "say": "Una vera inversione ribassista richiederebbe nuovi minimi crescenti sopra quota 40.",
+     "show": "Soglia 40",
+     "figure": "40"
+    },
+    {
+     "say": "Riuscirà l'azionario a proseguire senza nuovi scossoni? Segui per l'aggiornamento di domani.",
+     "show": "Prossima Mossa",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "This Is The 2nd Biggest Collapse In History: New Data Reveals The Next Move",
+   "narration": "Un crollo improvviso della paura anticipa spesso una risalita dei prezzi. Il VIX ha appena registrato il secondo calo più rapido della storia. I picchi di volatilità coincidono storicamente con i minimi del mercato azionario. Quando l'indice S&P 500 risale, la volatilità tende a contrarsi in modo costante. Una vera inversione ribassista richiederebbe nuovi minimi crescenti sopra quota 40. Riuscirà l'azionario a proseguire senza nuovi scossoni? Segui per l'aggiornamento di domani.",
+   "ticker": "^VIX",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Il crollo storico della volatilità sul VIX coincide spesso con i minimi dell'azionario. La prosecuzione del trend dipende dalla tenuta sotto quota 40.",
+   "hashtags": [
+    "#VIX",
+    "#SP500",
+    "#BorsaAmericana",
+    "#Volatilità",
+    "#MercatiFinanziari",
+    "#Investimenti"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "S&P 500 a 7.400: Le Probabilità del Rimbalzo",
+   "hook": "Soglia 50%",
+   "beats": [
+    {
+     "say": "Un ritracciamento del cinquanta percento ribalta del tutto le probabilità statistiche.",
+     "show": "Soglia 50%",
+     "figure": "50%"
+    },
+    {
+     "say": "I futures sull'indice S&P 500 sono rimbalzati dal minimo di 7.400 punti.",
+     "show": "Rimbalzo a 7.400",
+     "figure": "7.400"
+    },
+    {
+     "say": "Nel settantacinque percento dei casi simili, il mercato raggiunge nuovi massimi storici.",
+     "show": "Nuovi Massimi",
+     "figure": "75%"
+    },
+    {
+     "say": "Se il recupero tocca il settantacinque percento, il successo sale al novantadue percento.",
+     "show": "Probabilità 92%",
+     "figure": "92%"
+    },
+    {
+     "say": "L'intera ipotesi verrebbe smentita se i volumi fallissero il test a 7.440.",
+     "show": "Resistenza 7.440",
+     "figure": "7.440"
+    },
+    {
+     "say": "Siamo davanti a vero accumulo o a una trappola? Segui per l'aggiornamento di domani.",
+     "show": "Vero Rimbalzo?",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "This Is The 2nd Biggest Collapse In History: New Data Reveals The Next Move",
+   "narration": "Un ritracciamento del cinquanta percento ribalta del tutto le probabilità statistiche. I futures sull'indice S&P 500 sono rimbalzati dal minimo di 7.400 punti. Nel settantacinque percento dei casi simili, il mercato raggiunge nuovi massimi storici. Se il recupero tocca il settantacinque percento, il successo sale al novantadue percento. L'intera ipotesi verrebbe smentita se i volumi fallissero il test a 7.440. Siamo davanti a vero accumulo o a una trappola? Segui per l'aggiornamento di domani.",
+   "ticker": "ES=F",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Il recupero di metà della correzione orienta la statistica verso nuovi massimi storici. I volumi sopra quota 7.440 decideranno la tendenza.",
+   "hashtags": [
+    "#SP500",
+    "#Futures",
+    "#AnalisiTecnica",
+    "#BorsaAmericana",
+    "#TradingOnline",
+    "#Mercati"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "SI=F",
+    "start": "2011-04",
+    "end": "2015-12"
+   },
+   "title": "Argento a -40%: La Trappola dei Rimbalzi Falsi",
+   "hook": "Trappola Ipervenduto",
+   "beats": [
+    {
+     "say": "Trovarsi in profondo ipervenduto non garantisce una ripartenza immediata.",
+     "show": "Trappola Ipervenduto",
+     "figure": ""
+    },
+    {
+     "say": "Il prezzo dell'argento dista il quaranta percento dalla media a 200 giorni.",
+     "show": "Distanza 40%",
+     "figure": "-40%"
+    },
+    {
+     "say": "Tra aprile 2011 e dicembre 2015, l'argento crollò del settantadue percento.",
+     "show": "Crollo 2011",
+     "figure": "-72%"
+    },
+    {
+     "say": "Le quotazioni scesero da 49 a 14 dollari nell'arco di cinquantasei mesi.",
+     "show": "Da 49 a 14",
+     "figure": "56 mesi"
+    },
+    {
+     "say": "In quel ciclo, i rimbalzi tecnici fallirono ripetutamente per diciotto mesi consecutivi.",
+     "show": "Falsi Rimbalzi",
+     "figure": "18 mesi"
+    },
+    {
+     "say": "L'argento troverà vera forza o ripeterà la storia? Segui per l'aggiornamento di domani.",
+     "show": "Vero Fondo?",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "This Is The 2nd Biggest Collapse In History: New Data Reveals The Next Move",
+   "narration": "Trovarsi in profondo ipervenduto non garantisce una ripartenza immediata. Il prezzo dell'argento dista il quaranta percento dalla media a 200 giorni. Tra aprile 2011 e dicembre 2015, l'argento crollò del settantadue percento. Le quotazioni scesero da 49 a 14 dollari nell'arco di cinquantasei mesi. In quel ciclo, i rimbalzi tecnici fallirono ripetutamente per diciotto mesi consecutivi. L'argento troverà vera forza o ripeterà la storia? Segui per l'aggiornamento di domani.",
+   "ticker": "SI=F",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Una forte distanza dalla media mobile non assicura una ripresa rapida. La storia dell'argento mostra correzioni prolungate per oltre un anno.",
+   "hashtags": [
+    "#Argento",
+    "#MateriePrime",
+    "#MetalliPreziosi",
+    "#CicliEconomici",
+    "#AnalisiTecnica",
+    "#Investimenti"
+   ]
+  }
+ ],
+ "en": [
+  {
+   "levels": [],
+   "history": null,
+   "title": "VIX Plunges: What It Means for Stocks",
+   "hook": "Fear Collapses",
+   "beats": [
+    {
+     "say": "A sudden collapse in fear often marks the start of a rally.",
+     "show": "Fear Collapses",
+     "figure": ""
+    },
+    {
+     "say": "The VIX just printed its second largest drop in history.",
+     "show": "Second Largest",
+     "figure": "2nd"
+    },
+    {
+     "say": "Spikes in market volatility align precisely with historical equity bottoms.",
+     "show": "Market Bottoms",
+     "figure": ""
+    },
+    {
+     "say": "When the S&P 500 moves higher, volatility contracts systematically.",
+     "show": "Volatility Falls",
+     "figure": ""
+    },
+    {
+     "say": "Downtrends only return when the index starts printing higher lows above 40.",
+     "show": "Above 40",
+     "figure": "40"
+    },
+    {
+     "say": "Can this momentum hold without a fresh spike in fear? Follow for tomorrow's update.",
+     "show": "Next Move",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "This Is The 2nd Biggest Collapse In History: New Data Reveals The Next Move",
+   "narration": "A sudden collapse in fear often marks the start of a rally. The VIX just printed its second largest drop in history. Spikes in market volatility align precisely with historical equity bottoms. When the S&P 500 moves higher, volatility contracts systematically. Downtrends only return when the index starts printing higher lows above 40. Can this momentum hold without a fresh spike in fear? Follow for tomorrow's update.",
+   "ticker": "^VIX",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "The historic collapse in the VIX aligns with previous major market bottoms. Sustained gains require volatility to stay suppressed below 40.",
+   "hashtags": [
+    "#VIX",
+    "#SP500",
+    "#StockMarket",
+    "#Volatility",
+    "#TradingData",
+    "#MarketAnalysis"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "S&P 500 at 7,400: Historical Rebound Odds",
+   "hook": "Fifty Percent",
+   "beats": [
+    {
+     "say": "A fifty percent retracement changes the statistical odds completely.",
+     "show": "Fifty Percent",
+     "figure": "50%"
+    },
+    {
+     "say": "The S&P 500 futures bounced firmly from the 7,400 level.",
+     "show": "Bounces at 7,400",
+     "figure": "7,400"
+    },
+    {
+     "say": "Historically, three out of four markets reaching this level touch record highs.",
+     "show": "Record Highs",
+     "figure": "75%"
+    },
+    {
+     "say": "If the index recovers seventy-five percent of its drop, success climbs to ninety-two percent.",
+     "show": "High Odds",
+     "figure": "92%"
+    },
+    {
+     "say": "The entire thesis fails if trading volume dries up below 7,440.",
+     "show": "Volume Test",
+     "figure": "7,440"
+    },
+    {
+     "say": "Is this genuine accumulation or just a dead-cat bounce? Follow for tomorrow's update.",
+     "show": "Real Buying?",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "This Is The 2nd Biggest Collapse In History: New Data Reveals The Next Move",
+   "narration": "A fifty percent retracement changes the statistical odds completely. The S&P 500 futures bounced firmly from the 7,400 level. Historically, three out of four markets reaching this level touch record highs. If the index recovers seventy-five percent of its drop, success climbs to ninety-two percent. The entire thesis fails if trading volume dries up below 7,440. Is this genuine accumulation or just a dead-cat bounce? Follow for tomorrow's update.",
+   "ticker": "ES=F",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Recovering half of a market drop shifts historical probabilities toward fresh record highs. Volume around 7,440 remains the deciding test.",
+   "hashtags": [
+    "#SP500",
+    "#Futures",
+    "#MarketData",
+    "#TechnicalAnalysis",
+    "#WallStreet",
+    "#StockMarket"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "SI=F",
+    "start": "2011-04",
+    "end": "2015-12"
+   },
+   "title": "Silver Drops 40%: The Trap of Oversold Bounces",
+   "hook": "Oversold Trap",
+   "beats": [
+    {
+     "say": "Being deeply oversold does not guarantee an immediate turnaround.",
+     "show": "Oversold Trap",
+     "figure": ""
+    },
+    {
+     "say": "Silver sits forty percent away from its 200-day moving average.",
+     "show": "40% Below",
+     "figure": "-40%"
+    },
+    {
+     "say": "Between April 2011 and December 2015, silver plunged seventy-two percent.",
+     "show": "Historical Crash",
+     "figure": "-72%"
+    },
+    {
+     "say": "The price fell from 49 dollars to 14 over fifty-six gruelling months.",
+     "show": "49 to 14",
+     "figure": "56 months"
+    },
+    {
+     "say": "During that cycle, weak relief bounces failed repeatedly for eighteen straight months.",
+     "show": "Failed Rallies",
+     "figure": "18 months"
+    },
+    {
+     "say": "Can silver break this historical cycle without real strength? Follow for tomorrow's update.",
+     "show": "Key Test",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "This Is The 2nd Biggest Collapse In History: New Data Reveals The Next Move",
+   "narration": "Being deeply oversold does not guarantee an immediate turnaround. Silver sits forty percent away from its 200-day moving average. Between April 2011 and December 2015, silver plunged seventy-two percent. The price fell from 49 dollars to 14 over fifty-six gruelling months. During that cycle, weak relief bounces failed repeatedly for eighteen straight months. Can silver break this historical cycle without real strength? Follow for tomorrow's update.",
+   "ticker": "SI=F",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Severely oversold conditions can persist for well over a year. Historical commodity cycles warn against chasing early relief bounces.",
+   "hashtags": [
+    "#Silver",
+    "#Commodities",
+    "#PreciousMetals",
+    "#InvestingHistory",
+    "#MarketCycles",
+    "#MacroData"
+   ]
+  }
+ ],
+ "carousels": {
+  "it": {
+   "topic": "S&P 500 e Scenari Macro",
+   "caption": "Oltre le notizie allarmistiche, i livelli tecnici e la volatilità offrono indicazioni precise. Segui per l'aggiornamento di domani.",
+   "sentiment": "neutral",
+   "ticker": "^GSPC",
+   "slides": [
+    {
+     "title": "S&P 500 a 7.400: Cosa Cambia",
+     "body": "Dati storici sui ritracciamenti e crollo della volatilità indicano le reali probabilità del mercato.",
+     "say": "Una correzione netta ha testato quota 7.400 punti, ma la statistica storica racconta una realtà diversa dai titoli dei giornali."
+    },
+    {
+     "title": "La Soglia del 50%",
+     "body": "Nel settantacinque percento dei casi storici, recuperare metà del calo porta a nuovi massimi assoluti.",
+     "say": "Quando l'indice recupera la metà del ribasso precedente, le probabilità di rivedere nuovi massimi storici salgono al settantacinque percento."
+    },
+    {
+     "title": "Crollo Storico del VIX",
+     "body": "La volatilità ha segnato il secondo calo più rapido di sempre, replicando la dinamica dei minimi passati.",
+     "say": "Contemporaneamente, la volatilità ha vissuto il secondo crollo più forte della sua storia, replicando il comportamento tipico dei minimi di mercato."
+    },
+    {
+     "title": "Rendimenti Sopra il 5%",
+     "body": "I tassi obbligazionari oltre il 5% limitano l'appetito per il rischio azionario senza sconti valutativi.",
+     "say": "Resta però l'ostacolo dei rendimenti obbligazionari sopra il cinque percento, che impone prudenza sui multipli delle azioni."
+    },
+    {
+     "title": "Ipervenduto sulle Materie Prime",
+     "body": "Un distacco del 40% dalla media a 200 giorni può richiedere molti mesi prima di un'inversione stabile.",
+     "say": "Dinamiche simili si vedono sulle materie prime, dove un forte ipervenduto richiede spesso lunghe fasi laterali prima di invertire rotta."
+    },
+    {
+     "title": "Statistica Contro Emozioni",
+     "body": "I volumi e i livelli tecnici contano più del clima emotivo di breve periodo. Segui per l'aggiornamento di domani.",
+     "say": "Le probabilità storiche favoriscono la tenuta dei corsi, ma saranno i volumi a confermare la rottura. Segui per l'aggiornamento di domani."
+    }
+   ],
+   "hashtags": [
+    "#SP500",
+    "#MacroEconomia",
+    "#VIX",
+    "#BorsaAmericana",
+    "#StrategieDiTrading",
+    "#Rendimenti",
+    "#CicliDiMercato",
+    "#Investimenti"
+   ]
+  },
+  "en": {
+   "topic": "S&P 500 and Macro Probabilities",
+   "caption": "Behind the headline noise, historical retracement levels and volatility provide clear guideposts. Follow for tomorrow's update.",
+   "sentiment": "neutral",
+   "ticker": "^GSPC",
+   "slides": [
+    {
+     "title": "S&P 500 at 7,400: What Now",
+     "body": "Historical retracement data and volatility shifts reveal the real probabilities behind this market move.",
+     "say": "A sharp correction tested 7,400 points, but historical probabilities reveal a very different story from market headlines."
+    },
+    {
+     "title": "The 50% Threshold",
+     "body": "Markets recovering half their recent decline reach all-time highs in three out of four historical cases.",
+     "say": "Historically, when the index retraces half of its decline, the odds of seeing fresh all-time highs reach seventy-five percent."
+    },
+    {
+     "title": "Record Volatility Collapse",
+     "body": "The volatility index recorded its second largest drop in history, aligning with past equity market bottoms.",
+     "say": "At the same time, volatility experienced its second largest collapse on record, confirming classic bottoming behavior across equity markets."
+    },
+    {
+     "title": "The 5% Yield Headwind",
+     "body": "Government bond yields remaining above 5% reduce the premium investors demand to hold equities.",
+     "say": "However, government bond yields remaining above five percent force investors to demand higher returns before taking on equity risk."
+    },
+    {
+     "title": "Commodity Oversold Risk",
+     "body": "Assets trading 40% below their 200-day average often spend months consolidating rather than reversing.",
+     "say": "Similar divergence appears in commodities, where extreme oversold conditions rarely translate into immediate upward reversals without extended consolidation."
+    },
+    {
+     "title": "Data Over Narratives",
+     "body": "Volume and technical levels determine trend continuation, not headline sentiment. Follow for tomorrow's update.",
+     "say": "Statistical probabilities favor market resilience, but sustained volume remains essential to confirm the trend. Follow for tomorrow's update."
+    }
+   ],
+   "hashtags": [
+    "#SP500",
+    "#MacroEconomics",
+    "#VIX",
+    "#StockMarket",
+    "#InvestingStrategy",
+    "#BondYields",
+    "#MarketCycles",
+    "#TradingProbabilities"
+   ]
+  }
+ }
+}

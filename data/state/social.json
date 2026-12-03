@@ -973,5 +973,45 @@
   "tries": 1,
   "title": "Millions will be Made!",
   "done": true
+ },
+ "6Dza4FZDv0A": {
+  "sent": [
+   "it:h",
+   "it:c",
+   "it:cv"
+  ],
+  "tries": 1,
+  "title": "Affitto o mutuo: chi affitta e investe ha 190.000 € in meno dopo 20 anni",
+  "done": true
+ },
+ "fanj6AutdD8": {
+  "sent": [
+   "it:h",
+   "it:c",
+   "it:cv",
+   "en:h",
+   "en:c",
+   "en:cv"
+  ],
+  "tries": 1,
+  "title": "L'eredità di Warren Buffet: le 7 REGOLE D'ORO del suo Metodo",
+  "done": true
+ },
+ "kraQeXqfWfM": {
+  "sent": [
+   "it:s1",
+   "it:s2",
+   "it:s3",
+   "it:c",
+   "it:cv",
+   "en:s1",
+   "en:s2",
+   "en:s3",
+   "en:c",
+   "en:cv"
+  ],
+  "tries": 1,
+  "title": "This Is The 2nd Biggest Collapse In History: New Data Reveals The Next Move",
+  "done": true
  }
 }
