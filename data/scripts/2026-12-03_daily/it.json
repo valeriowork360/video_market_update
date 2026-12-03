@@ -1,0 +1,156 @@
+{
+ "title": "Wall Street tra inchiesta Nvidia, crollo VIX e lezioni di Buffett",
+ "description": "Panoramica sui mercati finanziari al 3 dicembre 2026.\nAnalisi della rotazione azionaria su Wall Street, l'audizione di Nvidia al Senato e il crollo dell'indice VIX.\nConfronto tra affitto e mutuo in Italia e le regole di investimento di Warren Buffett.\nFonti e analisi a cura di Marco Casario, Marco Casario EXTRA e Jason Pizzino.",
+ "tags": [
+  "Nvidia",
+  "Wall Street",
+  "S&P 500",
+  "Nasdaq",
+  "VIX",
+  "Bitcoin",
+  "Warren Buffett",
+  "Mercati finanziari",
+  "Fed",
+  "Borsa"
+ ],
+ "thumbnail_text": "Nvidia sotto accusa!",
+ "mood": "neutral",
+ "segments": [
+  {
+   "id": "s1",
+   "kind": "hook",
+   "heading": "Tensioni su Nvidia e Wall Street",
+   "narration": "Nvidia si trova al centro di un'audizione al Senato americano per presunte triangolazioni di chip verso la Cina. Nel frattempo Wall Street mostra una spaccatura netta: i titoli tecnologici cedono terreno, mentre il settore industriale corre. Sullo sfondo, Bitcoin scende sotto 59.000 dollari.",
+   "bullets": [
+    "Nvidia: audizione al Senato USA",
+    "Wall Street: rotazione settoriale",
+    "Bitcoin: pressione sotto 59.000$"
+   ],
+   "ticker": "NVDA",
+   "sentiment": "bearish",
+   "sources": [
+    "CoinDesk",
+    "CNBC",
+    "Yahoo Finance"
+   ]
+  },
+  {
+   "id": "s2",
+   "kind": "market",
+   "heading": "I numeri della seduta",
+   "narration": "La seduta evidenzia una chiara rotazione settoriale. L'indice Dow Jones sale dello 0,6% raggiungendo 51.257 punti, sostenuto dai titoli difensivi e dalla salute. Al contrario, il Nasdaq Composite cede lo 0,5% a quota 24.689 punti, appesantito dai cali nel comparto software e dei semiconduttori. L'indice S&P 500 chiude sostanzialmente piatto a 7.401 punti con una variazione dello 0,04%. In Europa il FTSE MIB guadagna l'1,0% a 50.428 punti, mentre l'Euro Stoxx 50 sale dell'1,2% a 6.211 punti. L'indice della volatilità VIX scende a 18 punti, segnando un forte calo. Sul fronte azionario statunitense pesano i risultati deludenti delle trimestrali tecnologiche.",
+   "bullets": [
+    "Dow Jones: +0,6% a 51.257 punti",
+    "Nasdaq: -0,5% a 24.689 punti",
+    "S&P 500: stabile a 7.401 punti",
+    "VIX: calo a 18 punti"
+   ],
+   "ticker": "^GSPC",
+   "sentiment": "neutral",
+   "sources": [
+    "Yahoo Finance"
+   ]
+  },
+  {
+   "id": "s3",
+   "kind": "topic",
+   "heading": "Inchiesta Nvidia e settore tech",
+   "narration": "Il settore tecnologico affronta nuove pressioni geopolitiche e societarie. Il presidente esecutivo di Nvidia partecipa a un'audizione pubblica al Senato degli Stati Uniti in merito alle accuse di elusione dei controlli sull'esportazione di chip verso la Cina. Le indiscrezioni non confermate indicano incongruenze nelle dichiarazioni aziendali legate alla distribuzione dei semiconduttori avanzati. Le incertezze normative sul commercio di intelligenza artificiale pesano sull'intero comparto dei chip. Contestualmente, la stagione delle trimestrali mostra segnali contrastanti. Salesforce subisce un forte calo a causa di previsioni di ricavi deludenti per il prossimo trimestre, alimentando i timori sugli investimenti in intelligenza artificiale. Al contrario, Snowflake registra un balzo delle vendite grazie all'espansione dei servizi cloud, confermando la forte divergenza nelle valutazioni aziendali.",
+   "bullets": [
+    "Nvidia: audizione sugli export chip",
+    "Salesforce: stime future deludenti",
+    "Snowflake: ricavi cloud in crescita"
+   ],
+   "ticker": "NVDA",
+   "sentiment": "bearish",
+   "sources": [
+    "CoinDesk",
+    "CNBC",
+    "MarketWatch",
+    "Yahoo Finance"
+   ]
+  },
+  {
+   "id": "s4",
+   "kind": "topic",
+   "heading": "Volatilità in calo e supporto S&P",
+   "narration": "L'indice S&P 500 ritrova quota 7.400 punti, recuperando esattamente il livello di ritracciamento del 50% dopo la recente correzione. Dal punto di vista storico, il ritorno a questo livello tecnico aumenta le probabilità di ritornare verso i massimi nei mesi successivi. Parallelamente, l'indice di volatilità VIX registra uno dei crolli più rapidi della sua storia, scendendo a 18 punti. Una compressione così drastica della volatilità anticipa spesso una fase di consolidamento o di prosecuzione del trend rialzista. Le stime sulle decisioni della Federal Reserve indicano una probabilità del 91% per un taglio dei tassi di interesse di 25 punti base nella riunione di dicembre. Nel mercato delle criptovalute, Bitcoin scambia a 58.568 dollari con una contrazione dell'1,8%, testando la tenuta dei supporti principali.",
+   "bullets": [
+    "S&P 500: test a 7.400 punti",
+    "VIX a 18: forte crollo volatilità",
+    "Fed: 91% probabilità taglio tassi",
+    "Bitcoin: a quota 58.568 dollari"
+   ],
+   "ticker": "^GSPC",
+   "sentiment": "bullish",
+   "sources": [
+    "Jason Pizzino"
+   ]
+  },
+  {
+   "id": "s5",
+   "kind": "topic",
+   "heading": "L'eredità di Warren Buffett",
+   "narration": "L'analisi dei metodi di investimento di Warren Buffett offre indicazioni chiare sulla gestione del capitale nei periodi di incertezza. Nel corso di sessant'anni, Berkshire Hathaway ha incrementato il proprio valore contabile del 19,7% all'anno, puntando su aziende eccellenti acquistate a prezzi congrui. Il criterio fondamentale risiede nell'analisi dei bilanci e dei margini operativi. Attualmente Coca-Cola presenta un margine lordo del 61,6%, ma scambia a 31 volte gli utili con un rendimento atteso di circa 3,2%. Con i titoli di Stato americani a 10 anni che offrono un rendimento del 5,1%, le valutazioni di alcune grandi aziende risultano poco competitive rispetto al reddito fisso esente da rischio. La disciplina nel lungo termine e il controllo dei costi restano i pilastri per evitare correzioni di portafoglio.",
+   "bullets": [
+    "Berkshire: +19,7% annuo in 60 anni",
+    "Coca-Cola: margine lordo al 61,6%",
+    "US 10Y: rendimento al 5,1%"
+   ],
+   "ticker": "KO",
+   "sentiment": "neutral",
+   "sources": [
+    "Marco Casario EXTRA"
+   ]
+  },
+  {
+   "id": "s6",
+   "kind": "topic",
+   "heading": "Affitto o mutuo in Italia",
+   "narration": "Nel contesto immobiliare e finanziario italiano, l'acquisto della prima casa si dimostra matematicamente più vantaggioso rispetto all'affitto combinato con l'investimento finanziario. A Milano occorrono circa 89.000 euro di costi iniziali tra anticipo, imposte e spese notarili per un appartamento di 60 metri quadri. Tuttavia, la rata del mutuo agisce come una forma di risparmio forzato che accresce il patrimonio netto complessivo. Le simulazioni su un orizzonte temporale di venti anni indicano che l'acquirente accumula un patrimonio netto di 514.358 euro, rispetto ai 303.300 euro di chi affitta e investe la differenza. Il vantaggio finale supera i 200.000 euro. L'affitto resta conveniente solo per soggiorni di breve durata o in presenza di mercati immobiliari privi di rivalutazione.",
+   "bullets": [
+    "Milano: 89.000 euro costi iniziali",
+    "Patrimonio acquirente: 514.358 euro",
+    "Vantaggio acquisto: oltre 200.000 euro"
+   ],
+   "ticker": null,
+   "sentiment": "bullish",
+   "sources": [
+    "Marco Casario"
+   ]
+  },
+  {
+   "id": "s7",
+   "kind": "ahead",
+   "heading": "I prossimi appuntamenti",
+   "narration": "I mercati guardano ai dati macroeconomici in uscita nelle prossime giornate. Giovedì 3 dicembre alle ore 10:00 ora italiana è previsto l'intervento della presidente della BCE Lagarde. Alle ore 16:00 ora italiana usciranno i dati sull'indice ISM dei servizi negli Stati Uniti, con attese a 54,6 punti. Venerdì 4 dicembre alle ore 14:30 ora italiana verranno pubblicati i dati sul lavoro americano: le buste paga non agricole con stime a 92.000 nuovi posti e il tasso di disoccupazione atteso al 4,1%.",
+   "bullets": [
+    "Giovedì 10:00: discorso Lagarde",
+    "Giovedì 16:00: ISM Servizi USA",
+    "Venerdì 14:30: dati occupazione USA"
+   ],
+   "ticker": null,
+   "sentiment": "neutral",
+   "sources": [
+    "Forex Factory"
+   ]
+  },
+  {
+   "id": "s8",
+   "kind": "outro",
+   "heading": "Segui gli aggiornamenti",
+   "narration": "Questo video ha scopo puramente informativo e non costituisce alcuna forma di consulenza finanziaria. Segui per l'aggiornamento di domani per rimanere sempre informato.",
+   "bullets": [
+    "Nessun consiglio finanziario",
+    "Segui per l'aggiornamento di domani"
+   ],
+   "ticker": null,
+   "sentiment": "neutral",
+   "sources": []
+  }
+ ],
+ "words": 727,
+ "model": "gemini-3.5-flash",
+ "n_notes": 3,
+ "n_news": 201
+}

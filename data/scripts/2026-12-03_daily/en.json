@@ -1,0 +1,169 @@
+{
+ "title": "S&P 500 Tests 7,400 Retracement as Nvidia Faces Senate Panel",
+ "description": "The S&P 500 hits a crucial 50% technical level while VIX experiences a historic drop.\nNvidia leadership testifies before Congress over AI export controls amid mixed earnings.\nBond yields pressure equity valuations as investors await Friday's jobs report.\nSources and analysis inspired by Marco Casario EXTRA and Jason Pizzino.",
+ "tags": [
+  "S&P 500",
+  "Nasdaq",
+  "Nvidia",
+  "Stock Market",
+  "Bitcoin",
+  "Federal Reserve",
+  "VIX",
+  "Inflation",
+  "Treasury Yields",
+  "Salesforce"
+ ],
+ "thumbnail_text": "S&P 500 7,400 REBOUND",
+ "mood": "neutral",
+ "segments": [
+  {
+   "id": "s1",
+   "kind": "hook",
+   "heading": "Nvidia Scrutiny and Market Bounce",
+   "narration": "Nvidia faces intense Congressional scrutiny today over AI chip exports, creating fresh volatility across technology stocks. At the same time, the S&P 500 completes a key technical bounce while equity valuations face pressure from rising bond yields.",
+   "bullets": [
+    "Jensen Huang testifies before Senate",
+    "S&P 500 tests 7,400 retracement",
+    "Treasury yields push past 5.08%"
+   ],
+   "ticker": "^GSPC",
+   "sentiment": "neutral",
+   "sources": [
+    "CNBC",
+    "Yahoo Finance"
+   ]
+  },
+  {
+   "id": "s2",
+   "kind": "market",
+   "heading": "Wall Street Diverges Under Tech Drag",
+   "narration": "Wall Street closed mixed as technology selling offset gains in blue-chip equities. The S&P 500 edged lower by 0.04% to 7,401, while the Nasdaq Composite dropped 0.45% to 24,689. Conversely, the Dow Jones Industrial Average rose 0.63% to 51,257, recording its seventh consecutive session of gains. European markets rallied, with the FTSE MIB surging 0.99% to 50,428. Volatility experienced another decline as the VIX fell 4.6% to 18.38, extending its weekly drop to 35%. Meanwhile, the US 10-year Treasury yield rose to 5.08%, while crude oil stabilized at 87 dollars per barrel.",
+   "bullets": [
+    "S&P 500 flat at 7,401",
+    "Dow Jones up 0.6% in 7-day win",
+    "VIX volatility plunges to 18.38",
+    "US 10Y yield ticks up to 5.08%"
+   ],
+   "ticker": "^GSPC",
+   "sentiment": "neutral",
+   "sources": [
+    "Yahoo Finance"
+   ]
+  },
+  {
+   "id": "s3",
+   "kind": "topic",
+   "heading": "S&P 500 Tests Key Retracement",
+   "narration": "The S&P 500 has completed a 50% technical retracement to 7,400 following its recent correction. Reaching this key midpoint level historically shifts statistical probabilities in favor of new highs over a one to six month period in three out of four past occurrences. This rebound coincides with the second largest volatility collapse in market history, as the VIX dropped from above 40 back down to 18. Rapid volatility contractions during equity recoveries typically signal continued upside momentum, provided volatility does not print higher lows. Additionally, retail sentiment remains heavily negative, with bearish sentiment at 45%. High bearishness alongside a 91% market probability of a December Fed rate cut indicates that potential upside outweighs downside risk.",
+   "bullets": [
+    "S&P 500 reclaims 50% retracement level",
+    "VIX sees second largest crash in history",
+    "Fed rate cut probability reaches 91%"
+   ],
+   "ticker": "^GSPC",
+   "sentiment": "bullish",
+   "sources": [
+    "Jason Pizzino"
+   ]
+  },
+  {
+   "id": "s4",
+   "kind": "topic",
+   "heading": "Nvidia Under Senate Scrutiny",
+   "narration": "Government scrutiny on high-performance technology reaches a key milestone today as Nvidia chief executive Jensen Huang testifies before a Senate panel regarding potential chip diversions to China. Congressional leaders are raising questions over export controls and corporate accounting practices. Furthermore, Commerce Secretary Howard Lutnick is scheduled for a Senate hearing on December 17. This regulatory pressure is expanding splits across enterprise tech earnings. Salesforce tumbled 10% after issuing a soft fourth-quarter revenue outlook despite beating third-quarter profit estimates. Conversely, Snowflake surged 10% following accelerated product revenue growth and expanding cloud infrastructure deals. The software sector shows that execution and clear revenue catalysts are separating gainers from underperformers amid broader market caution.",
+   "bullets": [
+    "Jensen Huang faces Senate hearing",
+    "Salesforce drops 10% on soft outlook",
+    "Snowflake surges 10% on AI revenue growth"
+   ],
+   "ticker": "NVDA",
+   "sentiment": "bearish",
+   "sources": [
+    "CNBC",
+    "CoinDesk",
+    "MarketWatch"
+   ]
+  },
+  {
+   "id": "s5",
+   "kind": "topic",
+   "heading": "Valuation Risks and Capital Yields",
+   "narration": "Rising fixed-income yields continue to challenge long-term stock valuations across major benchmarks. With the 10-year Treasury yield standing at 5.08%, risk-free government bonds currently offer higher returns than the earnings yields of several market leaders. Premium consumer equities trading near 31 times earnings yield approximately 3.2%, creating an unfavorable yield gap relative to Treasuries. Historical cycles demonstrate that paying excessive valuation multiples can lead to prolonged periods of flat stock performance, even for companies with strong gross margins above 60%. Long-term capital discipline requires focusing on exceptional businesses purchased at fair prices rather than pursuing overextended momentum. For broad equity allocation, low-cost S&P 500 index strategies continue to outpace active management across long time horizons.",
+   "bullets": [
+    "10Y Treasury yield beats stock earnings yield",
+    "High PE multiples create prospective drag",
+    "Low-cost indexing beats active funds"
+   ],
+   "ticker": "^TNX",
+   "sentiment": "neutral",
+   "sources": [
+    "Marco Casario EXTRA"
+   ]
+  },
+  {
+   "id": "s6",
+   "kind": "topic",
+   "heading": "Bitcoin Battles Key Support",
+   "narration": "Cryptocurrency markets are facing persistent resistance near key technical boundaries. Bitcoin dropped 1.8% to $58,568, while Ethereum fell 1.2% to $1,642. Bitcoin continues to consolidate after failing to reclaim short-term resistance levels. Liquidation heatmaps indicate significant order clusters remaining below current prices. Below 58,000 dollars, the immediate technical support rests near 54,000 dollars. Conversely, holding above 58,000 dollars leaves room for a potential relief bounce toward the 63,000 to 68,000 dollar range. Futures open interest suggests leverage remains elevated, making sharp volatility spikes likely upon any sudden shift in broader macroeconomic sentiment ahead of upcoming central bank decisions.",
+   "bullets": [
+    "Bitcoin consolidates near $58,568",
+    "Support sits at $54,000 level",
+    "Resistance target ranges $63,000 to $68,000"
+   ],
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [
+    "Jason Pizzino"
+   ]
+  },
+  {
+   "id": "s7",
+   "kind": "ahead",
+   "heading": "Key Economic Data Releases Ahead",
+   "narration": "Looking ahead, economic data will drive market momentum over the coming sessions. Today, December 3, European Central Bank President Christine Lagarde speaks at 4:00 AM Eastern Time. The United States ISM Services PMI follows at 10:00 AM Eastern Time, expected at 54.6. On Friday, December 4, the November jobs report drops at 8:30 AM Eastern Time, with Non-Farm Payrolls forecast at 92,000 and the Unemployment Rate expected at 4.1%. Preliminary Michigan Consumer Sentiment releases at 10:00 AM Eastern Time. Further ahead, the Federal Reserve rate decision takes place on December 9, followed by the Senate Commerce hearing on December 17.",
+   "bullets": [
+    "Thu 10:00 AM ET: ISM Services PMI",
+    "Fri 08:30 AM ET: US Non-Farm Payrolls",
+    "Dec 9: Fed Rate Decision"
+   ],
+   "ticker": null,
+   "sentiment": "neutral",
+   "sources": [
+    "Forex Factory"
+   ]
+  },
+  {
+   "id": "s8",
+   "kind": "curious",
+   "heading": "FTC Blocks $5.5B Uniform Merger",
+   "narration": "In regulatory developments, antitrust authorities have filed a lawsuit to block Cintas' proposed 5.5 billion dollar acquisition of rival UniFirst. Regulators claim the deal would eliminate direct competition in the uniform supply market and lead to higher prices for commercial customers, marking another major challenge to corporate consolidation.",
+   "bullets": [
+    "FTC sues to block Cintas acquisition",
+    "Deal valued at $5.5 billion",
+    "Antitrust scrutiny targets consolidation"
+   ],
+   "ticker": null,
+   "sentiment": "bearish",
+   "sources": [
+    "Investing.com"
+   ]
+  },
+  {
+   "id": "s9",
+   "kind": "outro",
+   "heading": "Daily Briefing Summary",
+   "narration": "This video is for informational purposes only and does not constitute financial advice. Follow for tomorrow's update to stay fully informed on market developments.",
+   "bullets": [
+    "Not financial advice",
+    "Follow for tomorrow's briefing"
+   ],
+   "ticker": null,
+   "sentiment": "neutral",
+   "sources": []
+  }
+ ],
+ "words": 740,
+ "model": "gemini-3.6-flash",
+ "n_notes": 2,
+ "n_news": 153
+}
