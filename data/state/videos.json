@@ -684,7 +684,7 @@
   "done_at": "2026-12-01T04:32:55.319167+00:00"
  },
  "BvZ7mRrLdN4": {
-  "status": "pending",
+  "status": "expired",
   "attempts": 0,
   "channel": "Jeremy Lefebvre Clips",
   "title": "BULLISH or BEARISH? Don't Trust This Market!",
@@ -745,5 +745,14 @@
   "first_seen": "2026-12-03T04:33:43.845696+00:00",
   "tries": 1,
   "done_at": "2026-12-03T04:34:27.147771+00:00"
+ },
+ "W-EeCjrJ3qM": {
+  "status": "done",
+  "attempts": 0,
+  "channel": "Marco Casario EXTRA",
+  "title": "Come Ribilancio il mio Portafoglio Rotazionale (con l'AI di @quantaste )",
+  "first_seen": "2026-12-03T11:55:58.054282+00:00",
+  "tries": 1,
+  "done_at": "2026-12-03T11:56:46.598623+00:00"
  }
 }

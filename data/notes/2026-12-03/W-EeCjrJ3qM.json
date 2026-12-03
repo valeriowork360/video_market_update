@@ -1,0 +1,217 @@
+{
+ "market_relevance": 9,
+ "scope": "global",
+ "kind": "personal finance",
+ "summary": "Marco Casario reviews his rotating ETF portfolio managed through a custom quantitative process and an AI dashboard, aiming to control volatility around 5% and position for a mild deflationary environment. He demonstrates practical rebalancing steps by trimming strong momentum positions like global water and infrastructure and buying defensive assets such as European insurance and TIPS. Throughout the process, he emphasizes the value of removing emotional bias by systematically following quantitative indicator bands. Finally, he reviews portfolio performance, discusses momentum versus seasonality strategies, and addresses technical integration settings across platforms.",
+ "digest_it": "Marco Casario mostra la gestione e il ribilizzamento pratico del suo portafoglio rotazionale tramite indicatori quantitativi e intelligenza artificiale, puntando a una volatilità sotto il 5% e rispondendo a domande su strategie e configurazioni.",
+ "author_tone": "cautious",
+ "tone_evidence": "He emphasises risk management, reducing exposure in strong positions to keep volatility under 5%, and locking in gains ahead of potential pullbacks.",
+ "key_points": [
+  {
+   "point": "Portfolio volatility remains below 5%, compared to 33% for S&P 500 and 49% for Nasdaq over the last 20 sessions.",
+   "timestamp": ""
+  },
+  {
+   "point": "Portfolio positioning aims to handle a mild deflationary economic regime where inflation and interest rates decrease.",
+   "timestamp": ""
+  },
+  {
+   "point": "Current cash balance sits around 13,044 euros, with planned rebalancing to trim top performers and adjust allocations.",
+   "timestamp": ""
+  },
+  {
+   "point": "AI dashboard integration with Quantest MCP enables querying portfolio positions against Smart Quant scores and trend indicators.",
+   "timestamp": ""
+  },
+  {
+   "point": "Sells 40 shares of iShares Global Water ETF (IQQQ) and 100 shares of iShares Global Infrastructure ETF to trim position sizes after strong performance.",
+   "timestamp": ""
+  },
+  {
+   "point": "Buys Amundi STOXX Europe 600 Insurance ETF with 3,200 euros and iShares USD TIPS ETF to adjust asset allocation based on quantitative scores.",
+   "timestamp": ""
+  },
+  {
+   "point": "Seasonality and momentum are already integrated into quantitative scoring systems rather than evaluated separately.",
+   "timestamp": ""
+  },
+  {
+   "point": "Platform connectors must be configured individually per tool (such as Quantastic or ChatGPT) to enable cross-platform communication.",
+   "timestamp": ""
+  }
+ ],
+ "moments": [
+  {
+   "timestamp": "00:04",
+   "topic": "Portfolio overview and methodology",
+   "claim": "Casario presents his rotating portfolio on Scalable Capital built using his proprietary quantitative process.",
+   "details": "The portfolio follows a rules-based asset allocation method described in his book, aiming to manage risk according to macroeconomic regimes.",
+   "surprise": "The portfolio achieves low volatility despite active rotation.",
+   "kind": "reasoning",
+   "conclusion": "The portfolio is designed to control oscillation rather than just beat the market.",
+   "reasoning": "Process rules -> Asset allocation -> Risk management -> Target volatility control.",
+   "question": "How can an investor keep portfolio volatility below 5% during high market swings?"
+  },
+  {
+   "timestamp": "02:35",
+   "topic": "Volatility comparison with benchmarks",
+   "claim": "Portfolio volatility stays below 5% while Nasdaq and S&P 500 experienced significant volatility spikes.",
+   "details": "In the last 20 trading sessions, Nasdaq volatility reached 49% and S&P 500 reached 33%, whereas Casario's model kept portfolio volatility under 5%.",
+   "surprise": "Portfolio volatility is dramatically lower than major equity indexes.",
+   "kind": "reasoning",
+   "conclusion": "Controlling portfolio oscillation is achievable through quantitative rules.",
+   "reasoning": "Benchmark volatility spike -> Model risk-off adjustment -> Maintained low portfolio volatility.",
+   "correlation": "Compares portfolio volatility directly against S&P 500 and Nasdaq 100 indices.",
+   "question": "Can systematic asset allocation effectively shield a portfolio from broad market turbulence?"
+  },
+  {
+   "timestamp": "02:55",
+   "topic": "Macroeconomic regime and positioning",
+   "claim": "The portfolio positions itself for a mild deflationary environment with slowing inflation and declining interest rates.",
+   "details": "Factor exposures prioritize inflation and interest rates, preparing the portfolio for slower economic growth and falling price pressures.",
+   "surprise": "The model specifically targets mild deflation positioning.",
+   "kind": "reasoning",
+   "conclusion": "Portfolio positioning adapts dynamically to macroeconomic shifts.",
+   "reasoning": "Macro assessment -> Deflation regime identification -> Factor exposure adjustment.",
+   "correlation": "Links inflation and interest rate trends to asset allocation adjustments.",
+   "question": "How should portfolios be structured during slowing inflation regimes?"
+  },
+  {
+   "timestamp": "04:10",
+   "topic": "Rebalancing and AI integration",
+   "claim": "Casario uses an AI assistant connected to Quantest MCP to evaluate portfolio positions and generate rebalancing checklists.",
+   "details": "The rebalancing process trims positions that have performed well, such as global water and infrastructure ETFs, while keeping cash ready for tactical adjustments.",
+   "surprise": "AI integration automates complex multi-factor portfolio checks.",
+   "kind": "reasoning",
+   "conclusion": "AI assistants streamline the execution of quantitative portfolio rules.",
+   "reasoning": "Portfolio data -> AI analysis via MCP -> Rebalancing checklist execution.",
+   "correlation": "Connects Quantest quantitative scores with Scalable Capital portfolio holdings.",
+   "question": "Can AI tools reliably assist in executing rules-based portfolio rebalancing?"
+  },
+  {
+   "timestamp": "15:00",
+   "topic": "Trimming Global Water ETF position",
+   "claim": "The author decides to sell part of his winning Global Water position to reduce concentration.",
+   "details": "Noting that IQQQ has gained nearly 5 percent and sits near the upper band of its momentum model, he sells 40 out of 81 shares to lock in partial profits while keeping exposure.",
+   "surprise": "Selling a winning asset simply because it reached the top of its normal valuation band rather than waiting for a trend reversal.",
+   "kind": "reasoning",
+   "ticker": "IQQQ",
+   "scenario": "If price reaches the upper band of deviation, trim position size to prepare for potential retracement.",
+   "conclusion": "Trimming strong momentum positions protects capital without sacrificing the core strategy.",
+   "reasoning": "Strong performance -> hits upper valuation band -> sell half to reduce risk while keeping long-term exposure.",
+   "correlation": "Links IQQQ price level to the upper movement channel on the Quantaste dashboard.",
+   "question": "How do you decide when to take profit on a strong trend without exiting entirely?",
+   "levels": [
+    {
+     "value": 78.09,
+     "label": "high"
+    },
+    {
+     "value": 72.49,
+     "label": "target"
+    },
+    {
+     "value": 67.86,
+     "label": "low"
+    }
+   ]
+  },
+  {
+   "timestamp": "15:45",
+   "topic": "Trimming Global Infrastructure ETF",
+   "claim": "He reduces his Global Infrastructure ETF holding after it reached the upper threshold of scoring bands.",
+   "details": "With 473 shares owned and a gain over 4 percent, he sells 100 shares. This lowers exposure to a quarter of the holding, capturing profit while maintaining a core position.",
+   "surprise": "Executing a partial sale on an infrastructure holding that continues to perform well.",
+   "kind": "reasoning",
+   "conclusion": "Partial reduction manages risk dynamically during bull phases.",
+   "reasoning": "Asset hits upper attention level -> reduce position size -> retain ability to add back if retracement occurs.",
+   "correlation": "Links infrastructure ETF price strength to quantitative scoring limits.",
+   "question": "Is it better to sell a winning position completely or partially rebalance?"
+  },
+  {
+   "timestamp": "18:10",
+   "topic": "Taking profit on Eurofins Scientific",
+   "claim": "He sells 3 shares of Eurofins Scientific to harvest gains from an equity holding.",
+   "details": "The stock gained around 4 percent and sits in the upper part of its performance range. Selling a small portion allows him to bring profit home while leaving the rest invested.",
+   "surprise": "Taking profit on individual equity holdings based entirely on quantitative indicator models.",
+   "kind": "reasoning",
+   "conclusion": "Systematic profit-taking on single stocks reduces emotional attachment.",
+   "reasoning": "Stock up 4 percent -> high model score reached -> sell 3 of 27 shares to lock in gains.",
+   "question": "How does automated rebalancing change individual stock management?"
+  },
+  {
+   "timestamp": "19:35",
+   "topic": "Buying European Insurance ETF",
+   "claim": "He purchases Amundi STOXX Europe 600 Insurance to increase defensive and sector-specific exposure.",
+   "details": "Following model allocation rules, he buys about 3,200 euros worth of the insurance ETF (around 30 shares) to rebalance his equity weighting towards favored sectors.",
+   "surprise": "Allocating a significant portfolio slice into European insurance based on quantitative scoring.",
+   "kind": "reasoning",
+   "conclusion": "Systematic buying removes hesitation during sector rotation.",
+   "reasoning": "Model signals sector opportunity -> deploy capital -> integrate into portfolio asset mix.",
+   "question": "Can sector-specific ETFs outperform broad market indices when selected quantitatively?"
+  },
+  {
+   "timestamp": "24:00",
+   "topic": "Portfolio performance review",
+   "claim": "The author examines current portfolio returns across macro models, manual choices, and liquidity levels.",
+   "details": "He highlights positions such as Nvidia, Nasdaq, and Bitcoin, demonstrating how manual choices impact overall portfolio performance relative to macro models.",
+   "surprise": "Bitcoin's negative return significantly impacted several other asset choices in the portfolio.",
+   "kind": "reasoning",
+   "ticker": "BTC-USD",
+   "conclusion": "Systematic rotational models help maintain lower portfolio volatility.",
+   "reasoning": "portfolio review -> asset comparison -> risk assessment -> rotation strategy",
+   "correlation": "Bitcoin performance linked to overall portfolio drag",
+   "question": "How do manual selections alter systematic portfolio models?"
+  },
+  {
+   "timestamp": "26:02",
+   "topic": "Momentum versus seasonality",
+   "claim": "Seasonality and momentum are already incorporated inside quantitative scoring pillars.",
+   "details": "Answering a user question, the author explains that composite scores already calculate trend, momentum, and seasonality together, eliminating the need for separate recalculations.",
+   "surprise": "Scores combine multiple pillars simultaneously into a single ranking metric.",
+   "kind": "reasoning",
+   "ticker": "WOW",
+   "conclusion": "Use combined quantitative scores rather than isolating single indicators.",
+   "reasoning": "user question -> system architecture -> pillar analysis -> integrated scoring conclusion",
+   "correlation": "Quantastic scores linked to multi-factor rankings",
+   "question": "Why calculate indicators separately when quantitative scores integrate them?"
+  },
+  {
+   "timestamp": "28:52",
+   "topic": "Platform integration and connectors",
+   "claim": "Connectors must be established individually for each platform to enable communication.",
+   "details": "Addressing technical questions about platform integrations, he clarifies that users need to set up connectors on each specific service, such as Claude or ChatGPT.",
+   "surprise": "Integration requires individual setup per external tool rather than a single global bridge.",
+   "kind": "reasoning",
+   "conclusion": "Proper API configuration enables seamless multi-tool workflows.",
+   "reasoning": "technical query -> connector setup -> cross-platform communication -> operational workflow",
+   "correlation": "Platform APIs linked to automated portfolio tracking",
+   "question": "How do multiple AI platforms interact with trading data?"
+  }
+ ],
+ "tickers": [
+  "IQQQ",
+  "NVDA",
+  "BTC-USD"
+ ],
+ "predictions": [
+  "Target portfolio volatility around 5%"
+ ],
+ "catalysts": [],
+ "rumors": [],
+ "curiosities": [
+  "The author uses an AI assistant to verify portfolio holdings against quantitative scores in real time.",
+  "The author views cash and liquidity positions as active assets rather than idle money waiting to be deployed."
+ ],
+ "promo": true,
+ "language": "it",
+ "video_id": "W-EeCjrJ3qM",
+ "title": "Come Ribilancio il mio Portafoglio Rotazionale (con l'AI di @quantaste )",
+ "author": "Marco Casario EXTRA",
+ "url": "https://www.youtube.com/watch?v=W-EeCjrJ3qM",
+ "published": "2026-12-03T10:53:42+00:00",
+ "duration_min": 31,
+ "partial": false,
+ "analysed_at": "2026-12-03T11:56:46.598113+00:00",
+ "model": "gemini-3.5-flash-lite"
+}
