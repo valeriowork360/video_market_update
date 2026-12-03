@@ -1,12 +1,12 @@
 {
- "day": "2026-12-02",
+ "day": "2026-12-03",
  "requests": {
-  "gemini-3.8-flash": 9,
-  "gemini-3.7-flash": 8,
-  "gemini-3.6-flash": 7,
-  "gemini-3.5-flash": 4,
+  "gemini-3.8-flash": 2,
+  "gemini-3.7-flash": 2,
+  "gemini-3.6-flash": 2,
+  "gemini-3.5-flash": 2,
   "gemini-2.5-flash": 1,
-  "gemini-3.5-flash-lite": 2
+  "gemini-3.5-flash-lite": 1
  },
  "exhausted": {
   "gemini-2.5-flash": "non disponibile"

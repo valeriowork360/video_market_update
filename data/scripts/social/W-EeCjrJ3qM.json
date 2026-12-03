@@ -1,0 +1,290 @@
+{
+ "it": [
+  {
+   "levels": [
+    78.09,
+    72.49,
+    67.86
+   ],
+   "history": null,
+   "title": "IQQQ a 78: ecco come tagliare la posizione",
+   "hook": "IQQQ TOCCA 78",
+   "beats": [
+    {
+     "say": "Il fondo Global Water sale del 5% e raggiunge la banda superiore del modello.",
+     "show": "IQQQ TOCCA 78",
+     "figure": "78.09"
+    },
+    {
+     "say": "Il prezzo si trova vicino alla soglia di resistenza tecnica stabilita dal sistema quantitativo.",
+     "show": "LIVELLO DI RESISTENZA",
+     "figure": "72.49"
+    },
+    {
+     "say": "Molti investitori trattengono i titoli vincenti fino a quando il trend si inverte del tutto.",
+     "show": "ERRORE COMUNE",
+     "figure": ""
+    },
+    {
+     "say": "Se il prezzo si avvicina all'area di massimo, la strategia prevede di vendere quarantott'azioni per bloccare i profitti.",
+     "show": "VENDITA PARZIALE",
+     "figure": "67.86"
+    },
+    {
+     "say": "Ridurre l'esposizione protegge il capitale senza uscire del tutto dal mercato. Segui per l'aggiornamento di domani.",
+     "show": "PROTEGGI IL CAPITALE",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Come Ribilancio il mio Portafoglio Rotazionale (con l'AI di @quantaste )",
+   "narration": "Il fondo Global Water sale del 5% e raggiunge la banda superiore del modello. Il prezzo si trova vicino alla soglia di resistenza tecnica stabilita dal sistema quantitativo. Molti investitori trattengono i titoli vincenti fino a quando il trend si inverte del tutto. Se il prezzo si avvicina all'area di massimo, la strategia prevede di vendere quarantott'azioni per bloccare i profitti. Ridurre l'esposizione protegge il capitale senza uscire del tutto dal mercato. Segui per l'aggiornamento di domani.",
+   "ticker": "IQQQ",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Gestire i profitti sui titoli forti senza abbandonare la strategia di lungo termine.",
+   "hashtags": [
+    "#investire",
+    "#trading",
+    "#portafoglio",
+    "#strategia",
+    "#mercati"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Nasdaq al 49%: come mantenere la volatilità sotto il 5%",
+   "hook": "Nasdaq AL 49%",
+   "beats": [
+    {
+     "say": "Il Nasdaq registra una volatilità del 49% mentre il portafoglio resta sotto il 5%.",
+     "show": "Nasdaq AL 49%",
+     "figure": "49%"
+    },
+    {
+     "say": "Gli indici azionari principali subiscono oscillazioni violente durante le sedute recenti.",
+     "show": "S&P 500 E Nasdaq",
+     "figure": "33%"
+    },
+    {
+     "say": "Il mercato teme che il controllo del rischio sia impossibile durante i crolli improvvisi.",
+     "show": "FALSA CREDENZA",
+     "figure": ""
+    },
+    {
+     "say": "Un processo basato su regole quantitative riduce drasticamente l'impatto dei movimenti estremi.",
+     "show": "REGOLE QUANTITATIVE",
+     "figure": "5%"
+    },
+    {
+     "say": "Controllare l'oscillazione protegge il capitale dalle fasi di forte turbolenza. Segui per l'aggiornamento di domani.",
+     "show": "CONTROLLA IL RISCHIO",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Come Ribilancio il mio Portafoglio Rotazionale (con l'AI di @quantaste )",
+   "narration": "Il Nasdaq registra una volatilità del 49% mentre il portafoglio resta sotto il 5%. Gli indici azionari principali subiscono oscillazioni violente durante le sedute recenti. Il mercato teme che il controllo del rischio sia impossibile durante i crolli improvvisi. Un processo basato su regole quantitative riduce drasticamente l'impatto dei movimenti estremi. Controllare l'oscillazione protegge il capitale dalle fasi di forte turbolenza. Segui per l'aggiornamento di domani.",
+   "ticker": "^GSPC",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Come mantenere bassa la volatilità del portafoglio durante i forti movimenti di mercato.",
+   "hashtags": [
+    "#nasdaq",
+    "#sp500",
+    "#volatilita",
+    "#rischio",
+    "#borsa"
+   ]
+  }
+ ],
+ "en": [
+  {
+   "levels": [
+    78.09,
+    72.49,
+    67.86
+   ],
+   "history": null,
+   "title": "IQQQ at 78: How to trim the position",
+   "hook": "IQQQ HITS 78",
+   "beats": [
+    {
+     "say": "The Global Water fund gains nearly 5% and hits the upper band of the model.",
+     "show": "IQQQ HITS 78",
+     "figure": "78.09"
+    },
+    {
+     "say": "The price sits right near the technical resistance threshold set by the quantitative system.",
+     "show": "RESISTANCE LEVEL",
+     "figure": "72.49"
+    },
+    {
+     "say": "Many investors hold onto winning assets until the entire trend completely reverses.",
+     "show": "COMMON MISTAKE",
+     "figure": ""
+    },
+    {
+     "say": "If the price reaches the upper deviation band, the strategy sells shares to lock in partial profits.",
+     "show": "PARTIAL SALE",
+     "figure": "67.86"
+    },
+    {
+     "say": "Trimming exposure protects capital without exiting the core trend entirely. Follow for tomorrow's update.",
+     "show": "PROTECT CAPITAL",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Come Ribilancio il mio Portafoglio Rotazionale (con l'AI di @quantaste )",
+   "narration": "The Global Water fund gains nearly 5% and hits the upper band of the model. The price sits right near the technical resistance threshold set by the quantitative system. Many investors hold onto winning assets until the entire trend completely reverses. If the price reaches the upper deviation band, the strategy sells shares to lock in partial profits. Trimming exposure protects capital without exiting the core trend entirely. Follow for tomorrow's update.",
+   "ticker": "IQQQ",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Managing profits on strong winning assets without abandoning long-term exposure.",
+   "hashtags": [
+    "#investing",
+    "#trading",
+    "#portfolio",
+    "#strategy",
+    "#markets"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Nasdaq at 49%: Keeping portfolio volatility below 5%",
+   "hook": "Nasdaq AT 49%",
+   "beats": [
+    {
+     "say": "The Nasdaq hits 49% volatility while the systematic portfolio stays under 5%.",
+     "show": "Nasdaq AT 49%",
+     "figure": "49%"
+    },
+    {
+     "say": "Major equity indices experience severe volatility spikes during recent trading sessions.",
+     "show": "S&P 500 SWINGS",
+     "figure": "33%"
+    },
+    {
+     "say": "Most investors assume effective risk control is impossible during sudden market turbulence.",
+     "show": "COMMON MYTH",
+     "figure": ""
+    },
+    {
+     "say": "A rules-based quantitative process successfully neutralizes extreme market oscillation.",
+     "show": "QUANTITATIVE RULES",
+     "figure": "5%"
+    },
+    {
+     "say": "Managing portfolio swings protects capital from broad market turbulence. Follow for tomorrow's update.",
+     "show": "CONTROL RISK",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Come Ribilancio il mio Portafoglio Rotazionale (con l'AI di @quantaste )",
+   "narration": "The Nasdaq hits 49% volatility while the systematic portfolio stays under 5%. Major equity indices experience severe volatility spikes during recent trading sessions. Most investors assume effective risk control is impossible during sudden market turbulence. A rules-based quantitative process successfully neutralizes extreme market oscillation. Managing portfolio swings protects capital from broad market turbulence. Follow for tomorrow's update.",
+   "ticker": "^GSPC",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "How to keep portfolio volatility low during heavy broad market turbulence.",
+   "hashtags": [
+    "#nasdaq",
+    "#sp500",
+    "#volatility",
+    "#risk",
+    "#markets"
+   ]
+  }
+ ],
+ "carousels": {
+  "it": {
+   "topic": "Gestione quantitativa del portafoglio",
+   "caption": "Scopri come replicare una gestione di portafoglio basata su regole quantitative e intelligenza artificiale per ridurre la volatilità. Segui per l'aggiornamento di domani.",
+   "sentiment": "neutral",
+   "ticker": "IQQQ",
+   "slides": [
+    {
+     "title": "Come gestire il portafoglio con l'intelligenza artificiale",
+     "body": "Un metodo basato su regole quantitative per mantenere il rischio sotto controllo.",
+     "say": "I mercati attuali richiedono un approccio rigoroso e privo di emozioni per proteggere il capitale."
+    },
+    {
+     "title": "Volatilità al 5%",
+     "body": "Il modello mantiene la volatilità del portafoglio sotto il 5% contro il 49% del Nasdaq.",
+     "say": "Mentre gli indici principali registrano oscillazioni estreme, la strategia sistematica stabilizza i risultati complessivi."
+    },
+    {
+     "title": "Tagliare i vincitori",
+     "body": "Il fondo Global Water viene ridotto dopo aver raggiunto la banda superiore del modello.",
+     "say": "Vendere una parte di un titolo forte permette di bloccare i guadagni senza uscire del tutto dal mercato."
+    },
+    {
+     "title": "Rotazione settoriale",
+     "body": "Vengono acquistati ETF assicurativi europei per aumentare l'esposizione difensiva.",
+     "say": "Il capitale viene ridistribuito sistematicamente verso i settori indicati dai punteggi quantitativi."
+    },
+    {
+     "title": "Segui la strategia",
+     "body": "Eliminare il fattore emotivo migliora la stabilità di lungo termine del portafoglio.",
+     "say": "Segui per l'aggiornamento di domani."
+    }
+   ],
+   "hashtags": [
+    "#portafoglio",
+    "#investire",
+    "#trading",
+    "#intelligenzaartificiale",
+    "#strategia",
+    "#finanza",
+    "#mercati",
+    "#rischio"
+   ]
+  },
+  "en": {
+   "topic": "Quantitative portfolio management",
+   "caption": "Learn how to manage a rotating portfolio using quantitative rules and artificial intelligence to control volatility. Follow for tomorrow's update.",
+   "sentiment": "neutral",
+   "ticker": "IQQQ",
+   "slides": [
+    {
+     "title": "Managing portfolios with artificial intelligence",
+     "body": "A disciplined quantitative process designed to keep investment risk under strict control.",
+     "say": "Current market conditions require a rigorous, emotion-free approach to protect capital effectively."
+    },
+    {
+     "title": "5% volatility",
+     "body": "The model keeps portfolio volatility below 5% while the Nasdaq reaches 49%.",
+     "say": "While major equity indices experience massive swings, the systematic model stabilizes overall performance."
+    },
+    {
+     "title": "Trimming winners",
+     "body": "The Global Water fund position is reduced after reaching the upper model band.",
+     "say": "Selling part of a winning asset allows you to lock in partial profits without abandoning the trend."
+    },
+    {
+     "title": "Sector rotation",
+     "body": "European insurance exchange-traded funds are purchased to increase defensive exposure.",
+     "say": "Capital is systematically redeployed into preferred sectors dictated by quantitative scoring models."
+    },
+    {
+     "title": "Follow the strategy",
+     "body": "Removing emotional bias improves long-term portfolio stability across market cycles.",
+     "say": "Follow for tomorrow's update."
+    }
+   ],
+   "hashtags": [
+    "#portfolio",
+    "#investing",
+    "#trading",
+    "#ai",
+    "#strategy",
+    "#finance",
+    "#markets",
+    "#risk"
+   ]
+  }
+ }
+}
