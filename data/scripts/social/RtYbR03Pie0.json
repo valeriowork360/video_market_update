@@ -1,0 +1,406 @@
+{
+ "it": [
+  {
+   "levels": [
+    6.0
+   ],
+   "history": null,
+   "title": "Nasdaq a +31%: gli ETF Quantum balzano dai minimi",
+   "hook": "ETF Quantum +31%",
+   "beats": [
+    {
+     "say": "Gli ETF sul calcolo quantistico salgono del 31% dai minimi.",
+     "show": "ETF Quantum +31%",
+     "figure": "+31%"
+    },
+    {
+     "say": "La volatilità del comparto tech spinge gli investitori verso la sicurezza informatica.",
+     "show": "Volatilità Tech",
+     "figure": ""
+    },
+    {
+     "say": "Mentre le criptovalute soffrono, i fondi cybersecurity ritestano i massimi.",
+     "show": "Cybersecurity Massimi",
+     "figure": ""
+    },
+    {
+     "say": "Se l'indice tiene sopra il supporto del 6%, il rialzo si consoliderà.",
+     "show": "Supporto 6%",
+     "figure": "6%"
+    },
+    {
+     "say": "Una rottura sotto il 6% annullerebbe la forza di questa rotazione.",
+     "show": "Soglia Critica",
+     "figure": ""
+    },
+    {
+     "say": "La rotazione sui tecnologici protegge la struttura dei mercati. Segui per l'aggiornamento di domani.",
+     "show": "Rotazione Tech",
+     "figure": ""
+    }
+   ],
+   "origin": "MindTheChart",
+   "source_video": "QUANTUM FUD COLPISCE ANCORA",
+   "narration": "Gli ETF sul calcolo quantistico salgono del 31% dai minimi. La volatilità del comparto tech spinge gli investitori verso la sicurezza informatica. Mentre le criptovalute soffrono, i fondi cybersecurity ritestano i massimi. Se l'indice tiene sopra il supporto del 6%, il rialzo si consoliderà. Una rottura sotto il 6% annullerebbe la forza di questa rotazione. La rotazione sui tecnologici protegge la struttura dei mercati. Segui per l'aggiornamento di domani.",
+   "ticker": "^IXIC",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Rotazione in corso verso i settori quantistico e cybersecurity mentre le criptovalute ritracciano.",
+   "hashtags": [
+    "#Nasdaq",
+    "#Quantum",
+    "#Tech",
+    "#Borsa",
+    "#ETF",
+    "#Finanza"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Bitcoin a 50.000 $: pesa l'effetto FUD quantistico",
+   "hook": "Bitcoin 50.000 $",
+   "beats": [
+    {
+     "say": "Bitcoin scende a 50.000 dollari dopo 9 candele rosse settimanali.",
+     "show": "Bitcoin 50.000 $",
+     "figure": "50.000 $"
+    },
+    {
+     "say": "I timori sul calcolo quantistico e i ritardi negli aggiornamenti pesano sul settore.",
+     "show": "FUD Quantistico",
+     "figure": ""
+    },
+    {
+     "say": "Nonostante nove settimane di ribasso, la struttura tiene i livelli chiave.",
+     "show": "Tenuta Supporti",
+     "figure": ""
+    },
+    {
+     "say": "Il livello chiave da monitorare resta la zona a 48.000 dollari.",
+     "show": "Supporto 48.000 $",
+     "figure": "48.000 $"
+    },
+    {
+     "say": "Il tenore dei 50.000 dollari determinerà la ripartenza mensile. Segui per l'aggiornamento di domani.",
+     "show": "Ripartenza Mensile",
+     "figure": ""
+    }
+   ],
+   "origin": "MindTheChart",
+   "source_video": "QUANTUM FUD COLPISCE ANCORA",
+   "narration": "Bitcoin scende a 50.000 dollari dopo 9 candele rosse settimanali. I timori sul calcolo quantistico e i ritardi negli aggiornamenti pesano sul settore. Nonostante nove settimane di ribasso, la struttura tiene i livelli chiave. Il livello chiave da monitorare resta la zona a 48.000 dollari. Il tenore dei 50.000 dollari determinerà la ripartenza mensile. Segui per l'aggiornamento di domani.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Bitcoin testa il livello chiave di 50.000 dollari dopo una serie prolungata di settimane negative.",
+   "hashtags": [
+    "#Bitcoin",
+    "#Crypto",
+    "#BTC",
+    "#Mercati",
+    "#AnalisiTecnica",
+    "#Finanza"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Bitcoin a 48.000 $: tagliata l'esposizione sul settore",
+   "hook": "Bitcoin 48.000 $",
+   "beats": [
+    {
+     "say": "Bitcoin vede la riduzione dell'esposizione verso quota 48.000 dollari.",
+     "show": "Bitcoin 48.000 $",
+     "figure": "48.000 $"
+    },
+    {
+     "say": "Pressioni macroeconomiche e cambi di narrativa riducono la fiducia nel breve termine.",
+     "show": "Pressione Macro",
+     "figure": ""
+    },
+    {
+     "say": "I massimi storici torneranno nel lungo periodo, ma la prudenza ora prevale.",
+     "show": "Massimi Futuri",
+     "figure": ""
+    },
+    {
+     "say": "Sotto 48.000 dollari il rischio di un ulteriore ribasso aumenta.",
+     "show": "Soglia 48.000 $",
+     "figure": "48.000 $"
+    },
+    {
+     "say": "Ridurre il rischio è la scelta corretta finché la leadership non stabilizza. Segui per l'aggiornamento di domani.",
+     "show": "Gestione Rischio",
+     "figure": ""
+    }
+   ],
+   "origin": "MindTheChart",
+   "source_video": "QUANTUM FUD COLPISCE ANCORA",
+   "narration": "Bitcoin vede la riduzione dell'esposizione verso quota 48.000 dollari. Pressioni macroeconomiche e cambi di narrativa riducono la fiducia nel breve termine. I massimi storici torneranno nel lungo periodo, ma la prudenza ora prevale. Sotto 48.000 dollari il rischio di un ulteriore ribasso aumenta. Ridurre il rischio è la scelta corretta finché la leadership non stabilizza. Segui per l'aggiornamento di domani.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "La prudenza suggerisce di ridurre il rischio su Bitcoin in attesa di segnali di forza sui supporti.",
+   "hashtags": [
+    "#Bitcoin",
+    "#BTC",
+    "#Crypto",
+    "#Portafoglio",
+    "#Investimenti",
+    "#Rischio"
+   ]
+  }
+ ],
+ "en": [
+  {
+   "levels": [
+    6.0
+   ],
+   "history": null,
+   "title": "Nasdaq UP 31%: Quantum ETFs Surge From Lows",
+   "hook": "Quantum ETF +31%",
+   "beats": [
+    {
+     "say": "Quantum computing ETFs jumped 31% right off their lows.",
+     "show": "Quantum ETF +31%",
+     "figure": "+31%"
+    },
+    {
+     "say": "Tech market volatility has investors looking for real security plays.",
+     "show": "Tech Volatility",
+     "figure": ""
+    },
+    {
+     "say": "While digital assets struggle, cybersecurity funds retest all-time highs.",
+     "show": "Cybersecurity Highs",
+     "figure": ""
+    },
+    {
+     "say": "If the index holds above its 6% support low, gains will consolidate.",
+     "show": "Support 6%",
+     "figure": "6%"
+    },
+    {
+     "say": "A break below 6% invalidates the bounce and triggers tech selling.",
+     "show": "Key Threshold",
+     "figure": ""
+    },
+    {
+     "say": "Tech rotation is actively hedging broader market risks right now. Follow for tomorrow's update.",
+     "show": "Tech Rotation",
+     "figure": ""
+    }
+   ],
+   "origin": "MindTheChart",
+   "source_video": "QUANTUM FUD COLPISCE ANCORA",
+   "narration": "Quantum computing ETFs jumped 31% right off their lows. Tech market volatility has investors looking for real security plays. While digital assets struggle, cybersecurity funds retest all-time highs. If the index holds above its 6% support low, gains will consolidate. A break below 6% invalidates the bounce and triggers tech selling. Tech rotation is actively hedging broader market risks right now. Follow for tomorrow's update.",
+   "ticker": "^IXIC",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Quantum computing and cybersecurity ETFs show strong counter-trend momentum amidst tech uncertainty.",
+   "hashtags": [
+    "#Nasdaq",
+    "#Quantum",
+    "#Tech",
+    "#ETFs",
+    "#Markets",
+    "#Stocks"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Bitcoin at $50,000: Quantum FUD Triggers Selloff",
+   "hook": "Bitcoin $50,000",
+   "beats": [
+    {
+     "say": "Bitcoin dropped to $50,000 after 9 consecutive red weekly candles.",
+     "show": "Bitcoin $50,000",
+     "figure": "$50,000"
+    },
+    {
+     "say": "Uncertainty around quantum threats and protocol update delays created massive selling pressure.",
+     "show": "Quantum Fears",
+     "figure": ""
+    },
+    {
+     "say": "Despite the negative momentum, key psychological levels are holding for now.",
+     "show": "Support Holds",
+     "figure": ""
+    },
+    {
+     "say": "The crucial level to watch is the $48,000 support zone.",
+     "show": "Level $48,000",
+     "figure": "$48,000"
+    },
+    {
+     "say": "Holding $50,000 is vital for any monthly recovery. Follow for tomorrow's update.",
+     "show": "Monthly Recovery",
+     "figure": ""
+    }
+   ],
+   "origin": "MindTheChart",
+   "source_video": "QUANTUM FUD COLPISCE ANCORA",
+   "narration": "Bitcoin dropped to $50,000 after 9 consecutive red weekly candles. Uncertainty around quantum threats and protocol update delays created massive selling pressure. Despite the negative momentum, key psychological levels are holding for now. The crucial level to watch is the $48,000 support zone. Holding $50,000 is vital for any monthly recovery. Follow for tomorrow's update.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Bitcoin tests psychological support at $50,000 amid quantum computing concerns and market friction.",
+   "hashtags": [
+    "#Bitcoin",
+    "#Crypto",
+    "#BTC",
+    "#Markets",
+    "#Trading",
+    "#Finance"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Bitcoin at $48,000: Exposure Trimmed Amid Shift",
+   "hook": "Bitcoin $48,000",
+   "beats": [
+    {
+     "say": "Bitcoin risk reduced with prices threatening the $48,000 mark.",
+     "show": "Bitcoin $48,000",
+     "figure": "$48,000"
+    },
+    {
+     "say": "Macroeconomic headwinds and narrative shifts weakened the long-term defensive case.",
+     "show": "Macro Shift",
+     "figure": ""
+    },
+    {
+     "say": "New high levels remain likely long term, but immediate market risk stays elevated.",
+     "show": "Long-Term Highs",
+     "figure": ""
+    },
+    {
+     "say": "A breach of $48,000 opens the door to deeper technical corrections.",
+     "show": "Level $48,000",
+     "figure": "$48,000"
+    },
+    {
+     "say": "Prudence means trimming exposure until price action stabilizes. Follow for tomorrow's update.",
+     "show": "Trim Exposure",
+     "figure": ""
+    }
+   ],
+   "origin": "MindTheChart",
+   "source_video": "QUANTUM FUD COLPISCE ANCORA",
+   "narration": "Bitcoin risk reduced with prices threatening the $48,000 mark. Macroeconomic headwinds and narrative shifts weakened the long-term defensive case. New high levels remain likely long term, but immediate market risk stays elevated. A breach of $48,000 opens the door to deeper technical corrections. Prudence means trimming exposure until price action stabilizes. Follow for tomorrow's update.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Portfolio exposure to Bitcoin is trimmed as macroeconomic uncertainty challenges key technical ranges.",
+   "hashtags": [
+    "#Bitcoin",
+    "#BTC",
+    "#Crypto",
+    "#Portfolio",
+    "#Investing",
+    "#RiskManagement"
+   ]
+  }
+ ],
+ "carousels": {
+  "it": {
+   "topic": "Bitcoin FUD e Rotazione Tech",
+   "caption": "Analisi del calo di Bitcoin a 50.000 dollari e del rally controtendenza negli ETF quantistici. Segui per l'aggiornamento di domani.",
+   "sentiment": "bearish",
+   "ticker": "BTC-USD",
+   "slides": [
+    {
+     "title": "Bitcoin a 50.000 $: FUD Quantistico",
+     "body": "Ecco cosa sta succedendo tra vendite crypto e rotazione sui tecnologici.",
+     "say": "Il mercato crypto affronta una pressione senza precedenti mentre il settore tecnologico mostra movimenti inattesi."
+    },
+    {
+     "title": "Nove Candele Rosse",
+     "body": "L'asset registra una flessione prolungata fino a raggiungere la soglia psicologica.",
+     "say": "Le preoccupazioni sulla sicurezza informatica e i ritardi negli aggiornamenti di rete hanno spinto le vendite al dettaglio."
+    },
+    {
+     "title": "Supporto a 48.000 $",
+     "body": "I livelli chiave del grafico mensile diventano la linea di difesa fondamentale.",
+     "say": "Inoltre, mantenere questa fascia di prezzo è essenziale per evitare un deterioramento del quadro tecnico."
+    },
+    {
+     "title": "Quantum ETF +31%",
+     "body": "I fondi legati al calcolo quantistico registrano forti acquisti controtendenza.",
+     "say": "Contemporaneamente, il capitale istituzionale si sta spostando verso strumenti di copertura nel settore tech."
+    },
+    {
+     "title": "Taglio dell'Esposizione",
+     "body": "La prudenza impone di ridurre le posizioni ad alto rischio nel breve termine.",
+     "say": "Di conseguenza, alleggerire il portafoglio protegge dal rischio sistemico mentre si attendono nuovi segnali."
+    },
+    {
+     "title": "Prospettiva di Lungo Termine",
+     "body": "La struttura tornerà a salire solo dopo il consolidamento dei minimi. Segui per l'aggiornamento di domani.",
+     "say": "La visione complessiva resta positiva per il lungo periodo, ma prima serve una base solida. Segui per l'aggiornamento di domani."
+    }
+   ],
+   "hashtags": [
+    "#Bitcoin",
+    "#BTC",
+    "#Quantum",
+    "#Tech",
+    "#Mercati",
+    "#ETF",
+    "#Finanza",
+    "#Investimenti"
+   ]
+  },
+  "en": {
+   "topic": "Bitcoin FUD and Tech Rotation",
+   "caption": "Breaking down Bitcoin's drop to $50,000 alongside the counter-trend rally in quantum ETFs. Follow for tomorrow's update.",
+   "sentiment": "bearish",
+   "ticker": "BTC-USD",
+   "slides": [
+    {
+     "title": "Bitcoin at $50,000: Quantum Threat",
+     "body": "Here is what is driving crypto selling and the major tech sector rotation.",
+     "say": "Crypto markets are facing intense pressure while related technology sectors reveal unexpected momentum."
+    },
+    {
+     "title": "Nine Red Candles",
+     "body": "The asset registered a prolonged decline straight into psychological support zones.",
+     "say": "Fears around encryption protocols and delayed network upgrades triggered continuous selling pressure across exchanges."
+    },
+    {
+     "title": "Key $48,000 Support",
+     "body": "Monthly technical levels now form the primary line of defense for buyers.",
+     "say": "Furthermore, holding above this range remains critical to prevent further technical breakdowns."
+    },
+    {
+     "title": "Quantum ETFs Up 31%",
+     "body": "Funds tied to advanced computing saw massive counter-trend buying flows.",
+     "say": "Meanwhile, institutional capital is actively hedging risks by rotating into specialized equity products."
+    },
+    {
+     "title": "Trimming High Exposure",
+     "body": "Prudence dictates lowering high-risk allocations during ongoing structural uncertainty.",
+     "say": "Consequently, reducing position sizing protects capital while waiting for clear market leadership to emerge."
+    },
+    {
+     "title": "Long-Term Market Outlook",
+     "body": "Recovery requires solid consolidation at lower levels before new highs. Follow for tomorrow's update.",
+     "say": "The macro thesis points to ultimate recovery, but patience is essential right now. Follow for tomorrow's update."
+    }
+   ],
+   "hashtags": [
+    "#Bitcoin",
+    "#BTC",
+    "#Quantum",
+    "#Tech",
+    "#Markets",
+    "#ETFs",
+    "#Finance",
+    "#Investing"
+   ]
+  }
+ }
+}

@@ -1,0 +1,974 @@
+{
+ "it": [
+  {
+   "levels": [
+    17.0,
+    28.0
+   ],
+   "history": null,
+   "title": "VIX a 28: picco record di paura sui mercati",
+   "hook": "VIX A 28",
+   "beats": [
+    {
+     "say": "Il VIX è balzato da 17 a 28 punti in una sola seduta.",
+     "show": "VIX A 28",
+     "figure": "28"
+    },
+    {
+     "say": "Si tratta del terzo aumento giornaliero più violento nella storia dell'indice.",
+     "show": "+70% IN UN GIORNO",
+     "figure": "+70%"
+    },
+    {
+     "say": "A quota 17 il mercato sconta un'escursione giornaliera dell'1%.",
+     "show": "ATTESA 1%",
+     "figure": "1%"
+    },
+    {
+     "say": "Sopra 28 l'oscillazione giornaliera prevista balza all'1,8%.",
+     "show": "ATTESA 1,8%",
+     "figure": "1,8%"
+    },
+    {
+     "say": "Il costo dell'assicurazione contro i crolli è salito alle stelle. Segui per l'aggiornamento di domani.",
+     "show": "COSTI RECORD",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Volatilità: la tassa che paghi senza saperlo (e come ridurla)",
+   "narration": "Il VIX è balzato da 17 a 28 punti in una sola seduta. Si tratta del terzo aumento giornaliero più violento nella storia dell'indice. A quota 17 il mercato sconta un'escursione giornaliera dell'1%. Sopra 28 l'oscillazione giornaliera prevista balza all'1,8%. Il costo dell'assicurazione contro i crolli è salito alle stelle. Segui per l'aggiornamento di domani.",
+   "ticker": "^VIX",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Il balzo del VIX verso quota 28 punti riflette un'impennata del costo delle coperture sull'S&P 500. Segui per l'aggiornamento di domani.",
+   "hashtags": [
+    "#VIX",
+    "#SP500",
+    "#Borsa",
+    "#Volatilità",
+    "#Mercati"
+   ]
+  },
+  {
+   "levels": [
+    7050.0
+   ],
+   "history": null,
+   "title": "S&P 500 verso 7.050: la copertura ribassista",
+   "hook": "S&P 500 A 7.050",
+   "beats": [
+    {
+     "say": "Proteggere il capitale sotto 7.050 punti costa 2.000 dollari.",
+     "show": "S&P 500 A 7.050",
+     "figure": "7.050"
+    },
+    {
+     "say": "La struttura bear put spread a 77 giorni compra protezione sul ribasso.",
+     "show": "PUT SPREAD",
+     "figure": "2.000 $"
+    },
+    {
+     "say": "Se l'S&P 500 perde più del 5%, la posizione comincia a guadagnare.",
+     "show": "CALO OLTRE 5%",
+     "figure": "-5%"
+    },
+    {
+     "say": "Al target di 7.050 punti l'incasso massimo sale a 8.000 dollari netti.",
+     "show": "TARGET 8.000 $",
+     "figure": "8.000 $"
+    },
+    {
+     "say": "Senza un ribasso il premio pagato si azzera. Segui per l'aggiornamento di domani.",
+     "show": "RISCHIO ZERO",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Volatilità: la tassa che paghi senza saperlo (e come ridurla)",
+   "narration": "Proteggere il capitale sotto 7.050 punti costa 2.000 dollari. La struttura bear put spread a 77 giorni compra protezione sul ribasso. Se l'S&P 500 perde più del 5%, la posizione comincia a guadagnare. Al target di 7.050 punti l'incasso massimo sale a 8.000 dollari netti. Senza un ribasso il premio pagato si azzera. Segui per l'aggiornamento di domani.",
+   "ticker": "^GSPC",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Il bear put spread su S&P 500 fissa il payoff massimo a 8.000 dollari sotto 7.050 punti. Segui per l'aggiornamento di domani.",
+   "hashtags": [
+    "#SP500",
+    "#Opzioni",
+    "#Trading",
+    "#Borsa",
+    "#Hedging"
+   ]
+  },
+  {
+   "levels": [
+    6700.0
+   ],
+   "history": null,
+   "title": "S&P 500 a 6.700: copertura a costo zero sul crollo",
+   "hook": "TARGET 6.700",
+   "beats": [
+    {
+     "say": "Un incasso immediato di 1.395 dollari protegge l'S&P 500 fino a 6.700.",
+     "show": "TARGET 6.700",
+     "figure": "6.700"
+    },
+    {
+     "say": "Il put ratio backspread vende una put e ne acquista due più basse.",
+     "show": "PUT RATIO",
+     "figure": "1.395 $"
+    },
+    {
+     "say": "Questa configurazione genera profitti esplosivi solo durante un crollo improvviso.",
+     "show": "CRASH PROTECTION",
+     "figure": ""
+    },
+    {
+     "say": "Sotto 6.700 punti il rendimento accelera esponenzialmente.",
+     "show": "ACCELERAZIONE SOTTO",
+     "figure": "6.700"
+    },
+    {
+     "say": "La trappola resta una discesa lenta verso l'area di perdita. Segui per l'aggiornamento di domani.",
+     "show": "ZONA CRITICA",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Volatilità: la tassa che paghi senza saperlo (e come ridurla)",
+   "narration": "Un incasso immediato di 1.395 dollari protegge l'S&P 500 fino a 6.700. Il put ratio backspread vende una put e ne acquista due più basse. Questa configurazione genera profitti esplosivi solo durante un crollo improvviso. Sotto 6.700 punti il rendimento accelera esponenzialmente. La trappola resta una discesa lenta verso l'area di perdita. Segui per l'aggiornamento di domani.",
+   "ticker": "^GSPC",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Il put ratio backspread incassa un credito e protegge da un crollo dell'S&P 500 verso 6.700 punti. Segui per l'aggiornamento di domani.",
+   "hashtags": [
+    "#SP500",
+    "#Crash",
+    "#Opzioni",
+    "#Trading",
+    "#Finanza"
+   ]
+  },
+  {
+   "levels": [
+    1.0
+   ],
+   "history": null,
+   "title": "VIX su VIX3M a 1,00: il segnale di panico sistemico",
+   "hook": "RAPPORTO A 1,00",
+   "beats": [
+    {
+     "say": "Il rapporto tra VIX e VIX3M tocca quota 0,99 e sfiora 1,00.",
+     "show": "RAPPORTO A 1,00",
+     "figure": "1,00"
+    },
+    {
+     "say": "Sotto 1,00 la struttura a termine della volatilità resta in contango.",
+     "show": "STRUTTURA NORMALE",
+     "figure": "0,99"
+    },
+    {
+     "say": "Il superamento di 1,00 inverte la curva e segnala panico immediato.",
+     "show": "INVERSIONE CURVA",
+     "figure": "1,00"
+    },
+    {
+     "say": "A quel punto la volatilità a un mese costa più di quella a tre mesi.",
+     "show": "PANICO A BREVE",
+     "figure": ""
+    },
+    {
+     "say": "Comprare coperture sopra 1,00 diventa estremamente costoso. Segui per l'aggiornamento di domani.",
+     "show": "PREMI RECORD",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Volatilità: la tassa che paghi senza saperlo (e come ridurla)",
+   "narration": "Il rapporto tra VIX e VIX3M tocca quota 0,99 e sfiora 1,00. Sotto 1,00 la struttura a termine della volatilità resta in contango. Il superamento di 1,00 inverte la curva e segnala panico immediato. A quel punto la volatilità a un mese costa più di quella a tre mesi. Comprare coperture sopra 1,00 diventa estremamente costoso. Segui per l'aggiornamento di domani.",
+   "ticker": "^VIX",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Il rapporto VIX su VIX3M a ridosso di 1,00 indica una curva della volatilità al limite dell'inversione. Segui per l'aggiornamento di domani.",
+   "hashtags": [
+    "#VIX",
+    "#Volatilità",
+    "#Borsa",
+    "#Mercati",
+    "#Trading"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "^GSPC",
+    "start": "2022-01",
+    "end": "2022-10"
+   },
+   "title": "S&P 500 crolla del 23%: il fallimento del 60/40",
+   "hook": "S&P 500 -23%",
+   "beats": [
+    {
+     "say": "Tra gennaio e ottobre 2022 l'S&P 500 è crollato del 23%.",
+     "show": "S&P 500 -23%",
+     "figure": "-23%"
+    },
+    {
+     "say": "L'indice è sprofondato dal massimo di 4.677 al minimo di 3.583 punti.",
+     "show": "DA 4.677 A 3.583",
+     "figure": "3.583"
+    },
+    {
+     "say": "In quei 9 mesi azioni e obbligazioni sono scese insieme.",
+     "show": "CORRELAZIONE A 1",
+     "figure": "9 MESI"
+    },
+    {
+     "say": "La diversificazione tradizionale ha smesso di funzionare durante il ribasso.",
+     "show": "NO PROTEZIONE",
+     "figure": ""
+    },
+    {
+     "say": "Senza coperture con opzioni le perdite diventano inevitabili. Segui per l'aggiornamento di domani.",
+     "show": "SERVE HEDGING",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Volatilità: la tassa che paghi senza saperlo (e come ridurla)",
+   "narration": "Tra gennaio e ottobre 2022 l'S&P 500 è crollato del 23%. L'indice è sprofondato dal massimo di 4.677 al minimo di 3.583 punti. In quei 9 mesi azioni e obbligazioni sono scese insieme. La diversificazione tradizionale ha smesso di funzionare durante il ribasso. Senza coperture con opzioni le perdite diventano inevitabili. Segui per l'aggiornamento di domani.",
+   "ticker": "^GSPC",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Il crollo del 23% dell'S&P 500 tra gennaio e ottobre 2022 ha mostrato i limiti della diversificazione classica. Segui per l'aggiornamento di domani.",
+   "hashtags": [
+    "#SP500",
+    "#Borsa",
+    "#Investimenti",
+    "#Crollo",
+    "#Crisi"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "^GSPC",
+    "start": "2021-12",
+    "end": "2022-10"
+   },
+   "title": "S&P 500 -25%: la protezione della strategia collar",
+   "hook": "S&P 500 -25%",
+   "beats": [
+    {
+     "say": "Da dicembre 2021 a ottobre 2022 l'S&P 500 ha perso il 25%.",
+     "show": "S&P 500 -25%",
+     "figure": "-25%"
+    },
+    {
+     "say": "L'indice è scivolato dal massimo di 4.793 al minimo di 3.577 punti.",
+     "show": "DA 4.793 A 3.577",
+     "figure": "3.577"
+    },
+    {
+     "say": "I dati Cboe storici mostrano che le strategie collar hanno limitato le perdite.",
+     "show": "DIVERGENZA COLLAR",
+     "figure": "9 MESI"
+    },
+    {
+     "say": "Nel secondo trimestre 2022 l'indice ha perso il 16,1% contro il 13,9% del collar.",
+     "show": "-13,9% VS -16,1%",
+     "figure": "-13,9%"
+    },
+    {
+     "say": "Vendendo rialzo si finanzia la protezione del capitale. Segui per l'aggiornamento di domani.",
+     "show": "PROTEGGERE IL CAPITALE",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Volatilità: la tassa che paghi senza saperlo (e come ridurla)",
+   "narration": "Da dicembre 2021 a ottobre 2022 l'S&P 500 ha perso il 25%. L'indice è scivolato dal massimo di 4.793 al minimo di 3.577 punti. I dati Cboe storici mostrano che le strategie collar hanno limitato le perdite. Nel secondo trimestre 2022 l'indice ha perso il 16,1% contro il 13,9% del collar. Vendendo rialzo si finanzia la protezione del capitale. Segui per l'aggiornamento di domani.",
+   "ticker": "^GSPC",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Nel calo del 25% dell'S&P 500 tra dicembre 2021 e ottobre 2022, le strategie collar hanno ridotto il drawdown. Segui per l'aggiornamento di domani.",
+   "hashtags": [
+    "#SP500",
+    "#Collar",
+    "#Opzioni",
+    "#Borsa",
+    "#Trading"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "SPY: il costo dell'8% all'anno per coprirsi",
+   "hook": "-8% ALL'ANNO",
+   "beats": [
+    {
+     "say": "Comprare put continue costa l'8% all'anno di rendimento sul portafoglio.",
+     "show": "-8% ALL'ANNO",
+     "figure": "-8%"
+    },
+    {
+     "say": "Una put out-of-the-money al 5% a tre mesi richiede quasi il 2% a trimestre.",
+     "show": "2% A TRIMESTRE",
+     "figure": "2%"
+    },
+    {
+     "say": "Rinnovare questa protezione ogni trimestre consuma l'intero guadagno medio storico.",
+     "show": "PROFITTI AZZERATI",
+     "figure": ""
+    },
+    {
+     "say": "Acquistare coperture solo quando la volatilità sale è inefficiente.",
+     "show": "COSTI ELEVATI",
+     "figure": ""
+    },
+    {
+     "say": "La protezione passiva costa quanto il rendimento del mercato. Segui per l'aggiornamento di domani.",
+     "show": "STRATEGIA ATTIVA",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Volatilità: la tassa che paghi senza saperlo (e come ridurla)",
+   "narration": "Comprare put continue costa l'8% all'anno di rendimento sul portafoglio. Una put out-of-the-money al 5% a tre mesi richiede quasi il 2% a trimestre. Rinnovare questa protezione ogni trimestre consuma l'intero guadagno medio storico. Acquistare coperture solo quando la volatilità sale è inefficiente. La protezione passiva costa quanto il rendimento del mercato. Segui per l'aggiornamento di domani.",
+   "ticker": "SPY",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Mantenere opzioni put continue drena fino all'8% all'anno di rendimento composto sul portafoglio. Segui per l'aggiornamento di domani.",
+   "hashtags": [
+    "#SPY",
+    "#Opzioni",
+    "#Hedging",
+    "#Borsa",
+    "#Investimenti"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Portafogli: la volatilità taglia il CAGR dal 9,8% al 7,6%",
+   "hook": "10% MEDIO",
+   "beats": [
+    {
+     "say": "Due portafogli con lo stesso 10% medio producono risultati opposti.",
+     "show": "10% MEDIO",
+     "figure": "10%"
+    },
+    {
+     "say": "Con il 22% di volatilità il rendimento composto scende al 7,6%.",
+     "show": "7,6% COMPOSTO",
+     "figure": "7,6%"
+    },
+    {
+     "say": "Con una volatilità ridotta al 7% il rendimento composto sale al 9,8%.",
+     "show": "9,8% COMPOSTO",
+     "figure": "9,8%"
+    },
+    {
+     "say": "La media aritmetica inganna: la volatilità agisce come una tassa invisibile.",
+     "show": "TASSA INVISIBILE",
+     "figure": ""
+    },
+    {
+     "say": "Ridurre le oscillazioni massimizza la crescita reale del capitale. Segui per l'aggiornamento di domani.",
+     "show": "CRESCITA REALE",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Volatilità: la tassa che paghi senza saperlo (e come ridurla)",
+   "narration": "Due portafogli con lo stesso 10% medio producono risultati opposti. Con il 22% di volatilità il rendimento composto scende al 7,6%. Con una volatilità ridotta al 7% il rendimento composto sale al 9,8%. La media aritmetica inganna: la volatilità agisce come una tassa invisibile. Ridurre le oscillazioni massimizza la crescita reale del capitale. Segui per l'aggiornamento di domani.",
+   "ticker": null,
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "La dispersione dei rendimenti riduce il tasso di crescita composto dal 9,8% al 7,6%. Segui per l'aggiornamento di domani.",
+   "hashtags": [
+    "#Finanza",
+    "#Investimenti",
+    "#Portafoglio",
+    "#Borsa",
+    "#Volatilità"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Perdite al 50%: serve un rialzo del 100% per recuperare",
+   "hook": "PERDITA 50%",
+   "beats": [
+    {
+     "say": "Una perdita del 50% sul capitale richiede un rialzo del 100% per tornare in pari.",
+     "show": "PERDITA 50%",
+     "figure": "-50%"
+    },
+    {
+     "say": "Con un calo del 20% serve un rimbalzo del 25%.",
+     "show": "+25% NECESSARIO",
+     "figure": "+25%"
+    },
+    {
+     "say": "Con un crollo del 30% il recupero necessario balza subito al 43%.",
+     "show": "+43% NECESSARIO",
+     "figure": "+43%"
+    },
+    {
+     "say": "L'asimmetria delle perdite distrugge i piani finanziari e innesca errori emotivi.",
+     "show": "ASIMMETRIA",
+     "figure": ""
+    },
+    {
+     "say": "Evitare i grandi drawdown conta più di centrare i massimi. Segui per l'aggiornamento di domani.",
+     "show": "DIFENDI IL CAPITALE",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Volatilità: la tassa che paghi senza saperlo (e come ridurla)",
+   "narration": "Una perdita del 50% sul capitale richiede un rialzo del 100% per tornare in pari. Con un calo del 20% serve un rimbalzo del 25%. Con un crollo del 30% il recupero necessario balza subito al 43%. L'asimmetria delle perdite distrugge i piani finanziari e innesca errori emotivi. Evitare i grandi drawdown conta più di centrare i massimi. Segui per l'aggiornamento di domani.",
+   "ticker": "^GSPC",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "La matematica delle perdite mostra che un calo del 50% necessita di un guadagno del 100% per il pareggio. Segui per l'aggiornamento di domani.",
+   "hashtags": [
+    "#Borsa",
+    "#Finanza",
+    "#Drawdown",
+    "#Investimenti",
+    "#Mercati"
+   ]
+  }
+ ],
+ "en": [
+  {
+   "levels": [
+    17.0,
+    28.0
+   ],
+   "history": null,
+   "title": "VIX at 28: Historic Volatility Surge Rocks Stocks",
+   "hook": "VIX HITS 28",
+   "beats": [
+    {
+     "say": "The VIX spiked from 17 to 28 in a single trading session.",
+     "show": "VIX HITS 28",
+     "figure": "28"
+    },
+    {
+     "say": "That marks the third largest one-day volatility surge in market history.",
+     "show": "+70% SURGE",
+     "figure": "+70%"
+    },
+    {
+     "say": "At 17, options prices price in a 1% daily move.",
+     "show": "1% DAILY SWING",
+     "figure": "1%"
+    },
+    {
+     "say": "At 28, the expected daily swing widens immediately to 1.8%.",
+     "show": "1.8% SWING",
+     "figure": "1.8%"
+    },
+    {
+     "say": "Downside portfolio insurance is suddenly expensive. Follow for tomorrow's update.",
+     "show": "PANIC HEDGING",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Volatilità: la tassa che paghi senza saperlo (e come ridurla)",
+   "narration": "The VIX spiked from 17 to 28 in a single trading session. That marks the third largest one-day volatility surge in market history. At 17, options prices price in a 1% daily move. At 28, the expected daily swing widens immediately to 1.8%. Downside portfolio insurance is suddenly expensive. Follow for tomorrow's update.",
+   "ticker": "^VIX",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "The VIX surged to 28, sharply increasing expected daily volatility on the S&P 500. Follow for tomorrow's update.",
+   "hashtags": [
+    "#VIX",
+    "#SP500",
+    "#Volatility",
+    "#StockMarket",
+    "#Trading"
+   ]
+  },
+  {
+   "levels": [
+    7050.0
+   ],
+   "history": null,
+   "title": "S&P 500 at 7,050: Bear Put Spread Strategy Setup",
+   "hook": "S&P 500 7,050",
+   "beats": [
+    {
+     "say": "Hedging downside risk below 7,050 costs 2,000 dollars on S&P 500.",
+     "show": "S&P 500 7,050",
+     "figure": "7,050"
+    },
+    {
+     "say": "A 77-day bear put spread defines risk against severe index declines.",
+     "show": "PUT SPREAD",
+     "figure": "$2,000"
+    },
+    {
+     "say": "Protection triggers once the market drops beyond 5%.",
+     "show": "DROP OVER 5%",
+     "figure": "-5%"
+    },
+    {
+     "say": "If the index drops to 7,050, the payout hits 8,000 dollars.",
+     "show": "$8,000 PAYOUT",
+     "figure": "$8,000"
+    },
+    {
+     "say": "If prices stay flat, the premium paid is lost. Follow for tomorrow's update.",
+     "show": "DEFINED RISK",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Volatilità: la tassa che paghi senza saperlo (e come ridurla)",
+   "narration": "Hedging downside risk below 7,050 costs 2,000 dollars on S&P 500. A 77-day bear put spread defines risk against severe index declines. Protection triggers once the market drops beyond 5%. If the index drops to 7,050, the payout hits 8,000 dollars. If prices stay flat, the premium paid is lost. Follow for tomorrow's update.",
+   "ticker": "^GSPC",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "An S&P 500 bear put spread setup secures up to 8,000 dollars in downside protection toward 7,050. Follow for tomorrow's update.",
+   "hashtags": [
+    "#SP500",
+    "#Options",
+    "#Hedging",
+    "#StockMarket",
+    "#Finance"
+   ]
+  },
+  {
+   "levels": [
+    6700.0
+   ],
+   "history": null,
+   "title": "S&P 500 at 6,700: Put Ratio Backspread Crash Setup",
+   "hook": "TARGET 6,700",
+   "beats": [
+    {
+     "say": "Collecting 1,395 dollars upfront can protect S&P 500 down to 6,700.",
+     "show": "TARGET 6,700",
+     "figure": "6,700"
+    },
+    {
+     "say": "A put ratio backspread sells one put and buys two lower puts.",
+     "show": "NET CREDIT",
+     "figure": "$1,395"
+    },
+    {
+     "say": "The trade structure gains explosive value during a fast market crash.",
+     "show": "SURGING VOL",
+     "figure": ""
+    },
+    {
+     "say": "Past 6,700, profits accelerate as implied volatility surges.",
+     "show": "BELOW 6,700",
+     "figure": "6,700"
+    },
+    {
+     "say": "The risk is a slow drift into the middle loss zone. Follow for tomorrow's update.",
+     "show": "LOSS ZONE",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Volatilità: la tassa che paghi senza saperlo (e come ridurla)",
+   "narration": "Collecting 1,395 dollars upfront can protect S&P 500 down to 6,700. A put ratio backspread sells one put and buys two lower puts. The trade structure gains explosive value during a fast market crash. Past 6,700, profits accelerate as implied volatility surges. The risk is a slow drift into the middle loss zone. Follow for tomorrow's update.",
+   "ticker": "^GSPC",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Setting up a put ratio backspread yields credit while hedging severe drops below 6,700 on the S&P 500. Follow for tomorrow's update.",
+   "hashtags": [
+    "#SP500",
+    "#Hedging",
+    "#OptionsTrading",
+    "#StockMarket",
+    "#Volatility"
+   ]
+  },
+  {
+   "levels": [
+    1.0
+   ],
+   "history": null,
+   "title": "VIX to VIX3M Ratio at 1.00: Key Panic Threshold",
+   "hook": "RATIO AT 1.00",
+   "beats": [
+    {
+     "say": "The VIX to VIX3M ratio reached 0.99, nearing the 1.00 line.",
+     "show": "RATIO AT 1.00",
+     "figure": "1.00"
+    },
+    {
+     "say": "Below 1.00, the volatility term structure reflects normal pricing.",
+     "show": "NORMAL CURVE",
+     "figure": "0.99"
+    },
+    {
+     "say": "Crossing above 1.00 inverts the term structure into backwardation.",
+     "show": "INVERTED CURVE",
+     "figure": "1.00"
+    },
+    {
+     "say": "That means one-month protection costs more than three-month insurance.",
+     "show": "IMMEDIATE FEAR",
+     "figure": ""
+    },
+    {
+     "say": "Buying puts after 1.00 becomes heavily overpriced. Follow for tomorrow's update.",
+     "show": "PRICED IN",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Volatilità: la tassa che paghi senza saperlo (e come ridurla)",
+   "narration": "The VIX to VIX3M ratio reached 0.99, nearing the 1.00 line. Below 1.00, the volatility term structure reflects normal pricing. Crossing above 1.00 inverts the term structure into backwardation. That means one-month protection costs more than three-month insurance. Buying puts after 1.00 becomes heavily overpriced. Follow for tomorrow's update.",
+   "ticker": "^VIX",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "The VIX to VIX3M ratio testing 1.00 marks the critical line between normal pricing and acute market panic. Follow for tomorrow's update.",
+   "hashtags": [
+    "#VIX",
+    "#Volatility",
+    "#StockMarket",
+    "#SP500",
+    "#RiskManagement"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "^GSPC",
+    "start": "2022-01",
+    "end": "2022-10"
+   },
+   "title": "S&P 500 Fell 23%: The 2022 Diversification Breakdown",
+   "hook": "S&P 500 -23%",
+   "beats": [
+    {
+     "say": "Between January and October 2022, the S&P 500 plummeted 23%.",
+     "show": "S&P 500 -23%",
+     "figure": "-23%"
+    },
+    {
+     "say": "The index dropped from a top of 4,677 to a low of 3,583.",
+     "show": "4,677 TO 3,583",
+     "figure": "3,583"
+    },
+    {
+     "say": "Across those 9 months, equities and bonds collapsed at the exact same time.",
+     "show": "9 MONTH SLIDE",
+     "figure": "9"
+    },
+    {
+     "say": "Traditional 60/40 diversification offered zero protection against the drop.",
+     "show": "HEDGE FAILED",
+     "figure": ""
+    },
+    {
+     "say": "Asset allocation alone cannot replace direct downside hedging. Follow for tomorrow's update.",
+     "show": "HEDGING CRITICAL",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Volatilità: la tassa che paghi senza saperlo (e come ridurla)",
+   "narration": "Between January and October 2022, the S&P 500 plummeted 23%. The index dropped from a top of 4,677 to a low of 3,583. Across those 9 months, equities and bonds collapsed at the exact same time. Traditional 60/40 diversification offered zero protection against the drop. Asset allocation alone cannot replace direct downside hedging. Follow for tomorrow's update.",
+   "ticker": "^GSPC",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "The S&P 500 drop of 23% in 2022 proved that asset correlations spike together during deep market routs. Follow for tomorrow's update.",
+   "hashtags": [
+    "#SP500",
+    "#StockMarket",
+    "#Drawdown",
+    "#Investing",
+    "#Portfolio"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "^GSPC",
+    "start": "2021-12",
+    "end": "2022-10"
+   },
+   "title": "S&P 500 Down 25%: How Collars Buffered the 2022 Drop",
+   "hook": "S&P 500 -25%",
+   "beats": [
+    {
+     "say": "From December 2021 to October 2022, the S&P 500 lost 25%.",
+     "show": "S&P 500 -25%",
+     "figure": "-25%"
+    },
+    {
+     "say": "The benchmark fell from a high of 4,793 to a low of 3,577.",
+     "show": "4,793 TO 3,577",
+     "figure": "3,577"
+    },
+    {
+     "say": "Cboe historical data confirms collar index overlays softened the quarterly blow.",
+     "show": "9 MONTH DROP",
+     "figure": "9"
+    },
+    {
+     "say": "In Q2 2022, the index lost 16.1% while collar strategies lost 13.9%.",
+     "show": "-13.9% VS -16.1%",
+     "figure": "-13.9%"
+    },
+    {
+     "say": "Capping the upside pays for continuous downside protection. Follow for tomorrow's update.",
+     "show": "CAP UPSIDE",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Volatilità: la tassa che paghi senza saperlo (e come ridurla)",
+   "narration": "From December 2021 to October 2022, the S&P 500 lost 25%. The benchmark fell from a high of 4,793 to a low of 3,577. Cboe historical data confirms collar index overlays softened the quarterly blow. In Q2 2022, the index lost 16.1% while collar strategies lost 13.9%. Capping the upside pays for continuous downside protection. Follow for tomorrow's update.",
+   "ticker": "^GSPC",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "During the 25% drop in the S&P 500 in 2022, collar overlay strategies cushioned quarterly portfolio drawdowns. Follow for tomorrow's update.",
+   "hashtags": [
+    "#SP500",
+    "#Options",
+    "#Hedging",
+    "#StockMarket",
+    "#Investing"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "SPY Drops 8% Annually: The True Cost of Put Options",
+   "hook": "8% ANNUAL COST",
+   "beats": [
+    {
+     "say": "Buying continuous put protection drains 8% of portfolio returns every year.",
+     "show": "8% ANNUAL COST",
+     "figure": "8%"
+    },
+    {
+     "say": "A three-month 5% out-of-the-money put costs roughly 2% each quarter.",
+     "show": "2% PER QUARTER",
+     "figure": "2%"
+    },
+    {
+     "say": "Rolling that insurance over four quarters wipes out average market gains.",
+     "show": "GAINS WIPED",
+     "figure": ""
+    },
+    {
+     "say": "Hedging only after volatility spikes means buying insurance during a storm.",
+     "show": "EXPENSIVE HEDGE",
+     "figure": ""
+    },
+    {
+     "say": "Passive hedging drag eliminates long-term equity compounding. Follow for tomorrow's update.",
+     "show": "DRAG ON GROWTH",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Volatilità: la tassa che paghi senza saperlo (e come ridurla)",
+   "narration": "Buying continuous put protection drains 8% of portfolio returns every year. A three-month 5% out-of-the-money put costs roughly 2% each quarter. Rolling that insurance over four quarters wipes out average market gains. Hedging only after volatility spikes means buying insurance during a storm. Passive hedging drag eliminates long-term equity compounding. Follow for tomorrow's update.",
+   "ticker": "SPY",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Rolling out-of-the-money puts can consume up to 8% in annual performance drag on an equity portfolio. Follow for tomorrow's update.",
+   "hashtags": [
+    "#SPY",
+    "#Options",
+    "#Hedging",
+    "#StockMarket",
+    "#Portfolio"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Portfolio CAGR Down to 7.6%: The Volatility Drag",
+   "hook": "10% AVERAGE",
+   "beats": [
+    {
+     "say": "Two portfolios with an identical 10% average return generate completely different wealth.",
+     "show": "10% AVERAGE",
+     "figure": "10%"
+    },
+    {
+     "say": "At 22% volatility, compound annual growth drops down to 7.6%.",
+     "show": "7.6% CAGR",
+     "figure": "7.6%"
+    },
+    {
+     "say": "Lowering volatility to 7% pushes compound growth up to 9.8%.",
+     "show": "9.8% CAGR",
+     "figure": "9.8%"
+    },
+    {
+     "say": "Arithmetic averages lie because volatility drag eats into long-term compounding.",
+     "show": "HIDDEN TAX",
+     "figure": ""
+    },
+    {
+     "say": "Controlling portfolio variance is what actually drives compound returns. Follow for tomorrow's update.",
+     "show": "GROWTH MATTERS",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Volatilità: la tassa che paghi senza saperlo (e come ridurla)",
+   "narration": "Two portfolios with an identical 10% average return generate completely different wealth. At 22% volatility, compound annual growth drops down to 7.6%. Lowering volatility to 7% pushes compound growth up to 9.8%. Arithmetic averages lie because volatility drag eats into long-term compounding. Controlling portfolio variance is what actually drives compound returns. Follow for tomorrow's update.",
+   "ticker": null,
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Higher portfolio volatility creates a compounding drag, reducing CAGR from 9.8% down to 7.6%. Follow for tomorrow's update.",
+   "hashtags": [
+    "#Investing",
+    "#Portfolio",
+    "#Compounding",
+    "#Finance",
+    "#Wealth"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Drawdown Hits 50%: You Need 100% Gains to Break Even",
+   "hook": "-50% DRAWDOWN",
+   "beats": [
+    {
+     "say": "A 50% portfolio drawdown demands a 100% recovery gain just to break even.",
+     "show": "-50% DRAWDOWN",
+     "figure": "-50%"
+    },
+    {
+     "say": "A smaller 20% loss requires a 25% upside rebound.",
+     "show": "+25% REBOUND",
+     "figure": "+25%"
+    },
+    {
+     "say": "Drop 30%, and the required rebound climbs immediately to 43%.",
+     "show": "+43% REBOUND",
+     "figure": "+43%"
+    },
+    {
+     "say": "Mathematical loss asymmetry triggers emotional panic and mistimed selling.",
+     "show": "LOSS ASYMMETRY",
+     "figure": ""
+    },
+    {
+     "say": "Limiting deep drawdowns preserves compound capital far better than chasing rallies. Follow for tomorrow's update.",
+     "show": "PROTECT CAPITAL",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Volatilità: la tassa che paghi senza saperlo (e come ridurla)",
+   "narration": "A 50% portfolio drawdown demands a 100% recovery gain just to break even. A smaller 20% loss requires a 25% upside rebound. Drop 30%, and the required rebound climbs immediately to 43%. Mathematical loss asymmetry triggers emotional panic and mistimed selling. Limiting deep drawdowns preserves compound capital far better than chasing rallies. Follow for tomorrow's update.",
+   "ticker": "^GSPC",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "The mathematics of drawdowns reveals that losing 50% requires a 100% gain to recover. Follow for tomorrow's update.",
+   "hashtags": [
+    "#Investing",
+    "#RiskManagement",
+    "#Drawdown",
+    "#Finance",
+    "#StockMarket"
+   ]
+  }
+ ],
+ "carousels": {
+  "it": {
+   "topic": "Gestire la volatilità di portafoglio",
+   "caption": "La volatilità agisce come una tassa invisibile che erode i rendimenti composti. Ecco come misurarla e proteggere il capitale con strategie strutturate. Segui per l'aggiornamento di domani.",
+   "sentiment": "neutral",
+   "ticker": "^GSPC",
+   "slides": [
+    {
+     "title": "Volatilità: la tassa invisibile del portafoglio",
+     "body": "Le oscillazioni di prezzo riducono il rendimento composto reale molto più delle commissioni esplicite.",
+     "say": "La volatilità non è solo oscillazione temporanea dei prezzi: agisce come un costo continuo che penalizza la crescita nel lungo periodo."
+    },
+    {
+     "title": "L'asimmetria delle perdite",
+     "body": "Un calo del 20% richiede un rialzo del 25%, ma una discesa del 50% esige un recupero del 100%.",
+     "say": "Più il drawdown si allarga, più il rimbalzo matematicamente necessario per recuperare il capitale diventa insostenibile."
+    },
+    {
+     "title": "Il crollo del 23% nel 2022",
+     "body": "Tra gennaio e ottobre 2022 l'S&P 500 è passato da 4.677 a 3.583 punti, trascinando giù sia azioni sia bond.",
+     "say": "Nelle fasi di vero panico la diversificazione classica fallisce perché le correlazioni tra tutte le classi di attivo salgono a uno."
+    },
+    {
+     "title": "La struttura collar per proteggersi",
+     "body": "Acquistare put finanziandosi con la vendita di call out-of-the-money azzera quasi del tutto il costo di copertura.",
+     "say": "Rinunciare all'ultimo tratto di rialzo permette di comprare una cintura di sicurezza completa senza erodere liquidità."
+    },
+    {
+     "title": "Allocare il capitale sul rischio",
+     "body": "Rapportare l'esposizione azionaria al quoziente tra volatilità desiderata e volatilità attuale stabilizza i rendimenti nel tempo.",
+     "say": "Dimezzare la quota azionaria quando la volatilità raddoppia protegge il capitale prima che il crollo diventi irreparabile. Segui per l'aggiornamento di domani."
+    }
+   ],
+   "hashtags": [
+    "#Investimenti",
+    "#Borsa",
+    "#Volatilità",
+    "#Opzioni",
+    "#Hedging",
+    "#SP500",
+    "#FinanzaPersonale",
+    "#Trading"
+   ]
+  },
+  "en": {
+   "topic": "Managing Portfolio Volatility Drag",
+   "caption": "Volatility acts as a hidden drag that erodes compound investment growth. Here is how to measure risk and hedge effectively. Follow for tomorrow's update.",
+   "sentiment": "neutral",
+   "ticker": "^GSPC",
+   "slides": [
+    {
+     "title": "Volatility: The Invisible Portfolio Tax",
+     "body": "Price fluctuations erode actual compound growth far more severely than explicit management fees.",
+     "say": "Volatility is far more than short-term price turbulence: it functions as a steady drag pulling down long-term wealth compounding."
+    },
+    {
+     "title": "Asymmetric Drawdown Math",
+     "body": "A 20% drop requires a 25% gain to recover, while a 50% crash demands a 100% rally.",
+     "say": "As drawdowns deepen, the mathematical percentage needed to get back to even expands exponentially."
+    },
+    {
+     "title": "The 23% Plunge in 2022",
+     "body": "From January to October 2022, the S&P 500 fell from 4,677 to 3,583 as stocks and bonds dropped together.",
+     "say": "Traditional diversification breaks down during systemic sell-offs because correlations across all liquid assets quickly spike toward one."
+    },
+    {
+     "title": "The Zero-Cost Collar Overlay",
+     "body": "Buying protective puts financed by selling out-of-the-money calls eliminates cash drag while capping downside.",
+     "say": "Surrendering extreme market upside provides the necessary premium to purchase full downside insurance without spending cash."
+    },
+    {
+     "title": "Dynamic Volatility Sizing",
+     "body": "Scaling equity exposure by desired volatility divided by realized market volatility stabilizes overall portfolio risk.",
+     "say": "Cutting equity weight in half when market volatility doubles safeguards your capital before losses deepen. Follow for tomorrow's update."
+    }
+   ],
+   "hashtags": [
+    "#Investing",
+    "#RiskManagement",
+    "#SP500",
+    "#OptionsTrading",
+    "#Hedging",
+    "#Stocks",
+    "#Finance",
+    "#Volatility"
+   ]
+  }
+ }
+}
