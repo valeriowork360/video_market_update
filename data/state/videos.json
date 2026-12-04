@@ -788,7 +788,7 @@
   "channel": "Jeremy Lefebvre Clips",
   "title": "AMD & Palantir Shareholders! Here's What Comes NEXT",
   "first_seen": "2026-12-04T04:32:27.107799+00:00",
-  "tries": 1,
+  "tries": 2,
   "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
  },
  "qfwdW25cy4w": {
@@ -815,7 +815,7 @@
   "channel": "Jeremy Lefebvre Clips",
   "title": "ATTENTION! This Stock is COLLAPSING After Hours",
   "first_seen": "2026-12-04T07:30:09.857842+00:00",
-  "tries": 1,
+  "tries": 2,
   "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
  },
  "U-XmTsaQe3Y": {
@@ -824,7 +824,7 @@
   "channel": "Jeremy Lefebvre Clips",
   "title": "2027 STOCK MARKET WARNING! Investors Need to See This",
   "first_seen": "2026-12-04T07:30:10.804003+00:00",
-  "tries": 1,
+  "tries": 2,
   "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
  },
  "SEsZQcK2k68": {
@@ -835,5 +835,23 @@
   "first_seen": "2026-12-04T07:30:17.786216+00:00",
   "tries": 1,
   "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
+ },
+ "WclvRCsBSl8": {
+  "status": "done",
+  "attempts": 0,
+  "channel": "Marco Casario EXTRA",
+  "title": "Volatilità: la tassa che paghi senza saperlo (e come ridurla)",
+  "first_seen": "2026-12-04T16:17:16.781025+00:00",
+  "tries": 1,
+  "done_at": "2026-12-04T16:25:50.550688+00:00"
+ },
+ "RtYbR03Pie0": {
+  "status": "done",
+  "attempts": 0,
+  "channel": "MindTheChart",
+  "title": "QUANTUM FUD COLPISCE ANCORA",
+  "first_seen": "2026-12-04T16:25:50.551638+00:00",
+  "tries": 1,
+  "done_at": "2026-12-04T16:26:18.696320+00:00"
  }
 }
