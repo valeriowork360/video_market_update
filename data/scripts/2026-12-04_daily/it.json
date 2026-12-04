@@ -1,0 +1,182 @@
+{
+ "title": "Bitcoin crolla del 12%, smentita su Tesla-SpaceX e l'attesa per i dati",
+ "description": "Bitcoin precipita sotto 52.000 dollari sui timori quantistici mentre le Big Tech affrontano le stime di OpenAI e il debutto lampo di Anthropic nel Nasdaq-100. Tesla fa chiarezza sulla smentita delle nozze con SpaceX e i mercati attendono i Non-Farm Payrolls.\nFonti: Jeremy Lefebvre, Michael Pizzino, Marco Casario, Jason Pizzino.",
+ "tags": [
+  "Bitcoin",
+  "S&P 500",
+  "Nasdaq",
+  "Tesla",
+  "SpaceX",
+  "Anthropic",
+  "OpenAI",
+  "Mercati Finanziari",
+  "Borsa Oggi",
+  "Non-Farm Payrolls",
+  "Criptovalute"
+ ],
+ "thumbnail_text": "Bitcoin A 51.000$",
+ "mood": "urgent",
+ "segments": [
+  {
+   "id": "s1",
+   "kind": "hook",
+   "heading": "Crollo Bitcoin e smentita Tesla",
+   "narration": "Bitcoin crolla del 12% a 51.578 dollari tra timori crittografici legati all'informatica quantistica. Nel frattempo i titoli legati all'intelligenza artificiale vacillano sui ricavi di OpenAI mentre Anthropic vola verso il Nasdaq-100. Su Tesla arriva la smentita ufficiale sulle nozze con SpaceX.",
+   "bullets": [
+    "Bitcoin scende a 51.578 dollari",
+    "Anthropic accelera verso il Nasdaq-100",
+    "Tesla smentisce fusione con SpaceX"
+   ],
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [
+    "Michael Pizzino",
+    "Jason Pizzino",
+    "CNBC"
+   ]
+  },
+  {
+   "id": "s2",
+   "kind": "market",
+   "heading": "I numeri della seduta",
+   "narration": "Chiusura contrastata a Wall Street. Lo S&P 500 sale dello 0,1% a 7.406 punti, mentre il Nasdaq Composite avanza dello 0,3% a 24.773 punti. Seduta debole per il Dow Jones, in calo dello 0,2% a 51.157 punti, e per Piazza Affari, con il FTSE MIB che cede lo 0,7% a 50.094 punti. Sul fronte delle materie prime, il petrolio WTI frena del 4,0% scivolando a 84 dollari al barile, mentre l'oro sale dello 0,7% a 3.705 dollari l'oncia. L'indice di volatilità VIX si attesta a 18 punti e il rendimento del decennale statunitense staziona al 5,1%.",
+   "bullets": [
+    "S&P 500 stabile a 7.406 punti",
+    "Nasdaq Composite a 24.773 punti",
+    "Petrolio WTI cede il 4% a 84$",
+    "Oro consolida a 3.705 dollari"
+   ],
+   "ticker": "^GSPC",
+   "sentiment": "neutral",
+   "sources": [
+    "MarketWatch",
+    "Yahoo Finance"
+   ]
+  },
+  {
+   "id": "s3",
+   "kind": "topic",
+   "heading": "Il crollo di Bitcoin",
+   "narration": "Bitcoin cede oltre il 12% in una singola seduta, scivolando a 51.578 dollari accompagnato da volumi straordinari, i più alti dal 2024. A innescare il sell-off sono le preoccupazioni per la sicurezza crittografica derivanti dai progressi del calcolo quantistico, con la comunità di sviluppatori impegnata a proporre soluzioni entro gennaio. Il calo riflette un mercato ribassista esteso che dura da oltre 422 giorni, superando la durata del ciclo negativo del 2013-2015 ed erodendo 1,4 trilioni di dollari di valore. La violazione della media mobile a 200 settimane e l'incapacità di difendere quota 56.000 dollari mantengono la struttura tecnica fragile. I precedenti sulle materie prime storiche evidenziano lunghi periodi di consolidamento: senza un recupero immediato dei supporti, la fascia tra 37.000 e 38.000 dollari rappresenta la principale area tecnica di atterraggio.",
+   "bullets": [
+    "BTC a 51.578$ con volumi record",
+    "Fase orso estesa oltre 422 giorni",
+    "Resistenza chiave a 56.000 dollari",
+    "Supporto storico tra 37.000 e 38.000$"
+   ],
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [
+    "Michael Pizzino",
+    "Jason Pizzino",
+    "CNBC",
+    "CoinDesk"
+   ]
+  },
+  {
+   "id": "s4",
+   "kind": "topic",
+   "heading": "Ribilanciamento e difesa del capitale",
+   "narration": "Con una volatilità a breve termine che sullo S&P 500 supera il 30% e sul Nasdaq tocca il 49%, la gestione del portafoglio richiede un controllo rigoroso del rischio per mantenere la varianza complessiva sotto la soglia del 5%. Un approccio sistematico riduce l'esposizione sui comparti azionari reduci da forti corse, come le infrastrutture globali e il comparto idrico, monetizzando parte dei guadagni. Le risorse liberate trovano allocazione su strumenti difensivi capaci di resistere a un contesto di disinflazione, come il settore assicurativo europeo e i titoli di Stato protetti dall'inflazione. In questa fase la liquidità non è capitale inerte, ma una riserva strategica per sfruttare i ribassi senza subire drawdown emotivi.",
+   "bullets": [
+    "Volatilità azionaria sopra il 30%",
+    "Presa di profitto su infrastrutture",
+    "Acquisti su assicurativi e TIPS",
+    "Obiettivo volatilità sotto il 5%"
+   ],
+   "ticker": null,
+   "sentiment": "neutral",
+   "sources": [
+    "Marco Casario EXTRA"
+   ]
+  },
+  {
+   "id": "s5",
+   "kind": "topic",
+   "heading": "Divergenze su software e AI",
+   "narration": "Il settore tecnologico mostra forti spaccature. I dubbi sulla traiettoria dei ricavi di OpenAI zavorrano l'umore sui chip e sui modelli linguistici, mentre Salesforce scivola di quasi il 5% a 183 dollari nonostante utili trimestrali positivi. In controtendenza spicca Anthropic, che guadagna l'8% superando i 111 dollari per azione, beneficiando della decisione del Nasdaq di applicare la procedura di ingresso rapido all'indice Nasdaq-100 per le società di recente quotazione. Al tempo stesso, i realizzi fiscali di fine anno colpiscono singoli titoli creando forti asimmetrie di prezzo, mentre comparti ad alta crescita come Celsius ed e.l.f. Beauty mettono a segno rimbalzi consistenti, con rialzi rispettivamente dell'8,6% e del 4,4%.",
+   "bullets": [
+    "OpenAI frena l'entusiasmo AI",
+    "Salesforce cede il 5% a 183$",
+    "Anthropic vola verso il Nasdaq-100",
+    "Rimbalzi selettivi su Celsius e beauty"
+   ],
+   "ticker": null,
+   "sentiment": "neutral",
+   "sources": [
+    "Jeremy Lefebvre Makes Money",
+    "CNBC",
+    "MarketWatch"
+   ]
+  },
+  {
+   "id": "s6",
+   "kind": "topic",
+   "heading": "Tesla smentisce nozze SpaceX",
+   "narration": "Durante l'assemblea annuale degli azionisti, la presidente del consiglio di amministrazione di Tesla, Robyn Denholm, ha chiarito che non esiste alcun accordo di fusione con SpaceX, smentendo le indiscrezioni circolate negli ultimi giorni. Elon Musk ha concentrato il dibattito sui progressi della robotica e della tecnologia autonoma, mettendo però in guardia sui rischi industriali del Cybercab: operare una rete di taxi senza conducente comporta sfide logistiche complesse prima di raggiungere una commercializzazione su larga scala. Con il chiarimento societario, il mercato azionario torna a misurare Tesla sui fondamentali produttivi e sulla redditività del comparto automobilistico.",
+   "bullets": [
+    "Denholm nega accordi con SpaceX",
+    "Focus assemblea su robotica autonoma",
+    "Musk avverte sui rischi Cybercab",
+    "Attenzione sui margini auto"
+   ],
+   "ticker": "TSLA",
+   "sentiment": "neutral",
+   "sources": [
+    "CNBC",
+    "MarketWatch"
+   ]
+  },
+  {
+   "id": "s7",
+   "kind": "ahead",
+   "heading": "Occhi sul lavoro USA",
+   "narration": "La giornata di venerdì 4 dicembre è dominata dai dati sul mercato del lavoro statunitense. Alle ore 14:30 italiane il Dipartimento del Lavoro pubblica i Non-Farm Payrolls di novembre, stimati a 92.000 nuovi impieghi rispetto ai 165.000 precedenti, insieme al tasso di disoccupazione atteso invariato al 4,1% e alla variazione mensile dei salari orari, stimata allo 0,3%. Alle ore 16:00 italiane l'Università del Michigan diffonderà la lettura preliminare sulla fiducia dei consumatori, prevista in aumento a 53,4 punti, e le aspettative di inflazione. Rilevazioni cruciali per definire le prossime mosse della Federal Reserve sui tassi.",
+   "bullets": [
+    "Non-Farm Payrolls oggi ore 14:30",
+    "Disoccupazione USA attesa al 4,1%",
+    "Fiducia Michigan ore 16:00 italiane",
+    "Attese su prossime mosse Fed"
+   ],
+   "ticker": null,
+   "sentiment": "neutral",
+   "sources": [
+    "CNBC",
+    "Yahoo Finance"
+   ]
+  },
+  {
+   "id": "s8",
+   "kind": "curious",
+   "heading": "Asta record per GameStop",
+   "narration": "Iniziativa singolare da parte di GameStop, che ha messo all'asta su eBay una delle raccolte storiche di videogiochi e console più ampie al mondo. Le offerte hanno toccato la cifra di 100 milioni di dollari, scatenando le proteste di appassionati e collezionisti secondo cui un simile archivio culturale dovrebbe essere destinato a un museo e non al mercato privato.",
+   "bullets": [
+    "Asta videogiochi su eBay",
+    "Offerte toccano 100 milioni",
+    "Polemiche tra collezionisti storici"
+   ],
+   "ticker": "GME",
+   "sentiment": "neutral",
+   "sources": [
+    "MarketWatch"
+   ]
+  },
+  {
+   "id": "s9",
+   "kind": "outro",
+   "heading": "Chiusura",
+   "narration": "Questo contenuto non costituisce consulenza finanziaria. Segui il canale per l'aggiornamento di domani.",
+   "bullets": [
+    "Nessun consiglio finanziario",
+    "Segui per l'aggiornamento"
+   ],
+   "ticker": null,
+   "sentiment": "neutral",
+   "sources": []
+  }
+ ],
+ "words": 749,
+ "model": "gemini-3.8-flash",
+ "n_notes": 4,
+ "n_news": 224
+}
