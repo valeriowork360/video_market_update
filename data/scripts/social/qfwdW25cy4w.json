@@ -1,0 +1,322 @@
+{
+ "it": [
+  {
+   "levels": [
+    49000.0,
+    52000.0,
+    56000.0,
+    63000.0
+   ],
+   "history": null,
+   "title": "Bitcoin a 49.000 dollari: crollo del 14% e volumi record",
+   "hook": "Bitcoin CROLLA",
+   "beats": [
+    {
+     "say": "Bitcoin crolla di quasi il 14% scivolando nell'area tra 49.000 e 52.000 dollari.",
+     "show": "Bitcoin CROLLA",
+     "figure": "-14%"
+    },
+    {
+     "say": "Il ribasso porta la correzione totale al 60% rispetto al massimo storico.",
+     "show": "PERDITE AL 60%",
+     "figure": "-60%"
+    },
+    {
+     "say": "L'esplosione dei volumi di vendita tocca livelli estremi non registrati dal 2024.",
+     "show": "VOLUMI RECORD",
+     "figure": "2024"
+    },
+    {
+     "say": "Per un primo segnale di inversione il prezzo deve superare 56.000 dollari.",
+     "show": "RESISTENZA 56.000",
+     "figure": "56.000 $"
+    },
+    {
+     "say": "La conferma di un minimo ciclico richiede invece il recupero stabile di 63.000.",
+     "show": "CONFERMA A 63.000",
+     "figure": "63.000 $"
+    },
+    {
+     "say": "Sotto questi livelli la struttura resta ribassista. Segui per aggiornamenti.",
+     "show": "TREND RIBASSISTA",
+     "figure": ""
+    }
+   ],
+   "origin": "Michael Pizzino",
+   "source_video": "Bitcoin's Brutal Sell-Off Could Be Telling Us Something Bigger",
+   "narration": "Bitcoin crolla di quasi il 14% scivolando nell'area tra 49.000 e 52.000 dollari. Il ribasso porta la correzione totale al 60% rispetto al massimo storico. L'esplosione dei volumi di vendita tocca livelli estremi non registrati dal 2024. Per un primo segnale di inversione il prezzo deve superare 56.000 dollari. La conferma di un minimo ciclico richiede invece il recupero stabile di 63.000. Sotto questi livelli la struttura resta ribassista. Segui per aggiornamenti.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Bitcoin affonda verso il supporto di 49.000 dollari con volumi di vendita record. I livelli chiave da monitorare per una svolta.",
+   "hashtags": [
+    "#Bitcoin",
+    "#BTC",
+    "#Criptovalute",
+    "#Trading",
+    "#AnalisiTecnica",
+    "#Mercati"
+   ]
+  },
+  {
+   "levels": [
+    7300.0,
+    7200.0
+   ],
+   "history": null,
+   "title": "S&P 500 a 7.300 punti: recuperata l'area critica",
+   "hook": "S&P 500 A 7.300",
+   "beats": [
+    {
+     "say": "S&P 500 recupera quota 7.300 dopo aver toccato il ritracciamento del 50%.",
+     "show": "S&P 500 A 7.300",
+     "figure": "7.300"
+    },
+    {
+     "say": "L'indice ha riassorbito rapidamente la precedente zona di rottura.",
+     "show": "RECUPERO RAPIDO",
+     "figure": "50%"
+    },
+    {
+     "say": "Nonostante le forti pressioni macroeconomiche, il mercato azionario mostra una tenuta inattesa.",
+     "show": "Wall Street TIENE",
+     "figure": ""
+    },
+    {
+     "say": "La difesa di 7.300 punti apre la strada verso nuovi massimi di periodo.",
+     "show": "SUPPORTO 7.300",
+     "figure": "7.300"
+    },
+    {
+     "say": "In caso di nuovo indebolimento, il supporto da non perdere scende a 7.200.",
+     "show": "LIVELLO 7.200",
+     "figure": "7.200"
+    },
+    {
+     "say": "Sopra quota 7.300 il quadro resta solido. Segui per aggiornamenti.",
+     "show": "STRUTTURA RIALZISTA",
+     "figure": ""
+    }
+   ],
+   "origin": "Michael Pizzino",
+   "source_video": "Bitcoin's Brutal Sell-Off Could Be Telling Us Something Bigger",
+   "narration": "S&P 500 recupera quota 7.300 dopo aver toccato il ritracciamento del 50%. L'indice ha riassorbito rapidamente la precedente zona di rottura. Nonostante le forti pressioni macroeconomiche, il mercato azionario mostra una tenuta inattesa. La difesa di 7.300 punti apre la strada verso nuovi massimi di periodo. In caso di nuovo indebolimento, il supporto da non perdere scende a 7.200. Sopra quota 7.300 il quadro resta solido. Segui per aggiornamenti.",
+   "ticker": "^GSPC",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "S&P 500 riconquista quota 7.300 punti e difende il 50% di ritracciamento. Ecco lo scenario tecnico.",
+   "hashtags": [
+    "#SP500",
+    "#WallStreet",
+    "#Borsa",
+    "#Azionario",
+    "#Trading",
+    "#Finanza"
+   ]
+  }
+ ],
+ "en": [
+  {
+   "levels": [
+    49000.0,
+    52000.0,
+    56000.0,
+    63000.0
+   ],
+   "history": null,
+   "title": "Bitcoin Drops 14%: Panic Volume at $49,000",
+   "hook": "Bitcoin CRASHES",
+   "beats": [
+    {
+     "say": "Bitcoin plunges nearly 14% into the $49,000 to $52,000 range.",
+     "show": "Bitcoin CRASHES",
+     "figure": "-14%"
+    },
+    {
+     "say": "The sell-off extends total losses to 60% from the all-time high.",
+     "show": "DOWN 60%",
+     "figure": "-60%"
+    },
+    {
+     "say": "Selling volume reached extreme panic levels not seen since 2024.",
+     "show": "RECORD VOLUME",
+     "figure": "2024"
+    },
+    {
+     "say": "A break above $56,000 is required for an early trend shift.",
+     "show": "RESISTANCE $56,000",
+     "figure": "$56,000"
+    },
+    {
+     "say": "Confirming a true cycle low demands reclaiming $63,000.",
+     "show": "TARGET $63,000",
+     "figure": "$63,000"
+    },
+    {
+     "say": "Until resistance breaks, the trend remains down. Follow for updates.",
+     "show": "BEARISH BIAS",
+     "figure": ""
+    }
+   ],
+   "origin": "Michael Pizzino",
+   "source_video": "Bitcoin's Brutal Sell-Off Could Be Telling Us Something Bigger",
+   "narration": "Bitcoin plunges nearly 14% into the $49,000 to $52,000 range. The sell-off extends total losses to 60% from the all-time high. Selling volume reached extreme panic levels not seen since 2024. A break above $56,000 is required for an early trend shift. Confirming a true cycle low demands reclaiming $63,000. Until resistance breaks, the trend remains down. Follow for updates.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Bitcoin touches $49,000 amid record selling volume. Here are the key price levels to watch.",
+   "hashtags": [
+    "#Bitcoin",
+    "#BTC",
+    "#Crypto",
+    "#Trading",
+    "#PriceAction",
+    "#Markets"
+   ]
+  },
+  {
+   "levels": [
+    7300.0,
+    7200.0
+   ],
+   "history": null,
+   "title": "S&P 500 at 7,300: Key Breakdown Zone Reclaimed",
+   "hook": "S&P 500 7,300",
+   "beats": [
+    {
+     "say": "S&P 500 rebounds above 7,300 after defending its 50% retracement level.",
+     "show": "S&P 500 7,300",
+     "figure": "7,300"
+    },
+    {
+     "say": "The index quickly absorbed selling pressure and reclaimed its breakdown zone.",
+     "show": "QUICK REVERSAL",
+     "figure": "50%"
+    },
+    {
+     "say": "Despite macroeconomic headwinds, equities continue to demonstrate unexpected resilience.",
+     "show": "EQUITY STRENGTH",
+     "figure": ""
+    },
+    {
+     "say": "Holding above 7,300 keeps the door open for continuation higher.",
+     "show": "SUPPORT 7,300",
+     "figure": "7,300"
+    },
+    {
+     "say": "If this floor gives way, the next support sits at 7,200.",
+     "show": "NEXT FLOOR 7,200",
+     "figure": "7,200"
+    },
+    {
+     "say": "Staying above 7,300 preserves the bullish structure. Follow for updates.",
+     "show": "BULLISH BIAS",
+     "figure": ""
+    }
+   ],
+   "origin": "Michael Pizzino",
+   "source_video": "Bitcoin's Brutal Sell-Off Could Be Telling Us Something Bigger",
+   "narration": "S&P 500 rebounds above 7,300 after defending its 50% retracement level. The index quickly absorbed selling pressure and reclaimed its breakdown zone. Despite macroeconomic headwinds, equities continue to demonstrate unexpected resilience. Holding above 7,300 keeps the door open for continuation higher. If this floor gives way, the next support sits at 7,200. Staying above 7,300 preserves the bullish structure. Follow for updates.",
+   "ticker": "^GSPC",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "S&P 500 reclaims 7,300 support after holding its 50% retracement. Key levels on the index.",
+   "hashtags": [
+    "#SP500",
+    "#Stocks",
+    "#WallStreet",
+    "#Trading",
+    "#MarketUpdate",
+    "#Economy"
+   ]
+  }
+ ],
+ "carousels": {
+  "it": {
+   "topic": "Sell-off Bitcoin e tenuta azionaria",
+   "caption": "Bitcoin perde quasi il 14% mentre l'S&P 500 difende quota 7.300. Tutti i livelli tecnici chiave da monitorare. Segui per l'aggiornamento di domani.",
+   "sentiment": "bearish",
+   "ticker": "BTC-USD",
+   "slides": [
+    {
+     "title": "Bitcoin crolla del 14%: cosa succede",
+     "body": "I livelli chiave da monitorare tra il panico sulle criptovalute e la tenuta inattesa di Wall Street.",
+     "say": "Un violento sell-off ha colpito i mercati, con perdite a doppia cifra sulle criptovalute mentre Wall Street prova a difendere livelli tecnici decisivi."
+    },
+    {
+     "title": "Volumi record di panico",
+     "body": "Il calo nell'area tra 49.000 e 52.000 dollari porta le perdite al 60% dai massimi, con picchi di volume visti solo nel 2024.",
+     "say": "La discesa verso l'area di 49.000 dollari ha innescato volumi di vendita straordinari, storicamente associati a fasi di capitolazione."
+    },
+    {
+     "title": "Le resistenze di svolta",
+     "body": "Per invertire la rotta serve superare 56.000 dollari. La conferma di un minimo ciclico richiede invece il recupero stabile di 63.000.",
+     "say": "La tendenza di fondo rimane ribassista finché non verranno recuperate le resistenze a 56.000 e 63.000 dollari."
+    },
+    {
+     "title": "Dollaro forte sulle commodity",
+     "body": "La corsa del dollaro frena le materie prime: l'oro testa il supporto a 3.900 dollari mentre il petrolio fatica a quota 88.",
+     "say": "Sui mercati tradizionali la forza del dollaro crea venti contrari per tutte le materie prime, lasciando l'oro sotto pressione e il petrolio bloccato."
+    },
+    {
+     "title": "S&P 500 sopra 7.300",
+     "body": "A Wall Street l'indice recupera la soglia di 7.300 punti, mantenendo intatta la propria struttura rialzista. Segui per l'aggiornamento di domani.",
+     "say": "La tenuta di 7.300 punti sull'indice azionario evita per ora un contagio sistemico. Segui per l'aggiornamento di domani."
+    }
+   ],
+   "hashtags": [
+    "#Bitcoin",
+    "#SP500",
+    "#MercatiFinanziari",
+    "#Trading",
+    "#AnalisiTecnica",
+    "#Cripto",
+    "#Borsa",
+    "#Investimenti"
+   ]
+  },
+  "en": {
+   "topic": "Bitcoin Crash and Equity Resilience",
+   "caption": "Bitcoin slides near 14% as equities defend key support at 7,300. Here are the key levels across markets. Follow for tomorrow's update.",
+   "sentiment": "bearish",
+   "ticker": "BTC-USD",
+   "slides": [
+    {
+     "title": "Bitcoin Drops 14%: Market Turning Point?",
+     "body": "Key technical levels to watch as crypto panics while equities fight to defend critical support.",
+     "say": "A brutal sell-off hit the markets today, sending Bitcoin down double digits while Wall Street battles to hold key support levels."
+    },
+    {
+     "title": "Historic Selling Volume",
+     "body": "The drop into the $49,000 to $52,000 range extends losses to 60% from the highs, triggering volume unseen since 2024.",
+     "say": "Plunging toward $49,000 unleashed extreme panic selling, reaching volume levels historically linked to capitulation phases."
+    },
+    {
+     "title": "Key Resistance Levels Ahead",
+     "body": "Price must clear $56,000 to show early strength, while reclaiming $63,000 is required to confirm a major cycle low.",
+     "say": "The macro trend remains down. Any rebound lacks confirmation until the market breaks and holds above $56,000 and $63,000."
+    },
+    {
+     "title": "Dollar Pressures Commodities",
+     "body": "US dollar strength creates headwinds across assets, leaving gold testing $3,900 support and crude oil capped at $88.",
+     "say": "A surging dollar continues to weigh heavily on commodities, keeping gold on edge near critical support while crude stalls."
+    },
+    {
+     "title": "S&P 500 Defends 7,300",
+     "body": "Equities reclaimed the 7,300 breakdown zone, keeping the broader trend intact despite crypto turmoil. Follow for tomorrow's update.",
+     "say": "Holding above 7,300 points keeps the stock market insulated from broader contagion for now. Follow for tomorrow's update."
+    }
+   ],
+   "hashtags": [
+    "#Bitcoin",
+    "#SP500",
+    "#StockMarket",
+    "#Crypto",
+    "#Trading",
+    "#TechnicalAnalysis",
+    "#Finance",
+    "#Macro"
+   ]
+  }
+ }
+}

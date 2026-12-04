@@ -1026,5 +1026,48 @@
   "tries": 1,
   "title": "Come Ribilancio il mio Portafoglio Rotazionale (con l'AI di @quantaste )",
   "done": true
+ },
+ "HkWemOYpJPQ": {
+  "sent": [
+   "it:s1",
+   "it:s2",
+   "it:s3",
+   "it:c",
+   "it:cv",
+   "en:s1",
+   "en:s2",
+   "en:s3",
+   "en:c",
+   "en:cv"
+  ],
+  "tries": 1,
+  "title": "Bitcoin Collapses: The Unfortunate Truth About This Bear Market...",
+  "done": true
+ },
+ "mLZE5F2J6vc": {
+  "sent": [
+   "it:h",
+   "it:c",
+   "it:cv",
+   "en:h",
+   "en:c",
+   "en:cv"
+  ],
+  "tries": 1,
+  "title": "This 1 Stock is BOOMING!",
+  "done": true
+ },
+ "qfwdW25cy4w": {
+  "sent": [
+   "it:h",
+   "it:c",
+   "it:cv",
+   "en:h",
+   "en:c",
+   "en:cv"
+  ],
+  "tries": 1,
+  "title": "Bitcoin's Brutal Sell-Off Could Be Telling Us Something Bigger",
+  "done": true
  }
 }

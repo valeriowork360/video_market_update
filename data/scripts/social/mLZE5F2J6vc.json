@@ -1,0 +1,694 @@
+{
+ "it": [
+  {
+   "levels": [
+    100.0
+   ],
+   "history": null,
+   "title": "RH crolla del 30%: affare storico o fallimento?",
+   "hook": "RH CROLLA DEL 30%",
+   "beats": [
+    {
+     "say": "RH crolla del 30% in un mese a 98,39 dollari.",
+     "show": "RH CROLLA DEL 30%",
+     "figure": "-30%"
+    },
+    {
+     "say": "La capitalizzazione di mercato è scesa sotto i 2 miliardi di dollari.",
+     "show": "SOTTO 2 MILIARDI",
+     "figure": "2 miliardi $"
+    },
+    {
+     "say": "L'azienda vanta oltre 100 milioni di cassa e un modello snello.",
+     "show": "CASSA SOLIDA",
+     "figure": ""
+    },
+    {
+     "say": "Sopra 100 dollari il potenziale di recupero è di cinque volte.",
+     "show": "LIVELLO CHIAVE 100 $",
+     "figure": "100 $"
+    },
+    {
+     "say": "Se perde il supporto rischia lo zero, ma il premio supera il rischio. Segui per l'aggiornamento.",
+     "show": "RISCHIO E RENDIMENTO",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "This 1 Stock is BOOMING!",
+   "narration": "RH crolla del 30% in un mese a 98,39 dollari. La capitalizzazione di mercato è scesa sotto i 2 miliardi di dollari. L'azienda vanta oltre 100 milioni di cassa e un modello snello. Sopra 100 dollari il potenziale di recupero è di cinque volte. Se perde il supporto rischia lo zero, ma il premio supera il rischio. Segui per l'aggiornamento.",
+   "ticker": "RH",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "RH tocca i minimi storici dopo un calo del 30%. Rischio fallimento o recupero record?",
+   "hashtags": [
+    "#RH",
+    "#azioni",
+    "#wallstreet",
+    "#investimenti",
+    "#trading"
+   ]
+  },
+  {
+   "levels": [
+    55.0,
+    52.0
+   ],
+   "history": null,
+   "title": "Netflix crolla del 44%: i livelli da comprare",
+   "hook": "NETFLIX -44%",
+   "beats": [
+    {
+     "say": "Netflix crolla del 44% nell'ultimo anno a 59,78 dollari.",
+     "show": "NETFLIX -44%",
+     "figure": "-44%"
+    },
+    {
+     "say": "Le vendite fiscali di fine anno stanno schiacciando le quotazioni.",
+     "show": "VENDITE FISCALI",
+     "figure": "59,78 $"
+    },
+    {
+     "say": "Questa pressione stagionale crea uno scollamento totale dai fondamentali.",
+     "show": "OCCASIONE UNICA",
+     "figure": ""
+    },
+    {
+     "say": "Se le vendite spingono il titolo tra 55 e 52 dollari scatta l'accumulo.",
+     "show": "SUPPORTO 52 $",
+     "figure": "52 $"
+    },
+    {
+     "say": "Entrare su questi supporti prepara un forte recupero pluriennale. Segui per l'aggiornamento.",
+     "show": "RECUPERO IN ARRIVO",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "This 1 Stock is BOOMING!",
+   "narration": "Netflix crolla del 44% nell'ultimo anno a 59,78 dollari. Le vendite fiscali di fine anno stanno schiacciando le quotazioni. Questa pressione stagionale crea uno scollamento totale dai fondamentali. Se le vendite spingono il titolo tra 55 e 52 dollari scatta l'accumulo. Entrare su questi supporti prepara un forte recupero pluriennale. Segui per l'aggiornamento.",
+   "ticker": "NFLX",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Netflix perde il 44% tra le vendite di dicembre. I supporti chiave da monitorare.",
+   "hashtags": [
+    "#Netflix",
+    "#NFLX",
+    "#azioni",
+    "#investire",
+    "#finanza"
+   ]
+  },
+  {
+   "levels": [
+    145.0
+   ],
+   "history": null,
+   "title": "e.l.f. Beauty vola del 145%: forza record",
+   "hook": "ELF VOLA DEL 145%",
+   "beats": [
+    {
+     "say": "e.l.f. Beauty guadagna il 145% mentre i listini affondano.",
+     "show": "ELF VOLA DEL 145%",
+     "figure": "+145%"
+    },
+    {
+     "say": "In sei mesi il Nasdaq ha perso l'8% e Bitcoin il 20%.",
+     "show": "Nasdaq GIÙ DELL'8%",
+     "figure": "-8%"
+    },
+    {
+     "say": "Nello stesso arco Celsius sale del 13%, ignorando il panico macroeconomico.",
+     "show": "CELSIUS +13%",
+     "figure": "+13%"
+    },
+    {
+     "say": "La crescita reale dei ricavi sta surclassando ogni timore di mercato.",
+     "show": "CRESCITA REALE",
+     "figure": ""
+    },
+    {
+     "say": "I titoli con margini in espansione vincono anche nelle fasi ribassiste. Segui per l'aggiornamento.",
+     "show": "TITOLI LEADER",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "This 1 Stock is BOOMING!",
+   "narration": "e.l.f. Beauty guadagna il 145% mentre i listini affondano. In sei mesi il Nasdaq ha perso l'8% e Bitcoin il 20%. Nello stesso arco Celsius sale del 13%, ignorando il panico macroeconomico. La crescita reale dei ricavi sta surclassando ogni timore di mercato. I titoli con margini in espansione vincono anche nelle fasi ribassiste. Segui per l'aggiornamento.",
+   "ticker": "ELF",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "e.l.f. Beauty guadagna il 145% in piena fase risk-off. La forza dei titoli growth.",
+   "hashtags": [
+    "#ELF",
+    "#Celsius",
+    "#Nasdaq",
+    "#azioni",
+    "#investimenti"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "USExistingHomeSales",
+    "start": "2007-01",
+    "end": "2011-12"
+   },
+   "title": "Vendite case sotto il 2008: cosa accade ora?",
+   "hook": "PEGGIO DEL 2008",
+   "beats": [
+    {
+     "say": "Le vendite di case negli Stati Uniti sono crollate sotto i minimi del 2008.",
+     "show": "PEGGIO DEL 2008",
+     "figure": "2008"
+    },
+    {
+     "say": "Tra gennaio 2007 e dicembre 2011 il mercato immobiliare rimase congelato per anni.",
+     "show": "CROLLO 2007-2011",
+     "figure": "2007-2011"
+    },
+    {
+     "say": "La popolazione attuale è molto più numerosa, ma le transazioni si sono azzerate.",
+     "show": "POPULATION BOOM",
+     "figure": ""
+    },
+    {
+     "say": "Questa domanda compressa prepara una ripartenza inevitabile nei prossimi tre o quattro anni.",
+     "show": "RIMBALZO IN 3 ANNI",
+     "figure": "3-4 anni"
+    },
+    {
+     "say": "Sulle macerie dei minimi storici si aprono le scommesse contrarian. Segui per l'aggiornamento.",
+     "show": "SVOLTA VICINA",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "This 1 Stock is BOOMING!",
+   "narration": "Le vendite di case negli Stati Uniti sono crollate sotto i minimi del 2008. Tra gennaio 2007 e dicembre 2011 il mercato immobiliare rimase congelato per anni. La popolazione attuale è molto più numerosa, ma le transazioni si sono azzerate. Questa domanda compressa prepara una ripartenza inevitabile nei prossimi tre o quattro anni. Sulle macerie dei minimi storici si aprono le scommesse contrarian. Segui per l'aggiornamento.",
+   "ticker": null,
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Le compravendite immobiliari scendono sotto i livelli della crisi 2008. Arriva il rimbalzo?",
+   "hashtags": [
+    "#immobiliare",
+    "#crisi2008",
+    "#tassi",
+    "#economia",
+    "#macro"
+   ]
+  },
+  {
+   "levels": [
+    5.073
+   ],
+   "history": null,
+   "title": "Rendimento decennale al 5,073%: tocca il picco",
+   "hook": "RENDIMENTO AL 5,073%",
+   "beats": [
+    {
+     "say": "I rendimenti dei titoli a dieci anni sono saliti del 240% al 5,073%.",
+     "show": "RENDIMENTO AL 5,073%",
+     "figure": "5,073%"
+    },
+    {
+     "say": "Questa impennata rappresenta il principale freno per l'intero settore immobiliare.",
+     "show": "PRESSIONE SUI MUTUI",
+     "figure": "+240%"
+    },
+    {
+     "say": "I rendimenti stanno testando i massimi di ciclo dove la pressione economica diventa insostenibile.",
+     "show": "PICCO VICINO",
+     "figure": ""
+    },
+    {
+     "say": "Sotto 5,073% la discesa dei tassi allenterà finalmente i mutui.",
+     "show": "LIVELLO CHIAVE",
+     "figure": "5,073%"
+    },
+    {
+     "say": "Il picco dei rendimenti libererà la ripresa dei consumi e delle case. Segui per l'aggiornamento.",
+     "show": "INVERSIONE IN VISTA",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "This 1 Stock is BOOMING!",
+   "narration": "I rendimenti dei titoli a dieci anni sono saliti del 240% al 5,073%. Questa impennata rappresenta il principale freno per l'intero settore immobiliare. I rendimenti stanno testando i massimi di ciclo dove la pressione economica diventa insostenibile. Sotto 5,073% la discesa dei tassi allenterà finalmente i mutui. Il picco dei rendimenti libererà la ripresa dei consumi e delle case. Segui per l'aggiornamento.",
+   "ticker": "ZN=F",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Il rendimento decennale tocca il 5,073%. Siamo al picco del ciclo dei tassi?",
+   "hashtags": [
+    "#obbligazioni",
+    "#tassi",
+    "#mutui",
+    "#Fed",
+    "#finanza"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Bitcoin scende del 12%: l'impatto sui bilanci",
+   "hook": "Bitcoin GIÙ DEL 12%",
+   "beats": [
+    {
+     "say": "Bitcoin perde il 12% a causa dei timori sul calcolo quantistico.",
+     "show": "Bitcoin GIÙ DEL 12%",
+     "figure": "-12%"
+    },
+    {
+     "say": "Il calo colpisce direttamente le tesorerie aziendali esposte al token.",
+     "show": "BILANCI SOTTO TIRO",
+     "figure": ""
+    },
+    {
+     "say": "Le perdite non realizzate impattano immediatamente sugli utili per azione societari.",
+     "show": "UTILI SOTTO PRESSIONE",
+     "figure": ""
+    },
+    {
+     "say": "Una discesa prolungata riduce anche la spesa discrezionale degli investitori più giovani.",
+     "show": "EFFETTO RICCHEZZA",
+     "figure": ""
+    },
+    {
+     "say": "La volatilità crittografica influenza ormai l'intero sentiment di Wall Street. Segui per l'aggiornamento.",
+     "show": "RISCHIO SISTEMICO",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "This 1 Stock is BOOMING!",
+   "narration": "Bitcoin perde il 12% a causa dei timori sul calcolo quantistico. Il calo colpisce direttamente le tesorerie aziendali esposte al token. Le perdite non realizzate impattano immediatamente sugli utili per azione societari. Una discesa prolungata riduce anche la spesa discrezionale degli investitori più giovani. La volatilità crittografica influenza ormai l'intero sentiment di Wall Street. Segui per l'aggiornamento.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Bitcoin perde il 12% e mette sotto pressione utili aziendali e mercati tradizionali.",
+   "hashtags": [
+    "#Bitcoin",
+    "#crypto",
+    "#bilanci",
+    "#azioni",
+    "#WallStreet"
+   ]
+  }
+ ],
+ "en": [
+  {
+   "levels": [
+    100.0
+   ],
+   "history": null,
+   "title": "RH Drops 30%: Generational Dip or Zero?",
+   "hook": "RH DROPS 30%",
+   "beats": [
+    {
+     "say": "RH drops 30% in a month to $98.39.",
+     "show": "RH DROPS 30%",
+     "figure": "-30%"
+    },
+    {
+     "say": "The market capitalization collapsed below $2 billion under heavy selling.",
+     "show": "CAP UNDER $2B",
+     "figure": "$2B"
+    },
+    {
+     "say": "The company holds nine figures in cash with an asset-light model.",
+     "show": "NINE FIGURES CASH",
+     "figure": ""
+    },
+    {
+     "say": "Holding above $100 targets a multi-year five-times upside.",
+     "show": "KEY LEVEL $100",
+     "figure": "$100"
+    },
+    {
+     "say": "Losing support risks bankruptcy, but the upside outweighs the risk. Follow for tomorrow's update.",
+     "show": "HIGH REWARD SETUP",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "This 1 Stock is BOOMING!",
+   "narration": "RH drops 30% in a month to $98.39. The market capitalization collapsed below $2 billion under heavy selling. The company holds nine figures in cash with an asset-light model. Holding above $100 targets a multi-year five-times upside. Losing support risks bankruptcy, but the upside outweighs the risk. Follow for tomorrow's update.",
+   "ticker": "RH",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "RH drops over 30% into binary territory. Generational buying opportunity or zero?",
+   "hashtags": [
+    "#RH",
+    "#stocks",
+    "#wallstreet",
+    "#investing",
+    "#stockmarket"
+   ]
+  },
+  {
+   "levels": [
+    55.0,
+    52.0
+   ],
+   "history": null,
+   "title": "Netflix Drops 44%: The Key Buy Levels",
+   "hook": "NETFLIX DOWN 44%",
+   "beats": [
+    {
+     "say": "Netflix falls 44% over the year to $59.78.",
+     "show": "NETFLIX DOWN 44%",
+     "figure": "-44%"
+    },
+    {
+     "say": "Aggressive tax-loss selling is pounding the stock before year-end.",
+     "show": "TAX LOSS SELLING",
+     "figure": "$59.78"
+    },
+    {
+     "say": "This seasonal selloff disconnects price from solid underlying performance.",
+     "show": "PRICE DISCONNECT",
+     "figure": ""
+    },
+    {
+     "say": "If selling pushes the stock down to $55 or $52, buyers accumulate.",
+     "show": "BUY ZONE $52",
+     "figure": "$52"
+    },
+    {
+     "say": "Buying at those support levels sets up a massive multi-year rebound. Follow for tomorrow's update.",
+     "show": "LONG TERM UPSIDE",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "This 1 Stock is BOOMING!",
+   "narration": "Netflix falls 44% over the year to $59.78. Aggressive tax-loss selling is pounding the stock before year-end. This seasonal selloff disconnects price from solid underlying performance. If selling pushes the stock down to $55 or $52, buyers accumulate. Buying at those support levels sets up a massive multi-year rebound. Follow for tomorrow's update.",
+   "ticker": "NFLX",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Netflix drops 44% under tax-loss harvesting pressure. The key accumulation targets.",
+   "hashtags": [
+    "#Netflix",
+    "#NFLX",
+    "#stocks",
+    "#investing",
+    "#techstocks"
+   ]
+  },
+  {
+   "levels": [
+    145.0
+   ],
+   "history": null,
+   "title": "e.l.f. Beauty Surges 145%: Defying the Risk-Off",
+   "hook": "ELF SURGES 145%",
+   "beats": [
+    {
+     "say": "e.l.f. Beauty surged 145% while major markets cratered.",
+     "show": "ELF SURGES 145%",
+     "figure": "+145%"
+    },
+    {
+     "say": "Over six months, Nasdaq dropped 8% and Bitcoin slid 20%.",
+     "show": "Nasdaq DOWN 8%",
+     "figure": "-8%"
+    },
+    {
+     "say": "Even Celsius climbed 13%, totally decoupling from broader market fear.",
+     "show": "CELSIUS GAINS 13%",
+     "figure": "+13%"
+    },
+    {
+     "say": "Explosive revenue growth overrides macroeconomic headwinds when execution stays flawless.",
+     "show": "EARNINGS POWER",
+     "figure": ""
+    },
+    {
+     "say": "Proven business execution continues to protect winners during severe market corrections. Follow for tomorrow's update.",
+     "show": "EXECUTION MATTERS",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "This 1 Stock is BOOMING!",
+   "narration": "e.l.f. Beauty surged 145% while major markets cratered. Over six months, Nasdaq dropped 8% and Bitcoin slid 20%. Even Celsius climbed 13%, totally decoupling from broader market fear. Explosive revenue growth overrides macroeconomic headwinds when execution stays flawless. Proven business execution continues to protect winners during severe market corrections. Follow for tomorrow's update.",
+   "ticker": "ELF",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "e.l.f. Beauty gains 145% while Nasdaq falls 8%. Fundamental growth beats macro panic.",
+   "hashtags": [
+    "#ELF",
+    "#growthstocks",
+    "#Nasdaq",
+    "#stocks",
+    "#investing"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "USExistingHomeSales",
+    "start": "2007-01",
+    "end": "2011-12"
+   },
+   "title": "Home Sales Crash Below 2008: What Comes Next?",
+   "hook": "BELOW 2008 LOWS",
+   "beats": [
+    {
+     "say": "US home sales just collapsed below 2008 financial crisis levels.",
+     "show": "BELOW 2008 LOWS",
+     "figure": "2008"
+    },
+    {
+     "say": "From January 2007 to December 2011, existing sales stayed depressed for years.",
+     "show": "THE 2007-2011 CRASH",
+     "figure": "2007-2011"
+    },
+    {
+     "say": "The population grew significantly since then, yet moving activity is frozen.",
+     "show": "FROZEN MARKET",
+     "figure": ""
+    },
+    {
+     "say": "Massive pent-up demand triggers an inevitable turnaround over three to four years.",
+     "show": "3 TO 4 YEARS",
+     "figure": "3-4 years"
+    },
+    {
+     "say": "Contrarian bets on housing recovery are forming at cycle lows. Follow for tomorrow's update.",
+     "show": "HOUSING REBOUND",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "This 1 Stock is BOOMING!",
+   "narration": "US home sales just collapsed below 2008 financial crisis levels. From January 2007 to December 2011, existing sales stayed depressed for years. The population grew significantly since then, yet moving activity is frozen. Massive pent-up demand triggers an inevitable turnaround over three to four years. Contrarian bets on housing recovery are forming at cycle lows. Follow for tomorrow's update.",
+   "ticker": null,
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Existing home sales fall below 2008 crisis levels. Why a major turnaround is setting up.",
+   "hashtags": [
+    "#housingmarket",
+    "#realestate",
+    "#macro",
+    "#economy",
+    "#investing"
+   ]
+  },
+  {
+   "levels": [
+    5.073
+   ],
+   "history": null,
+   "title": "Ten-Year Yield Surges 240%: Hitting 5.073%",
+   "hook": "YIELD AT 5.073%",
+   "beats": [
+    {
+     "say": "Ten-year yield futures spiked 240% over five years to 5.073%.",
+     "show": "YIELD AT 5.073%",
+     "figure": "5.073%"
+    },
+    {
+     "say": "This extreme spike acts as the main roadblock stalling housing activity.",
+     "show": "MORTGAGE PRESSURE",
+     "figure": "+240%"
+    },
+    {
+     "say": "Yields are reaching cycle limits where macroeconomic pressure forces a reversal.",
+     "show": "CYCLE PEAK",
+     "figure": ""
+    },
+    {
+     "say": "If 5.073% marks the high, borrowing costs will finally pull back.",
+     "show": "KEY CEILING 5.073%",
+     "figure": "5.073%"
+    },
+    {
+     "say": "A retreat in yields will reignite housing and retail equities. Follow for tomorrow's update.",
+     "show": "PIVOT AHEAD",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "This 1 Stock is BOOMING!",
+   "narration": "Ten-year yield futures spiked 240% over five years to 5.073%. This extreme spike acts as the main roadblock stalling housing activity. Yields are reaching cycle limits where macroeconomic pressure forces a reversal. If 5.073% marks the high, borrowing costs will finally pull back. A retreat in yields will reignite housing and retail equities. Follow for tomorrow's update.",
+   "ticker": "ZN=F",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Ten-year Treasury yields reach 5.073% after a 240% surge. Peak yields ahead?",
+   "hashtags": [
+    "#treasury",
+    "#bonds",
+    "#interestrates",
+    "#mortgages",
+    "#economy"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Bitcoin Drops 12%: The Corporate Ripple Effect",
+   "hook": "Bitcoin DOWN 12%",
+   "beats": [
+    {
+     "say": "Bitcoin dropped 12% as quantum computing fears rattled the market.",
+     "show": "Bitcoin DOWN 12%",
+     "figure": "-12%"
+    },
+    {
+     "say": "The downturn hits corporate balance sheets holding crypto in treasury reserves.",
+     "show": "TREASURY RESERVES",
+     "figure": ""
+    },
+    {
+     "say": "Unrealized losses flow directly into reported quarterly earnings per share.",
+     "show": "EPS HIT",
+     "figure": ""
+    },
+    {
+     "say": "Prolonged weakness also triggers a negative wealth effect for younger investors.",
+     "show": "WEALTH EFFECT",
+     "figure": ""
+    },
+    {
+     "say": "Crypto asset volatility now directly sways risk sentiment across equities. Follow for tomorrow's update.",
+     "show": "RISK CONTAGION",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "This 1 Stock is BOOMING!",
+   "narration": "Bitcoin dropped 12% as quantum computing fears rattled the market. The downturn hits corporate balance sheets holding crypto in treasury reserves. Unrealized losses flow directly into reported quarterly earnings per share. Prolonged weakness also triggers a negative wealth effect for younger investors. Crypto asset volatility now directly sways risk sentiment across equities. Follow for tomorrow's update.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Bitcoin falls 12% amid quantum concerns, spilling volatility into corporate balance sheets.",
+   "hashtags": [
+    "#Bitcoin",
+    "#crypto",
+    "#earnings",
+    "#markets",
+    "#investing"
+   ]
+  }
+ ],
+ "carousels": {
+  "it": {
+   "topic": "Panico sui mercati e titoli vincenti",
+   "caption": "La divergenza sui mercati crea opportunità storiche tra titoli in saldo e aziende in forte crescita. Segui per l'aggiornamento.",
+   "sentiment": "bullish",
+   "ticker": null,
+   "slides": [
+    {
+     "title": "Mercati spaccati tra crolli e record",
+     "body": "Mentre gli indici vacillano, emergono opportunità storiche e titoli capaci di correre controcorrente.",
+     "say": "Una forte divergenza sta scuotendo i listini, dove le vendite indiscriminate aprono occasioni uniche."
+    },
+    {
+     "title": "RH tra fallimento e recupero",
+     "body": "RH crolla del 30% a 98,39 dollari. Oltre 100 dollari il target di rimbalzo punta a un rialzo di cinque volte.",
+     "say": "Il rivenditore di arredamento affronta pesanti vendite fiscali che aprono una scommessa asimmetrica ad alto rendimento."
+    },
+    {
+     "title": "Sconti fiscali su Netflix",
+     "body": "In ribasso del 44% a 59,78 dollari, il titolo apre zone di accumulo tra 55 e 52 dollari.",
+     "say": "La pressione stagionale di dicembre offre ingressi vantaggiosi prima della ripartenza pluriennale."
+    },
+    {
+     "title": "Immobiliare peggio del 2008",
+     "body": "Le compravendite residenziali sono scese sotto la crisi 2007-2011, accumulando una forte domanda compressa.",
+     "say": "Il blocco delle transazioni riflette livelli storicamente insostenibili che anticipano una decisa inversione."
+    },
+    {
+     "title": "Picco sui rendimenti decennali",
+     "body": "Il rendimento del decennale è volato del 240% al 5,073%, raggiungendo livelli di resistenza critica.",
+     "say": "L'allentamento dei rendimenti dai massimi alleggerirà il costo del credito per famiglie e imprese."
+    },
+    {
+     "title": "La forza dei fondamentali",
+     "body": "Mentre Bitcoin perde il 20% in sei mesi, e.l.f. Beauty guadagna il 145% grazie ai margini in espansione.",
+     "say": "Puntare sulla crescita aziendale solida premia sempre oltre il rumore macroeconomico. Segui per l'aggiornamento."
+    }
+   ],
+   "hashtags": [
+    "#investimenti",
+    "#azioni",
+    "#wallstreet",
+    "#finanza",
+    "#borsa",
+    "#mercati",
+    "#trading",
+    "#tassi"
+   ]
+  },
+  "en": {
+   "topic": "Market Panic and Growth Opportunities",
+   "caption": "Sharp market divergence is opening generational opportunities across oversold equities and resilient growth stocks. Follow for tomorrow's update.",
+   "sentiment": "bullish",
+   "ticker": null,
+   "slides": [
+    {
+     "title": "Market Shock: Winners and Losers Now",
+     "body": "Sharp divergences are opening up between crashing assets and surging growth equities.",
+     "say": "A sharp market divergence is hitting Wall Street as panic selling clashes with massive breakouts."
+    },
+    {
+     "title": "RH Risk vs Reward",
+     "body": "RH dropped 30% to $98.39, offering a five-times recovery if support holds above $100.",
+     "say": "Luxury retailer RH crashed under tax selling, setting up a binary outcome between bankruptcy and a fivefold recovery."
+    },
+    {
+     "title": "Netflix Seasonal Discount",
+     "body": "Down 44% this year to $59.78, tax-loss selling opens buy zones between $55 and $52.",
+     "say": "Year-end tax selling creates an attractive accumulation window before long-term demand resumes."
+    },
+    {
+     "title": "Housing Below 2008 Lows",
+     "body": "Existing home sales plunged below 2007-2011 financial crisis levels despite a significantly larger population.",
+     "say": "Housing sales have dropped below great financial crisis levels, creating pent-up demand ready to release."
+    },
+    {
+     "title": "Yields Near Cycle Peak",
+     "body": "Ten-year Treasury yield surged 240% over five years to 5.073%, creating severe mortgage headwinds.",
+     "say": "Treasury yields reached an extreme ceiling that historically triggers a macro reversal."
+    },
+    {
+     "title": "Growth Defies Market Panic",
+     "body": "While Bitcoin dropped 20% over six months, e.l.f. Beauty rallied 145% on resilient execution.",
+     "say": "Focusing on business execution over market fear reveals the true winners of this cycle. Follow for tomorrow's update."
+    }
+   ],
+   "hashtags": [
+    "#stocks",
+    "#investing",
+    "#wallstreet",
+    "#marketcrash",
+    "#macro",
+    "#economy",
+    "#finance",
+    "#trading"
+   ]
+  }
+ }
+}
