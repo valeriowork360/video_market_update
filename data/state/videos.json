@@ -808,5 +808,32 @@
   "first_seen": "2026-12-04T04:33:43.815522+00:00",
   "tries": 1,
   "done_at": "2026-12-04T04:34:54.083987+00:00"
+ },
+ "3tE5eHp7I5U": {
+  "status": "pending",
+  "attempts": 0,
+  "channel": "Jeremy Lefebvre Clips",
+  "title": "ATTENTION! This Stock is COLLAPSING After Hours",
+  "first_seen": "2026-12-04T07:30:09.857842+00:00",
+  "tries": 1,
+  "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
+ },
+ "U-XmTsaQe3Y": {
+  "status": "pending",
+  "attempts": 0,
+  "channel": "Jeremy Lefebvre Clips",
+  "title": "2027 STOCK MARKET WARNING! Investors Need to See This",
+  "first_seen": "2026-12-04T07:30:10.804003+00:00",
+  "tries": 1,
+  "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
+ },
+ "SEsZQcK2k68": {
+  "status": "pending",
+  "attempts": 0,
+  "channel": "Jeremy Lefebvre Clips",
+  "title": "HUGE UPSIDE POTENTIAL! My December 2026 Stock Picks",
+  "first_seen": "2026-12-04T07:30:17.786216+00:00",
+  "tries": 1,
+  "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
  }
 }
