@@ -754,5 +754,59 @@
   "first_seen": "2026-12-03T11:55:58.054282+00:00",
   "tries": 1,
   "done_at": "2026-12-03T11:56:46.598623+00:00"
+ },
+ "mLZE5F2J6vc": {
+  "status": "done",
+  "attempts": 0,
+  "channel": "Financial Education 2",
+  "title": "This 1 Stock is BOOMING!",
+  "done_at": "2026-12-04T04:33:43.814201+00:00",
+  "duplicate": true,
+  "tries": 1
+ },
+ "v9BH2Z1hDhw": {
+  "status": "pending",
+  "attempts": 0,
+  "channel": "Jeremy Lefebvre Clips",
+  "title": "THIS STOCK Is Setting Up for a MASSIVE RUN! Huge Opportunity",
+  "first_seen": "2026-12-04T04:32:19.047274+00:00",
+  "tries": 1,
+  "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
+ },
+ "0KDPjKvpPFE": {
+  "status": "pending",
+  "attempts": 0,
+  "channel": "Jeremy Lefebvre Clips",
+  "title": "Rip Warren Buffett!",
+  "first_seen": "2026-12-04T04:32:20.139317+00:00",
+  "tries": 1,
+  "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
+ },
+ "mZJxUUBDNBE": {
+  "status": "pending",
+  "attempts": 0,
+  "channel": "Jeremy Lefebvre Clips",
+  "title": "AMD & Palantir Shareholders! Here's What Comes NEXT",
+  "first_seen": "2026-12-04T04:32:27.107799+00:00",
+  "tries": 1,
+  "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
+ },
+ "qfwdW25cy4w": {
+  "status": "done",
+  "attempts": 0,
+  "channel": "Michael Pizzino",
+  "title": "Bitcoin's Brutal Sell-Off Could Be Telling Us Something Bigger",
+  "first_seen": "2026-12-04T04:32:34.070100+00:00",
+  "tries": 1,
+  "done_at": "2026-12-04T04:32:54.504893+00:00"
+ },
+ "HkWemOYpJPQ": {
+  "status": "done",
+  "attempts": 0,
+  "channel": "Jason Pizzino",
+  "title": "Bitcoin Collapses: The Unfortunate Truth About This Bear Market...",
+  "first_seen": "2026-12-04T04:33:43.815522+00:00",
+  "tries": 1,
+  "done_at": "2026-12-04T04:34:54.083987+00:00"
  }
 }

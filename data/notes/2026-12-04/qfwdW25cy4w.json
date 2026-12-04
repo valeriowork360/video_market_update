@@ -1,0 +1,154 @@
+{
+ "market_relevance": 10,
+ "scope": "global",
+ "kind": "market update",
+ "summary": "Michael Pizzino analyzes Bitcoin's severe correction of nearly 14% down to the 49k-52k range and record volume not seen since 2024. He reviews the macro dashboard signals pointing to continued bearish market structure and caution on any bounces. He also evaluates gold, the US dollar, the S&P 500, and crude oil, noting dollar strength and key resistance levels across markets.",
+ "digest_it": "Michael Pizzino analizza il crollo di Bitcoin e la forte volatilità sui mercati globali, invitando alla cautela. Esamina i livelli chiave di supporto per Bitcoin, oro, dollaro USA, S&P 500 e petrolio.",
+ "author_tone": "bearish",
+ "tone_evidence": "He states that until price action reverses above support zones, the trend remains down and bears are in control.",
+ "key_points": [
+  {
+   "point": "Bitcoin crashed roughly 14% in the session, trading down 60% from its all-time high into the 49,000 to 52,000 dollar range.",
+   "timestamp": "00:05"
+  },
+  {
+   "point": "Volume on Bitcoin is at its highest levels since 2024, similar to the August bottom and the peak near 100,000 dollars.",
+   "timestamp": "02:12"
+  },
+  {
+   "point": "Bitcoin needs to hold and break above 56,000 dollars as an early signal of trend change, with major resistance at 63,000 dollars.",
+   "timestamp": "04:06"
+  },
+  {
+   "point": "Gold has pulled back after a 50% bounce and is testing potential support near 3,900 dollars per ounce.",
+   "timestamp": "06:06"
+  },
+  {
+   "point": "The US dollar continues to push higher, creating headwinds for other asset classes as it targets a break beneath 105.",
+   "timestamp": "07:06"
+  },
+  {
+   "point": "S&P 500 is trading above the 50% retracement level and back over the 7,300 breakdown zone, showing early signs of support.",
+   "timestamp": "08:00"
+  },
+  {
+   "point": "Crude oil is trapped in a massive wedge pattern, facing selling pressure near the midpoint around 88 dollars per barrel.",
+   "timestamp": "08:33"
+  }
+ ],
+ "moments": [
+  {
+   "timestamp": "00:05",
+   "topic": "Bitcoin massive sell-off and volume analysis",
+   "claim": "Bitcoin's steep drop and extreme volume signal severe fear and potential market bottom dynamics.",
+   "details": "Bitcoin fell nearly 14% in the session, reaching 60% down from its all-time high into the 49k-52k range. Volume reached levels comparable to the August 2024 bottom and the 100k peak, indicating extreme market fear.",
+   "surprise": "Volume is at levels not seen since 2024.",
+   "kind": "setup",
+   "ticker": "BTC-USD",
+   "scenario": "Price drops to 49k-52k range, must hold and break above 56k for early bullish signals, and reclaim 63k to confirm a major cycle low.",
+   "conclusion": "Trend remains down until price breaks and holds above previous support zones.",
+   "reasoning": "High volume drop -> extreme fear -> potential market bottom precursor (disproved if no trend reversal occurs).",
+   "correlation": "High volume volatility linked to historic market bottoms like August 2024.",
+   "question": "Does this extreme volume mark the ultimate bottom or continued downside?",
+   "levels": [
+    {
+     "value": 49000.0,
+     "label": "low"
+    },
+    {
+     "value": 52000.0,
+     "label": "low"
+    },
+    {
+     "value": 56000.0,
+     "label": "resistance"
+    },
+    {
+     "value": 63000.0,
+     "label": "resistance"
+    }
+   ]
+  },
+  {
+   "timestamp": "06:04",
+   "topic": "Gold and US dollar market dynamics",
+   "claim": "Gold tests its 50% retracement level while the US dollar continues its strong upward trajectory.",
+   "details": "Gold bounced from its 50% level and targets a retest around 3,900 dollars per ounce. Meanwhile, the US dollar pushes higher, creating headwinds for commodities and risk assets.",
+   "surprise": "Gold is holding its 50% retracement despite strong dollar headwinds.",
+   "kind": "correlation",
+   "ticker": "GC=F",
+   "scenario": "Gold holds 50% level, tests 3,900 support, and targets continuation up to 3,700 resistance before reassessing.",
+   "conclusion": "Gold shows corrective strength but requires holding support to validate the uptrend.",
+   "reasoning": "Strong US dollar -> headwinds for commodities -> gold tests support at 3,900 dollars.",
+   "correlation": "US dollar strength directly pressures other asset classes including gold and oil.",
+   "question": "Can gold maintain its support while the US dollar continues to rally?",
+   "levels": [
+    {
+     "value": 3900.0,
+     "label": "support"
+    },
+    {
+     "value": 3700.0,
+     "label": "resistance"
+    },
+    {
+     "value": 105.0,
+     "label": "resistance"
+    }
+   ]
+  },
+  {
+   "timestamp": "07:20",
+   "topic": "S&P 500 and crude oil analysis",
+   "claim": "S&P 500 shows resilience above 7,300 points while crude oil remains constrained within a wedge pattern.",
+   "details": "S&P 500 has reclaimed its 50% level and trades above the 7,300 breakdown zone. Crude oil faces resistance around 88 dollars per barrel inside a broad wedge pattern.",
+   "surprise": "S&P 500 quickly recovered above its breakdown zone.",
+   "kind": "setup",
+   "ticker": "^GSPC",
+   "scenario": "S&P 500 holds 7,300 support to continue higher; crude oil tests midpoint resistance at 88 dollars before potential retest of trendlines.",
+   "conclusion": "Equities look stable above key midpoints, while oil needs a clear breakout from its wedge.",
+   "reasoning": "Index reclaims 50% level -> tests 7,300 support -> signals potential continuation higher.",
+   "correlation": "Equities stabilizing despite macroeconomic pressures.",
+   "question": "Will the stock market hold its midpoint or experience a deeper correction?",
+   "levels": [
+    {
+     "value": 7300.0,
+     "label": "support"
+    },
+    {
+     "value": 7200.0,
+     "label": "support"
+    },
+    {
+     "value": 88.0,
+     "label": "resistance"
+    }
+   ]
+  }
+ ],
+ "tickers": [
+  "BTC-USD",
+  "GC=F",
+  "^GSPC",
+  "CL=F"
+ ],
+ "predictions": [
+  "Bitcoin needs to hold above 56,000 dollars for an early trend change signal.",
+  "Gold is expected to test around 3,900 dollars per ounce if support holds.",
+  "US dollar is looking for a trend change beneath 105 to ease pressure on other assets."
+ ],
+ "catalysts": [],
+ "rumors": [],
+ "curiosities": [],
+ "promo": true,
+ "language": "en",
+ "video_id": "qfwdW25cy4w",
+ "title": "Bitcoin's Brutal Sell-Off Could Be Telling Us Something Bigger",
+ "author": "Michael Pizzino",
+ "url": "https://www.youtube.com/watch?v=qfwdW25cy4w",
+ "published": "2026-12-04T02:17:58+00:00",
+ "duration_min": 10,
+ "partial": false,
+ "analysed_at": "2026-12-04T04:32:54.504497+00:00",
+ "model": "gemini-3.5-flash-lite"
+}
