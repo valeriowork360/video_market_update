@@ -1123,5 +1123,31 @@
   "tries": 1,
   "title": "ROBA FOLLE, PARLIAMONE | 0xFriday | 4 Dicembre 2026",
   "done": true
+ },
+ "3tE5eHp7I5U": {
+  "sent": [
+   "it:h",
+   "it:c",
+   "it:cv",
+   "en:h",
+   "en:c",
+   "en:cv"
+  ],
+  "tries": 1,
+  "title": "ATTENTION! This Stock is COLLAPSING After Hours",
+  "done": true
+ },
+ "U-XmTsaQe3Y": {
+  "sent": [
+   "it:h",
+   "it:c",
+   "it:cv",
+   "en:h",
+   "en:c",
+   "en:cv"
+  ],
+  "tries": 1,
+  "title": "2027 STOCK MARKET WARNING! Investors Need to See This",
+  "done": true
  }
 }

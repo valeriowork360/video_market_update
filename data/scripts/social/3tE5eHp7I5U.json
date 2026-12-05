@@ -1,0 +1,496 @@
+{
+ "it": [
+  {
+   "levels": [
+    8000.0
+   ],
+   "history": {
+    "symbol": "^GSPC",
+    "start": "2022-01",
+    "end": "2022-10"
+   },
+   "title": "S&P 500 verso 8.000: la lezione del crollo 2022",
+   "hook": "S&P 500 A 8.000",
+   "beats": [
+    {
+     "say": "S&P 500 punta a un rialzo del 20% dopo la fase correttiva.",
+     "show": "S&P 500 A 8.000",
+     "figure": "8.000"
+    },
+    {
+     "say": "I mercati testano la pazienza degli investitori prima di avviare nuovi cicli espansivi.",
+     "show": "TEST DI PAZIENZA",
+     "figure": ""
+    },
+    {
+     "say": "Tra gennaio e ottobre 2022 l'indice è crollato da 4.677 a 3.583 punti.",
+     "show": "CROLLO DEL 23%",
+     "figure": "-23%"
+    },
+    {
+     "say": "Quel ribasso del 23% in nove mesi ha eliminato l'eccesso aprendo a massimi storici.",
+     "show": "MINIMO A 3.583",
+     "figure": "3.583"
+    },
+    {
+     "say": "Anche oggi un ritracciamento del 10% o 15% prepara la strada verso quota 8.000.",
+     "show": "RITRACCIAMENTO IN CORSO",
+     "figure": "-15%"
+    },
+    {
+     "say": "Le correzioni prolungate offrono i migliori punti di accumulazione sul lungo termine. Segui per l'aggiornamento di domani.",
+     "show": "TARGET FINALE",
+     "figure": "8.000"
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "ATTENTION! This Stock is COLLAPSING After Hours",
+   "narration": "S&P 500 punta a un rialzo del 20% dopo la fase correttiva. I mercati testano la pazienza degli investitori prima di avviare nuovi cicli espansivi. Tra gennaio e ottobre 2022 l'indice è crollato da 4.677 a 3.583 punti. Quel ribasso del 23% in nove mesi ha eliminato l'eccesso aprendo a massimi storici. Anche oggi un ritracciamento del 10% o 15% prepara la strada verso quota 8.000. Le correzioni prolungate offrono i migliori punti di accumulazione sul lungo termine. Segui per l'aggiornamento di domani.",
+   "ticker": "^GSPC",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "La correzione dell'S&P 500 ricalca la dinamica del 2022 verso nuovi massimi storici.",
+   "hashtags": [
+    "#SP500",
+    "#borsa",
+    "#investimenti",
+    "#trading",
+    "#wallstreet"
+   ]
+  },
+  {
+   "levels": [
+    20.0
+   ],
+   "history": null,
+   "title": "VIX sotto 20: il segnale per Bitcoin e Nasdaq",
+   "hook": "VIX SOTTO 20",
+   "beats": [
+    {
+     "say": "VIX sotto 20 darà il via al prossimo rally simultaneo di Bitcoin e Nasdaq.",
+     "show": "VIX SOTTO 20",
+     "figure": "20"
+    },
+    {
+     "say": "La correlazione tra tecnologia e asset digitali rimane al massimo nei punti di svolta.",
+     "show": "CORRELAZIONE ATTIVA",
+     "figure": ""
+    },
+    {
+     "say": "Il settore crypto ha retto gli attacchi operativi e l'esposizione istituzionale sta cambiando.",
+     "show": "RESILIENZA CRYPTO",
+     "figure": ""
+    },
+    {
+     "say": "La discesa della volatilità sotto 20 confermerà l'inversione di rischio dei mercati.",
+     "show": "LIVELLO CHIAVE 20",
+     "figure": "20"
+    },
+    {
+     "say": "Il ritorno al risk-on prepara guadagni a doppia cifra per entrambi i comparti. Segui per l'aggiornamento di domani.",
+     "show": "RALLY IN ARRIVO",
+     "figure": "+20%"
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "ATTENTION! This Stock is COLLAPSING After Hours",
+   "narration": "VIX sotto 20 darà il via al prossimo rally simultaneo di Bitcoin e Nasdaq. La correlazione tra tecnologia e asset digitali rimane al massimo nei punti di svolta. Il settore crypto ha retto gli attacchi operativi e l'esposizione istituzionale sta cambiando. La discesa della volatilità sotto 20 confermerà l'inversione di rischio dei mercati. Il ritorno al risk-on prepara guadagni a doppia cifra per entrambi i comparti. Segui per l'aggiornamento di domani.",
+   "ticker": "BTC-USD",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Il calo dell'indice VIX sotto 20 segnerà la ripartenza coordinata per Bitcoin e Nasdaq.",
+   "hashtags": [
+    "#Bitcoin",
+    "#Nasdaq",
+    "#VIX",
+    "#criptovalute",
+    "#investimenti"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Salesforce: interessi su del 600% per i buyback",
+   "hook": "INTERESSI +600%",
+   "beats": [
+    {
+     "say": "Salesforce registra spese per interessi balzate del 600% a 467 milioni di dollari.",
+     "show": "INTERESSI +600%",
+     "figure": "+600%"
+    },
+    {
+     "say": "Ricavi e margine lordo crescono del 13%, ma l'indebitamento pesa sui conti.",
+     "show": "RICAVI +13%",
+     "figure": "+13%"
+    },
+    {
+     "say": "L'azienda ha emesso debito massiccio per finanziare il riacquisto delle proprie azioni.",
+     "show": "DEBITO PER BUYBACK",
+     "figure": "467M $"
+    },
+    {
+     "say": "I buyback sostengono l'utile per azione, ma il costo del capitale resta un freno immediato.",
+     "show": "UTILE DILUITO",
+     "figure": ""
+    },
+    {
+     "say": "Il modello regge sul lungo termine, ma il peso del debito richiederà prudenza. Segui per l'aggiornamento di domani.",
+     "show": "IMPATTO DEBITO",
+     "figure": "467M $"
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "ATTENTION! This Stock is COLLAPSING After Hours",
+   "narration": "Salesforce registra spese per interessi balzate del 600% a 467 milioni di dollari. Ricavi e margine lordo crescono del 13%, ma l'indebitamento pesa sui conti. L'azienda ha emesso debito massiccio per finanziare il riacquisto delle proprie azioni. I buyback sostengono l'utile per azione, ma il costo del capitale resta un freno immediato. Il modello regge sul lungo termine, ma il peso del debito richiederà prudenza. Segui per l'aggiornamento di domani.",
+   "ticker": "CRM",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Le spese per interessi di Salesforce aumentano del 600% dopo il massiccio debito contratto per i buyback.",
+   "hashtags": [
+    "#Salesforce",
+    "#azioni",
+    "#finanza",
+    "#wallstreet",
+    "#trimestrali"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Salesforce: record di 7,2 miliardi di unità AI",
+   "hook": "7,2 MILIARDI AI",
+   "beats": [
+    {
+     "say": "Salesforce raggiunge 7,2 miliardi di Agentic Work Units nel trimestre.",
+     "show": "7,2 MILIARDI AI",
+     "figure": "7,2 MLD"
+    },
+    {
+     "say": "L'adozione degli agenti di intelligenza artificiale è quasi raddoppiata rispetto ai 4 miliardi precedenti.",
+     "show": "CRESCITA RADDOPPIATA",
+     "figure": "4 MLD"
+    },
+    {
+     "say": "Questo volume operativo riflette l'automazione su larga scala nei processi aziendali.",
+     "show": "AGENTI AZIENDALI",
+     "figure": ""
+    },
+    {
+     "say": "L'effetto sui ricavi non sarà immediato nei prossimi trimestri ma espande la redditività futura.",
+     "show": "SCALABILITÀ FUTURA",
+     "figure": ""
+    },
+    {
+     "say": "La scalabilità dell'intelligenza artificiale autonoma garantisce la crescita del modello aziendale. Segui per l'aggiornamento di domani.",
+     "show": "MODELLO SOLIDO",
+     "figure": "7,2 MLD"
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "ATTENTION! This Stock is COLLAPSING After Hours",
+   "narration": "Salesforce raggiunge 7,2 miliardi di Agentic Work Units nel trimestre. L'adozione degli agenti di intelligenza artificiale è quasi raddoppiata rispetto ai 4 miliardi precedenti. Questo volume operativo riflette l'automazione su larga scala nei processi aziendali. L'effetto sui ricavi non sarà immediato nei prossimi trimestri ma espande la redditività futura. La scalabilità dell'intelligenza artificiale autonoma garantisce la crescita del modello aziendale. Segui per l'aggiornamento di domani.",
+   "ticker": "CRM",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Le unità operative di intelligenza artificiale su Salesforce salgono a 7,2 miliardi in un solo trimestre.",
+   "hashtags": [
+    "#Salesforce",
+    "#AI",
+    "#intelligenzaintelligente",
+    "#tech",
+    "#investimenti"
+   ]
+  }
+ ],
+ "en": [
+  {
+   "levels": [
+    8000.0
+   ],
+   "history": {
+    "symbol": "^GSPC",
+    "start": "2022-01",
+    "end": "2022-10"
+   },
+   "title": "S&P 500 to 8,000: The 2022 Crash Blueprint",
+   "hook": "S&P 500 TO 8,000",
+   "beats": [
+    {
+     "say": "S&P 500 targets a 20% surge toward 8,000 points after this correction.",
+     "show": "S&P 500 TO 8,000",
+     "figure": "8,000"
+    },
+    {
+     "say": "Extended drawdowns test investor discipline before launching major recoveries.",
+     "show": "PATIENCE TEST",
+     "figure": ""
+    },
+    {
+     "say": "Between January and October 2022, the index dropped from 4,677 to 3,583.",
+     "show": "DROP OF 23%",
+     "figure": "-23%"
+    },
+    {
+     "say": "That 23% fall over nine months wiped out retail excess before a historic bull run.",
+     "show": "LOW AT 3,583",
+     "figure": "3,583"
+    },
+    {
+     "say": "A potential pullback of 10% to 15% today sets up the next explosive leg.",
+     "show": "15% PULLBACK",
+     "figure": "-15%"
+    },
+    {
+     "say": "Disciplined accumulation during extended drawdowns yields the highest multi-year returns. Follow for tomorrow's update.",
+     "show": "MAJOR HIGHS AHEAD",
+     "figure": "+20%"
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "ATTENTION! This Stock is COLLAPSING After Hours",
+   "narration": "S&P 500 targets a 20% surge toward 8,000 points after this correction. Extended drawdowns test investor discipline before launching major recoveries. Between January and October 2022, the index dropped from 4,677 to 3,583. That 23% fall over nine months wiped out retail excess before a historic bull run. A potential pullback of 10% to 15% today sets up the next explosive leg. Disciplined accumulation during extended drawdowns yields the highest multi-year returns. Follow for tomorrow's update.",
+   "ticker": "^GSPC",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "The S&P 500 mirrors the 2022 cycle, setting up long-term targets near 8,000.",
+   "hashtags": [
+    "#SP500",
+    "#stockmarket",
+    "#investing",
+    "#stocks",
+    "#macro"
+   ]
+  },
+  {
+   "levels": [
+    20.0
+   ],
+   "history": null,
+   "title": "VIX Under 20: The Trigger for Bitcoin and Nasdaq",
+   "hook": "VIX BELOW 20",
+   "beats": [
+    {
+     "say": "VIX dropping below 20 will trigger the next joint rally for Bitcoin and Nasdaq.",
+     "show": "VIX BELOW 20",
+     "figure": "20"
+    },
+    {
+     "say": "Crypto and tech turning points align closely when market volatility peaks.",
+     "show": "CORRELATION HOLDS",
+     "figure": ""
+    },
+    {
+     "say": "Digital assets showed exceptional resilience while institutions rebalanced their exposure.",
+     "show": "CRYPTO RESILIENCE",
+     "figure": ""
+    },
+    {
+     "say": "A confirmed break under 20 on the volatility index signals institutional risk-on.",
+     "show": "KEY LEVEL 20",
+     "figure": "20"
+    },
+    {
+     "say": "Both markets are positioned for double-digit expansions. Follow for tomorrow's update.",
+     "show": "DOUBLE DIGIT RALLY",
+     "figure": "+20%"
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "ATTENTION! This Stock is COLLAPSING After Hours",
+   "narration": "VIX dropping below 20 will trigger the next joint rally for Bitcoin and Nasdaq. Crypto and tech turning points align closely when market volatility peaks. Digital assets showed exceptional resilience while institutions rebalanced their exposure. A confirmed break under 20 on the volatility index signals institutional risk-on. Both markets are positioned for double-digit expansions. Follow for tomorrow's update.",
+   "ticker": "BTC-USD",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "A VIX drop below 20 confirms the setup for simultaneous rallies in Bitcoin and Nasdaq.",
+   "hashtags": [
+    "#Bitcoin",
+    "#Nasdaq",
+    "#VIX",
+    "#crypto",
+    "#investing"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Salesforce Interest Surges 600%: The Buyback Cost",
+   "hook": "INTEREST +600%",
+   "beats": [
+    {
+     "say": "Salesforce interest expense surged nearly 600% to $467 million this quarter.",
+     "show": "INTEREST +600%",
+     "figure": "+600%"
+    },
+    {
+     "say": "Revenue and gross profit both expanded by 13%, but debt load skyrocketed.",
+     "show": "REVENUE +13%",
+     "figure": "+13%"
+    },
+    {
+     "say": "The company issued heavy debt specifically to finance aggressive share repurchases.",
+     "show": "DEBT FINANCED",
+     "figure": "$467M"
+    },
+    {
+     "say": "Share count reduction boosted diluted earnings, masking flat net income.",
+     "show": "EPS BOOST",
+     "figure": ""
+    },
+    {
+     "say": "The long-term business model remains solid, but borrowing costs pose near-term hurdles. Follow for tomorrow's update.",
+     "show": "DEBT BURDEN",
+     "figure": "$467M"
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "ATTENTION! This Stock is COLLAPSING After Hours",
+   "narration": "Salesforce interest expense surged nearly 600% to $467 million this quarter. Revenue and gross profit both expanded by 13%, but debt load skyrocketed. The company issued heavy debt specifically to finance aggressive share repurchases. Share count reduction boosted diluted earnings, masking flat net income. The long-term business model remains solid, but borrowing costs pose near-term hurdles. Follow for tomorrow's update.",
+   "ticker": "CRM",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Salesforce faces nearly $467 million in interest expenses following debt-financed share buybacks.",
+   "hashtags": [
+    "#Salesforce",
+    "#stocks",
+    "#earnings",
+    "#buybacks",
+    "#techstocks"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Salesforce Hits 7.2B AI Units: Agent Growth Doubled",
+   "hook": "7.2B AI UNITS",
+   "beats": [
+    {
+     "say": "Salesforce Agentic Work Units hit 7.2 billion, almost doubling in a single quarter.",
+     "show": "7.2B AI UNITS",
+     "figure": "7.2B"
+    },
+    {
+     "say": "Volume surged from 4 billion previously, proving massive enterprise AI adoption.",
+     "show": "UP FROM 4B",
+     "figure": "4.0B"
+    },
+    {
+     "say": "These units measure real tasks automated across enterprise customer workflows.",
+     "show": "TASK AUTOMATION",
+     "figure": ""
+    },
+    {
+     "say": "This transition will not alter immediate quarterly revenues, but builds enormous long-term leverage.",
+     "show": "FUTURE LEVERAGE",
+     "figure": ""
+    },
+    {
+     "say": "Autonomous agent scale confirms the durability of enterprise software demand. Follow for tomorrow's update.",
+     "show": "LONG TERM WIN",
+     "figure": "7.2B"
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "ATTENTION! This Stock is COLLAPSING After Hours",
+   "narration": "Salesforce Agentic Work Units hit 7.2 billion, almost doubling in a single quarter. Volume surged from 4 billion previously, proving massive enterprise AI adoption. These units measure real tasks automated across enterprise customer workflows. This transition will not alter immediate quarterly revenues, but builds enormous long-term leverage. Autonomous agent scale confirms the durability of enterprise software demand. Follow for tomorrow's update.",
+   "ticker": "CRM",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Salesforce Agentic Work Units climbed from 4 billion to 7.2 billion, signaling long-term enterprise AI growth.",
+   "hashtags": [
+    "#Salesforce",
+    "#AI",
+    "#software",
+    "#stocks",
+    "#enterprise"
+   ]
+  }
+ ],
+ "carousels": {
+  "it": {
+   "topic": "S&P 500 e Svolta Mercati",
+   "caption": "Dalla trimestrale di Salesforce ai cicli storici dell'S&P 500 fino alla soglia chiave del VIX. Ecco i numeri da monitorare. Segui per l'aggiornamento di domani.",
+   "sentiment": "bullish",
+   "ticker": "^GSPC",
+   "slides": [
+    {
+     "title": "S&P 500 A 8.000 Punti",
+     "body": "I drawdown storici creano le basi per i maggiori rialzi pluriennali di borsa.",
+     "say": "Il mercato azionario sta completando una fase correttiva che ricalca i cicli storici più importanti."
+    },
+    {
+     "title": "Il Parallelo del 2022",
+     "body": "Tra gennaio e ottobre 2022 l'indice perse il 23% scendendo a 3.583 punti prima di un potente rally.",
+     "say": "Nel 2022 servirono nove mesi di correzione per azzerare l'euforia prima di segnare nuovi massimi."
+    },
+    {
+     "title": "Salesforce Tra Debito e AI",
+     "body": "Le spese per interessi sono balzate del 600% a 467 milioni di dollari per finanziare buyback azionari.",
+     "say": "Sul fronte aziendale, i riacquisti di azioni hanno spinto il debito mentre i ricavi sono saliti del 13%."
+    },
+    {
+     "title": "7,2 Miliardi di Unità AI",
+     "body": "Le Agentic Work Units sono quasi raddoppiate da 4 miliardi, confermando l'adozione tecnologica aziendale.",
+     "say": "L'adozione degli agenti digitali autonomi accelera, garantendo scalabilità economica per i prossimi anni."
+    },
+    {
+     "title": "VIX a Quota 20",
+     "body": "La discesa dell'indice di volatilità sotto 20 confermerà la svolta simultanea di Nasdaq e crypto.",
+     "say": "La liquidità istituzionale attende il calo della volatilità sotto 20 per innescare nuovi acquisti. Segui per l'aggiornamento di domani."
+    }
+   ],
+   "hashtags": [
+    "#SP500",
+    "#Salesforce",
+    "#VIX",
+    "#Bitcoin",
+    "#investimenti",
+    "#borse",
+    "#trading",
+    "#wallstreet"
+   ]
+  },
+  "en": {
+   "topic": "S&P 500 and Market Turning Points",
+   "caption": "From Salesforce debt metrics to the 2022 S&P 500 blueprint and key VIX levels. Here is the full breakdown. Follow for tomorrow's update.",
+   "sentiment": "bullish",
+   "ticker": "^GSPC",
+   "slides": [
+    {
+     "title": "S&P 500 Targets 8,000",
+     "body": "Historical drawdowns consistently set up the strongest multi-year equity expansions.",
+     "say": "Major market drawdowns are testing sentiment, paving the way for the next cyclical advance."
+    },
+    {
+     "title": "The 2022 Cycle Blueprint",
+     "body": "From January to October 2022 the index fell 23% to 3,583 points before initiating a multi-year recovery.",
+     "say": "In 2022 a nine-month decline cleared out speculation and preceded massive historical highs."
+    },
+    {
+     "title": "Salesforce Buyback Debt Burden",
+     "body": "Quarterly interest expenses surged roughly 600% to $467 million due to aggressive debt-funded buybacks.",
+     "say": "Corporate balance sheets show heavy borrowing for share repurchases despite steady top-line growth."
+    },
+    {
+     "title": "7.2 Billion AI Work Units",
+     "body": "Agentic Work Units surged from 4 billion to 7.2 billion, signaling long-term enterprise adoption.",
+     "say": "Operational AI metrics doubled in one quarter, building solid structural leverage for enterprise software."
+    },
+    {
+     "title": "VIX Level 20 Trigger",
+     "body": "A confirmed decline below 20 triggers simultaneous upside momentum for tech and digital assets.",
+     "say": "A drop below 20 confirms the shift back to institutional risk-taking. Follow for tomorrow's update."
+    }
+   ],
+   "hashtags": [
+    "#SP500",
+    "#Salesforce",
+    "#VIX",
+    "#Bitcoin",
+    "#investing",
+    "#stockmarket",
+    "#stocks",
+    "#finance"
+   ]
+  }
+ }
+}

@@ -1,0 +1,624 @@
+{
+ "it": [
+  {
+   "levels": [],
+   "history": {
+    "symbol": "QQQ",
+    "start": "2022-01",
+    "end": "2022-10"
+   },
+   "title": "Nasdaq a confronto: crollo o correzione?",
+   "hook": "Nasdaq CORREZIONE",
+   "beats": [
+    {
+     "say": "Il Nasdaq non sta affrontando un vero crollo del mercato.",
+     "show": "Nasdaq CORREZIONE",
+     "figure": "-31%"
+    },
+    {
+     "say": "Tra gennaio e ottobre 2022 l'indice ha toccato il massimo a 369 punti prima di scendere al minimo di 255.",
+     "show": "MASSIMO 2022",
+     "figure": "369"
+    },
+    {
+     "say": "Quella fase ribassista ha registrato una perdita del 31% spalmata su nove mesi di contrattazioni.",
+     "show": "CALO 9 MESI",
+     "figure": "-31%"
+    },
+    {
+     "say": "La flessione attuale è molto più contenuta rispetto alle violente vendite viste allora.",
+     "show": "CONFRONTO OGGI",
+     "figure": ""
+    },
+    {
+     "say": "I pullback in corso rientrano nella normale dinamica ciclica dei titoli tecnologici.",
+     "show": "TREND CICLICO",
+     "figure": ""
+    },
+    {
+     "say": "Senza una rottura dei minimi storici si tratta di correzione, non di crash. Segui per l'aggiornamento.",
+     "show": "NON È CRASH",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "2027 STOCK MARKET WARNING! Investors Need to See This",
+   "narration": "Il Nasdaq non sta affrontando un vero crollo del mercato. Tra gennaio e ottobre 2022 l'indice ha toccato il massimo a 369 punti prima di scendere al minimo di 255. Quella fase ribassista ha registrato una perdita del 31% spalmata su nove mesi di contrattazioni. La flessione attuale è molto più contenuta rispetto alle violente vendite viste allora. I pullback in corso rientrano nella normale dinamica ciclica dei titoli tecnologici. Senza una rottura dei minimi storici si tratta di correzione, non di crash. Segui per l'aggiornamento.",
+   "ticker": "QQQ",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Il confronto tra la discesa del 2022 e i movimenti attuali del Nasdaq mostra che siamo davanti a una normale correzione tecnica.",
+   "hashtags": [
+    "#nasdaq",
+    "#qqq",
+    "#wallstreet",
+    "#investimenti",
+    "#trading",
+    "#borse"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "^GSPC",
+    "start": "2024-12",
+    "end": "2024-12"
+   },
+   "title": "S&P 500 a 5.882: le stime errate delle banche",
+   "hook": "S&P 500 RALLY",
+   "beats": [
+    {
+     "say": "L'indice S&P 500 ha smentito le previsioni più prudenti delle grandi istituzioni.",
+     "show": "S&P 500 RALLY",
+     "figure": "5.882"
+    },
+    {
+     "say": "Le banche d'affari stimavano una chiusura di fine anno compresa tra 4.200 e 4.700 punti.",
+     "show": "TARGET PREVISTI",
+     "figure": "4.200"
+    },
+    {
+     "say": "A dicembre 2024 il mercato ha invece segnato il massimo a 6.090 per poi assestarsi sul minimo a 5.882.",
+     "show": "PICCO DICEMBRE",
+     "figure": "6.090"
+    },
+    {
+     "say": "La flessione mensile del 3% non ha intaccato il rialzo partito da quota 4.697.",
+     "show": "CALO MENSILE",
+     "figure": "-3%"
+    },
+    {
+     "say": "I modelli econometrici a breve termine tendono a sottostimare la forza dei trend rialzisti.",
+     "show": "MODELLI ERRATI",
+     "figure": ""
+    },
+    {
+     "say": "I target statici ignorano la resilienza strutturale dei mercati. Segui per l'aggiornamento.",
+     "show": "TREND FORTE",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "2027 STOCK MARKET WARNING! Investors Need to See This",
+   "narration": "L'indice S&P 500 ha smentito le previsioni più prudenti delle grandi istituzioni. Le banche d'affari stimavano una chiusura di fine anno compresa tra 4.200 e 4.700 punti. A dicembre 2024 il mercato ha invece segnato il massimo a 6.090 per poi assestarsi sul minimo a 5.882. La flessione mensile del 3% non ha intaccato il rialzo partito da quota 4.697. I modelli econometrici a breve termine tendono a sottostimare la forza dei trend rialzisti. I target statici ignorano la resilienza strutturale dei mercati. Segui per l'aggiornamento.",
+   "ticker": "^GSPC",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Le previsioni pessimistiche su S&P 500 sono state ampiamente battute dalla chiusura a 5.882 punti.",
+   "hashtags": [
+    "#sp500",
+    "#wallstreet",
+    "#finanza",
+    "#investire",
+    "#borsausa",
+    "#azioni"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Nvidia -37%: vendite fiscali sui chip",
+   "hook": "Nvidia -37%",
+   "beats": [
+    {
+     "say": "Nvidia cede il 37% dai massimi storici dell'anno.",
+     "show": "Nvidia -37%",
+     "figure": "-37%"
+    },
+    {
+     "say": "Anche Broadcom perde il 35% e Micron arretra del 45% dai rispettivi picchi.",
+     "show": "CHIP IN CALO",
+     "figure": "-35%"
+    },
+    {
+     "say": "Questi ribassi innescano massicce vendite per realizzare minusvalenze fiscali entro fine mese.",
+     "show": "PRESSIONE FISCALE",
+     "figure": ""
+    },
+    {
+     "say": "La pressione sui titoli tech potrebbe accelerare finché non si esauriranno i ribilanciamenti.",
+     "show": "RISCHIO VENDITE",
+     "figure": ""
+    },
+    {
+     "say": "La debolezza crea sconti ma richiede cautela operativa. Segui per l'aggiornamento.",
+     "show": "OCCHIO AI CHIP",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "2027 STOCK MARKET WARNING! Investors Need to See This",
+   "narration": "Nvidia cede il 37% dai massimi storici dell'anno. Anche Broadcom perde il 35% e Micron arretra del 45% dai rispettivi picchi. Questi ribassi innescano massicce vendite per realizzare minusvalenze fiscali entro fine mese. La pressione sui titoli tech potrebbe accelerare finché non si esauriranno i ribilanciamenti. La debolezza crea sconti ma richiede cautela operativa. Segui per l'aggiornamento.",
+   "ticker": "NVDA",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "I forti cali dai massimi su Nvidia, Broadcom e Micron alimentano le vendite fiscali di fine anno.",
+   "hashtags": [
+    "#nvidia",
+    "#nvda",
+    "#semiconduttori",
+    "#tech",
+    "#azioni",
+    "#borsa"
+   ]
+  },
+  {
+   "levels": [
+    59052.0
+   ],
+   "history": null,
+   "title": "Bitcoin a 59.052 $: compratori assenti",
+   "hook": "Bitcoin 59.052 $",
+   "beats": [
+    {
+     "say": "Bitcoin scambia a 59.052 dollari senza segnali di ripartenza.",
+     "show": "Bitcoin 59.052 $",
+     "figure": "59.052 $"
+    },
+    {
+     "say": "La criptovaluta perde oltre il 35% dall'inizio dell'anno solare.",
+     "show": "CALO ANNUALE",
+     "figure": "-35%"
+    },
+    {
+     "say": "Nonostante l'assenza di panico mancano ordini aggressivi di acquisto sul book.",
+     "show": "MANCANO ORDINI",
+     "figure": ""
+    },
+    {
+     "say": "Il livello di 59.000 dollari rappresenta l'area cardine per evitare un'ulteriore discesa.",
+     "show": "LIVELLO CHIAVE",
+     "figure": "59.000 $"
+    },
+    {
+     "say": "Senza propensione al rischio il trend rimane debole. Segui per l'aggiornamento.",
+     "show": "TREND DEBOLE",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "2027 STOCK MARKET WARNING! Investors Need to See This",
+   "narration": "Bitcoin scambia a 59.052 dollari senza segnali di ripartenza. La criptovaluta perde oltre il 35% dall'inizio dell'anno solare. Nonostante l'assenza di panico mancano ordini aggressivi di acquisto sul book. Il livello di 59.000 dollari rappresenta l'area cardine per evitare un'ulteriore discesa. Senza propensione al rischio il trend rimane debole. Segui per l'aggiornamento.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Bitcoin naviga attorno ai 59.052 dollari con volumi in acquisto scarsi e una flessione del 35% da inizio anno.",
+   "hashtags": [
+    "#bitcoin",
+    "#btc",
+    "#criptovalute",
+    "#crypto",
+    "#tradingcrypto",
+    "#mercati"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Nasdaq a dicembre: statistica positiva al 70%",
+   "hook": "STATISTICA 70%",
+   "beats": [
+    {
+     "say": "Il Nasdaq a dicembre registra rendimenti positivi nel 70% dei casi.",
+     "show": "STATISTICA 70%",
+     "figure": "70%"
+    },
+    {
+     "say": "Negli ultimi dieci anni l'ETF sul Nasdaq ha chiuso in negativo solo tre volte.",
+     "show": "3 SU 10 IN ROSSO",
+     "figure": "3"
+    },
+    {
+     "say": "Il pessimismo di breve termine si scontra con la stagionalità favorevole di fine anno.",
+     "show": "PESSIMISMO CONTRO",
+     "figure": ""
+    },
+    {
+     "say": "La finestra stagionale offre storicamente supporto alle quotazioni dopo le correzioni autunnali.",
+     "show": "SPINTA DI FINE ANNO",
+     "figure": ""
+    },
+    {
+     "say": "I dati storici continuano a premiare la pazienza. Segui per l'aggiornamento.",
+     "show": "OCCHIO AL TREND",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "2027 STOCK MARKET WARNING! Investors Need to See This",
+   "narration": "Il Nasdaq a dicembre registra rendimenti positivi nel 70% dei casi. Negli ultimi dieci anni l'ETF sul Nasdaq ha chiuso in negativo solo tre volte. Il pessimismo di breve termine si scontra con la stagionalità favorevole di fine anno. La finestra stagionale offre storicamente supporto alle quotazioni dopo le correzioni autunnali. I dati storici continuano a premiare la pazienza. Segui per l'aggiornamento.",
+   "ticker": "QQQ",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "La stagionalità storica di dicembre vede il Nasdaq positivo in 7 anni su 10 nonostante i timori attuali.",
+   "hashtags": [
+    "#nasdaq",
+    "#qqq",
+    "#stagionalità",
+    "#borsa",
+    "#investire",
+    "#wallstreet"
+   ]
+  }
+ ],
+ "en": [
+  {
+   "levels": [],
+   "history": {
+    "symbol": "QQQ",
+    "start": "2022-01",
+    "end": "2022-10"
+   },
+   "title": "Nasdaq Down 31%: Correction Versus Crash",
+   "hook": "Nasdaq REALITY",
+   "beats": [
+    {
+     "say": "The Nasdaq is experiencing a standard correction, not a crash.",
+     "show": "Nasdaq REALITY",
+     "figure": "-31%"
+    },
+    {
+     "say": "Between January and October 2022, the index peaked at 369 before sliding to a low of 255.",
+     "show": "2022 PEAK",
+     "figure": "369"
+    },
+    {
+     "say": "That prolonged bear market wiped out 31% over nine continuous months.",
+     "show": "9 MONTH DROP",
+     "figure": "-31%"
+    },
+    {
+     "say": "Today's sell-off remains far milder than the structural damage seen two years ago.",
+     "show": "MILD PULLBACK",
+     "figure": ""
+    },
+    {
+     "say": "Severe drawdowns in leading tech names reflect cyclical rebalancing rather than systemic failure.",
+     "show": "SECTOR RESET",
+     "figure": ""
+    },
+    {
+     "say": "Until broader supports break, current volatility remains a standard reset. Follow for tomorrow's update.",
+     "show": "NOT A CRASH",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "2027 STOCK MARKET WARNING! Investors Need to See This",
+   "narration": "The Nasdaq is experiencing a standard correction, not a crash. Between January and October 2022, the index peaked at 369 before sliding to a low of 255. That prolonged bear market wiped out 31% over nine continuous months. Today's sell-off remains far milder than the structural damage seen two years ago. Severe drawdowns in leading tech names reflect cyclical rebalancing rather than systemic failure. Until broader supports break, current volatility remains a standard reset. Follow for tomorrow's update.",
+   "ticker": "QQQ",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Examining the 2022 bear market reveals why current tech pullbacks represent a regular correction rather than a market crash.",
+   "hashtags": [
+    "#nasdaq",
+    "#qqq",
+    "#stockmarket",
+    "#techstocks",
+    "#investing",
+    "#marketcorrection"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "^GSPC",
+    "start": "2024-12",
+    "end": "2024-12"
+   },
+   "title": "S&P 500 Beats Target: S&P 500 at 5,882",
+   "hook": "S&P 500 TARGETS",
+   "beats": [
+    {
+     "say": "The S&P 500 completely crushed institutional consensus forecasts.",
+     "show": "S&P 500 TARGETS",
+     "figure": "5,882"
+    },
+    {
+     "say": "Major investment desks projected year-end closes between 4,200 and 4,700 points.",
+     "show": "WALL ST TARGETS",
+     "figure": "4,200"
+    },
+    {
+     "say": "Instead, December 2024 saw a record high at 6,090 before settling at 5,882.",
+     "show": "DECEMBER PEAK",
+     "figure": "6,090"
+    },
+    {
+     "say": "The 3% pullback from that peak barely dented the run from 4,697.",
+     "show": "MINOR DIP",
+     "figure": "-3%"
+    },
+    {
+     "say": "Traditional short-term targets repeatedly underestimated corporate earnings resilience.",
+     "show": "ANALYST MISS",
+     "figure": ""
+    },
+    {
+     "say": "Following consensus price targets often costs investors major upside runs. Follow for tomorrow's update.",
+     "show": "RIDE TRENDS",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "2027 STOCK MARKET WARNING! Investors Need to See This",
+   "narration": "The S&P 500 completely crushed institutional consensus forecasts. Major investment desks projected year-end closes between 4,200 and 4,700 points. Instead, December 2024 saw a record high at 6,090 before settling at 5,882. The 3% pullback from that peak barely dented the run from 4,697. Traditional short-term targets repeatedly underestimated corporate earnings resilience. Following consensus price targets often costs investors major upside runs. Follow for tomorrow's update.",
+   "ticker": "^GSPC",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "The S&P 500 proved Wall Street consensus wrong by closing at 5,882, far above institutional year-end targets.",
+   "hashtags": [
+    "#sp500",
+    "#stocks",
+    "#wallstreet",
+    "#investing",
+    "#markets",
+    "#economy"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Nvidia Down 37%: Tax Selling Hits Semis",
+   "hook": "Nvidia -37%",
+   "beats": [
+    {
+     "say": "Nvidia has plummeted 37% from its 52-week peak.",
+     "show": "Nvidia -37%",
+     "figure": "-37%"
+    },
+    {
+     "say": "Broadcom is down 35% while Micron has dropped 45% from highs.",
+     "show": "CHIP SLUMP",
+     "figure": "-45%"
+    },
+    {
+     "say": "Severe drawdowns are triggering heavy institutional tax-loss harvesting into December.",
+     "show": "TAX SELLING",
+     "figure": ""
+    },
+    {
+     "say": "Selling pressure accelerates when managers liquidate losers before the new annual cycle.",
+     "show": "LIQUIDATION WAVE",
+     "figure": ""
+    },
+    {
+     "say": "Tax selling often creates steep discounts right before stabilization. Follow for tomorrow's update.",
+     "show": "WATCH SUPPORT",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "2027 STOCK MARKET WARNING! Investors Need to See This",
+   "narration": "Nvidia has plummeted 37% from its 52-week peak. Broadcom is down 35% while Micron has dropped 45% from highs. Severe drawdowns are triggering heavy institutional tax-loss harvesting into December. Selling pressure accelerates when managers liquidate losers before the new annual cycle. Tax selling often creates steep discounts right before stabilization. Follow for tomorrow's update.",
+   "ticker": "NVDA",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Steep drops across Nvidia, Broadcom, and Micron are accelerating year-end tax-loss harvesting.",
+   "hashtags": [
+    "#nvidia",
+    "#nvda",
+    "#semiconductors",
+    "#stockmarket",
+    "#techstocks",
+    "#trading"
+   ]
+  },
+  {
+   "levels": [
+    59052.0
+   ],
+   "history": null,
+   "title": "Bitcoin at $59,052: Buyers Disappear",
+   "hook": "Bitcoin $59,052",
+   "beats": [
+    {
+     "say": "Bitcoin hovers around $59,052 as bullish demand fades away.",
+     "show": "Bitcoin $59,052",
+     "figure": "$59,052"
+    },
+    {
+     "say": "The asset remains down more than 35% year to date.",
+     "show": "YTD DECLINE",
+     "figure": "-35%"
+    },
+    {
+     "say": "Panic selling is absent, but institutional bids are completely missing from order books.",
+     "show": "NO BIDDERS",
+     "figure": ""
+    },
+    {
+     "say": "Holding the $59,000 threshold is essential to prevent another leg lower.",
+     "show": "CRITICAL LEVEL",
+     "figure": "$59,000"
+    },
+    {
+     "say": "Without active risk appetite prices will stay stagnant. Follow for tomorrow's update.",
+     "show": "RISK OFF",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "2027 STOCK MARKET WARNING! Investors Need to See This",
+   "narration": "Bitcoin hovers around $59,052 as bullish demand fades away. The asset remains down more than 35% year to date. Panic selling is absent, but institutional bids are completely missing from order books. Holding the $59,000 threshold is essential to prevent another leg lower. Without active risk appetite prices will stay stagnant. Follow for tomorrow's update.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Bitcoin trades near $59,052 down 35% YTD as the market refuses to place aggressive bids.",
+   "hashtags": [
+    "#bitcoin",
+    "#btc",
+    "#cryptocurrency",
+    "#cryptotrading",
+    "#markets",
+    "#investing"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Nasdaq December Seasonality: 70% Win Rate",
+   "hook": "70% WIN RATE",
+   "beats": [
+    {
+     "say": "Nasdaq December seasonality shows a 70% historical win rate.",
+     "show": "70% WIN RATE",
+     "figure": "70%"
+    },
+    {
+     "say": "Over the past decade only 3 Decembers ended in negative territory.",
+     "show": "ONLY 3 LOSSES",
+     "figure": "3"
+    },
+    {
+     "say": "Current bearish sentiment contradicts strong year-end historical odds.",
+     "show": "SEASONAL EDGE",
+     "figure": ""
+    },
+    {
+     "say": "Institutional capital deployment frequently cushions late-year pullbacks across large-cap tech.",
+     "show": "YEAR END INFLOWS",
+     "figure": ""
+    },
+    {
+     "say": "Historical data favors staying positioned through seasonal weakness. Follow for tomorrow's update.",
+     "show": "FAVOR THE ODDS",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "2027 STOCK MARKET WARNING! Investors Need to See This",
+   "narration": "Nasdaq December seasonality shows a 70% historical win rate. Over the past decade only 3 Decembers ended in negative territory. Current bearish sentiment contradicts strong year-end historical odds. Institutional capital deployment frequently cushions late-year pullbacks across large-cap tech. Historical data favors staying positioned through seasonal weakness. Follow for tomorrow's update.",
+   "ticker": "QQQ",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "December seasonality on the Nasdaq has produced positive monthly returns in 7 of the last 10 years.",
+   "hashtags": [
+    "#nasdaq",
+    "#qqq",
+    "#seasonality",
+    "#stockmarket",
+    "#techstocks",
+    "#trading"
+   ]
+  }
+ ],
+ "carousels": {
+  "it": {
+   "topic": "Mercati e strategie di fine anno",
+   "caption": "I ribassi sui titoli tecnologici e le scadenze fiscali aprono scenari chiave per la rotazione di portafoglio. Ecco l'analisi completa. Segui per l'aggiornamento.",
+   "sentiment": "neutral",
+   "ticker": "QQQ",
+   "slides": [
+    {
+     "title": "Nasdaq e chip sotto pressione",
+     "body": "Cosa guida le vendite di dicembre e come orientarsi tra correzioni storiche e stagionalità.",
+     "say": "La forte volatilità sui titoli guida e le scadenze di fine anno stanno creando forti scossoni sui listini azionari."
+    },
+    {
+     "title": "Semiconduttori in forte ribasso",
+     "body": "Nvidia perde il 37% dai massimi, Broadcom cede il 35% e Micron arretra del 45%.",
+     "say": "I pesi massimi dell'intelligenza artificiale hanno subito profonde perdite dai rispettivi picchi, innescando liquidazioni repentine."
+    },
+    {
+     "title": "Vendite fiscali e rotazioni",
+     "body": "I gestori liquidano le posizioni in perdita entro fine dicembre per compensare i guadagni del portafoglio.",
+     "say": "Questo meccanismo fiscale comprime temporaneamente i prezzi dei titoli in difficoltà, accentuando il clima di debolezza sul listino."
+    },
+    {
+     "title": "Correggere non significa crollare",
+     "body": "Nel 2022 il listino perse il 31% in nove mesi. Il calo odierno è una correzione tecnica ciclica.",
+     "say": "Mettendo a confronto la fase attuale con il mercato ribassista di due anni fa, i ribassi odierni appaiono ordinari."
+    },
+    {
+     "title": "La statistica di dicembre",
+     "body": "Negli ultimi dieci anni l'ETF tecnologico ha chiuso dicembre in rialzo sette volte su dieci.",
+     "say": "Malgrado i timori diffusi, la serie storica evidenzia che il mese di dicembre premia gli acquisti selettivi nel settanta percento dei casi."
+    },
+    {
+     "title": "Gestione della liquidità",
+     "body": "Sfruttare le correzioni per accumulare posizioni solide con ottica di lungo periodo.",
+     "say": "Mantenere riserve di capitale consente di approfittare delle finestre di sconto senza rincorrere il rumore quotidiano. Segui per l'aggiornamento."
+    }
+   ],
+   "hashtags": [
+    "#wallstreet",
+    "#investimenti",
+    "#nasdaq",
+    "#sp500",
+    "#tecnologia",
+    "#finanza",
+    "#trading",
+    "#mercati"
+   ]
+  },
+  "en": {
+   "topic": "Year-End Market Dynamics",
+   "caption": "Tech sector pullbacks and year-end tax selling are resetting market valuations. Here is the breakdown. Follow for tomorrow's update.",
+   "sentiment": "neutral",
+   "ticker": "QQQ",
+   "slides": [
+    {
+     "title": "Tech Volatility and Year-End Traps",
+     "body": "How tax selling, historical parallels, and seasonality shape today's market opportunities.",
+     "say": "Sharp drawdowns across major growth assets and annual tax rebalancing are reshaping current trading dynamics."
+    },
+    {
+     "title": "Semiconductor Heavyweights Fall",
+     "body": "Nvidia is down 37% from its peak, Broadcom dropped 35%, and Micron sank 45%.",
+     "say": "Core artificial intelligence winners have pulled back sharply from their records, fueling heavy selling across the board."
+    },
+    {
+     "title": "Tax-Loss Selling Pressure",
+     "body": "Institutions liquidate underwater positions in December to offset realized capital gains.",
+     "say": "This institutional rebalancing artificially depresses prices on beaten-down equities right before the new annual cycle begins."
+    },
+    {
+     "title": "Correction Versus True Crash",
+     "body": "In 2022 the index dropped 31% over nine months. Current pullbacks remain routine corrections.",
+     "say": "Comparing today's price action against the painful 2022 drawdown shows we are witnessing a regular sector correction."
+    },
+    {
+     "title": "December Seasonal Advantage",
+     "body": "The tech index posted positive December returns in seven of the past ten years.",
+     "say": "Even amid heightened pessimism, historical records show a strong seventy percent probability of an upward monthly close."
+    },
+    {
+     "title": "Deploying Capital Wisely",
+     "body": "Use structured pullbacks to acquire quality assets at durable discounts.",
+     "say": "Disciplined capital deployment during seasonal weakness positions portfolios for sustainable long-term gains. Follow for tomorrow's update."
+    }
+   ],
+   "hashtags": [
+    "#stockmarket",
+    "#nasdaq",
+    "#investing",
+    "#semiconductors",
+    "#sp500",
+    "#finance",
+    "#trading",
+    "#wealth"
+   ]
+  }
+ }
+}
