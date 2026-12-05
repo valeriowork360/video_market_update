@@ -788,8 +788,8 @@
   "channel": "Jeremy Lefebvre Clips",
   "title": "AMD & Palantir Shareholders! Here's What Comes NEXT",
   "first_seen": "2026-12-04T04:32:27.107799+00:00",
-  "tries": 3,
-  "last_error": "gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on"
+  "tries": 4,
+  "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
  },
  "qfwdW25cy4w": {
   "status": "done",
@@ -810,22 +810,22 @@
   "done_at": "2026-12-04T04:34:54.083987+00:00"
  },
  "3tE5eHp7I5U": {
-  "status": "pending",
+  "status": "done",
   "attempts": 1,
   "channel": "Jeremy Lefebvre Clips",
   "title": "ATTENTION! This Stock is COLLAPSING After Hours",
   "first_seen": "2026-12-04T07:30:09.857842+00:00",
-  "tries": 3,
-  "last_error": "gemini-3.7-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again "
+  "tries": 4,
+  "done_at": "2026-12-05T13:40:35.500405+00:00"
  },
  "U-XmTsaQe3Y": {
-  "status": "pending",
+  "status": "done",
   "attempts": 1,
   "channel": "Jeremy Lefebvre Clips",
   "title": "2027 STOCK MARKET WARNING! Investors Need to See This",
   "first_seen": "2026-12-04T07:30:10.804003+00:00",
-  "tries": 3,
-  "last_error": "gemini-3.7-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on"
+  "tries": 4,
+  "done_at": "2026-12-05T13:39:57.357886+00:00"
  },
  "SEsZQcK2k68": {
   "status": "pending",
