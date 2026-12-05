@@ -770,7 +770,7 @@
   "channel": "Jeremy Lefebvre Clips",
   "title": "THIS STOCK Is Setting Up for a MASSIVE RUN! Huge Opportunity",
   "first_seen": "2026-12-04T04:32:19.047274+00:00",
-  "tries": 2,
+  "tries": 3,
   "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
  },
  "0KDPjKvpPFE": {
@@ -779,7 +779,7 @@
   "channel": "Jeremy Lefebvre Clips",
   "title": "Rip Warren Buffett!",
   "first_seen": "2026-12-04T04:32:20.139317+00:00",
-  "tries": 2,
+  "tries": 3,
   "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
  },
  "mZJxUUBDNBE": {
@@ -833,7 +833,7 @@
   "channel": "Jeremy Lefebvre Clips",
   "title": "HUGE UPSIDE POTENTIAL! My December 2026 Stock Picks",
   "first_seen": "2026-12-04T07:30:17.786216+00:00",
-  "tries": 2,
+  "tries": 3,
   "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
  },
  "WclvRCsBSl8": {
@@ -855,21 +855,21 @@
   "done_at": "2026-12-04T16:26:18.696320+00:00"
  },
  "fU7K3FWsMXU": {
-  "status": "pending",
+  "status": "done",
   "attempts": 2,
   "channel": "0xTalks",
   "title": "ROBA FOLLE, PARLIAMONE | 0xFriday | 4 Dicembre 2026",
   "first_seen": "2026-12-04T23:16:43.589401+00:00",
-  "tries": 2,
-  "last_error": "gemini-3.7-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again "
+  "tries": 3,
+  "done_at": "2026-12-05T08:18:01.065058+00:00"
  },
  "9dqZJ75Bdpg": {
-  "status": "pending",
+  "status": "done",
   "attempts": 1,
   "channel": "Jason Pizzino",
   "title": "Bitcoin Capitulation Is Calling (End of The 4-Year Cycle)",
   "first_seen": "2026-12-05T04:24:54.371196+00:00",
-  "tries": 1,
-  "last_error": "gemini-3.7-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again "
+  "tries": 2,
+  "done_at": "2026-12-05T08:14:11.475031+00:00"
  }
 }
