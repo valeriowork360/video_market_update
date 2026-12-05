@@ -1,0 +1,428 @@
+{
+ "it": [
+  {
+   "levels": [],
+   "history": {
+    "symbol": "BTC-USD",
+    "start": "2018-01",
+    "end": "2020-01"
+   },
+   "title": "Bitcoin testa la media a 400 settimane: cambio strutturale",
+   "hook": "2018 VS OGGI",
+   "beats": [
+    {
+     "say": "Nel 2018 Bitcoin rimbalzava sulla media a 200 settimane.",
+     "show": "2018 VS OGGI",
+     "figure": "2018"
+    },
+    {
+     "say": "Oggi la struttura del mercato mostra una debolezza mai vista prima.",
+     "show": "ROTTURA STORICA",
+     "figure": ""
+    },
+    {
+     "say": "Tra gennaio e dicembre 2018 il prezzo crollò dell'80%, fermandosi sul supporto chiave a 3.253 dollari.",
+     "show": "CROLLO DELL'80%",
+     "figure": "-80%"
+    },
+    {
+     "say": "In questo ciclo il prezzo ha rotto la media a 300 settimane e testa quella a 400 settimane.",
+     "show": "MEDIA 400 SETTIMANE",
+     "figure": "400"
+    },
+    {
+     "say": "I rendimenti marginali diminuiscono e ogni ciclo richiede supporti strutturali sempre più profondi.",
+     "show": "DEBOLEZZA STRUTTURALE",
+     "figure": ""
+    },
+    {
+     "say": "Un recupero immediato sopra le vecchie medie storiche smentirebbe questo rallentamento secolare. Segui per l'aggiornamento.",
+     "show": "INVERSIONE O CONFERMA",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Bitcoin Capitulation Is Calling (End of The 4-Year Cycle)",
+   "narration": "Nel 2018 Bitcoin rimbalzava sulla media a 200 settimane. Oggi la struttura del mercato mostra una debolezza mai vista prima. Tra gennaio e dicembre 2018 il prezzo crollò dell'80%, fermandosi sul supporto chiave a 3.253 dollari. In questo ciclo il prezzo ha rotto la media a 300 settimane e testa quella a 400 settimane. I rendimenti marginali diminuiscono e ogni ciclo richiede supporti strutturali sempre più profondi. Un recupero immediato sopra le vecchie medie storiche smentirebbe questo rallentamento secolare. Segui per l'aggiornamento.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Bitcoin testa per la prima volta la media a 400 settimane. Un segnale di rallentamento strutturale che modifica le dinamiche di lungo periodo.",
+   "hashtags": [
+    "#Bitcoin",
+    "#BTC",
+    "#Criptovalute",
+    "#AnalisiTecnica",
+    "#MercatiFinanziari",
+    "#Macroeconomia"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "GC=F",
+    "start": "1980-01",
+    "end": "2000-12"
+   },
+   "title": "Oro 1980-2000: quando le medie storiche cedono in sequenza",
+   "hook": "1980: IL PRECEDENTE",
+   "beats": [
+    {
+     "say": "Dopo il picco del 1980 l'oro rimase depresso per vent'anni.",
+     "show": "1980: IL PRECEDENTE",
+     "figure": "1980"
+    },
+    {
+     "say": "Molti considerano le materie prime immuni a decenni di ribasso, ma la storia dice l'opposto.",
+     "show": "VENT'ANNI DI ATTESA",
+     "figure": "20 ANNI"
+    },
+    {
+     "say": "Le medie mobili a 200, 300 e 400 periodi cedettero in sequenza, una dopo l'altra.",
+     "show": "ROTTURA A CATENA",
+     "figure": ""
+    },
+    {
+     "say": "Il minimo definitivo arrivò solo tra agosto e ottobre 2000, con un'ulteriore discesa a 264 dollari.",
+     "show": "MINIMO DEL 2000",
+     "figure": "$264"
+    },
+    {
+     "say": "Mantenere asset improduttivi durante fasi di disinflazione prolungata consuma capitale reale.",
+     "show": "EROSIONE DI CAPITALE",
+     "figure": ""
+    },
+    {
+     "say": "Questa stessa sequenza di medie al ribasso potrebbe oggi guidare gli asset digitali. Segui per l'aggiornamento.",
+     "show": "MODELLO CICLICO",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Bitcoin Capitulation Is Calling (End of The 4-Year Cycle)",
+   "narration": "Dopo il picco del 1980 l'oro rimase depresso per vent'anni. Molti considerano le materie prime immuni a decenni di ribasso, ma la storia dice l'opposto. Le medie mobili a 200, 300 e 400 periodi cedettero in sequenza, una dopo l'altra. Il minimo definitivo arrivò solo tra agosto e ottobre 2000, con un'ulteriore discesa a 264 dollari. Mantenere asset improduttivi durante fasi di disinflazione prolungata consuma capitale reale. Questa stessa sequenza di medie al ribasso potrebbe oggi guidare gli asset digitali. Segui per l'aggiornamento.",
+   "ticker": "GC=F",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "La storia dell'oro tra il 1980 e il 2000 dimostra come le medie di lungo periodo invertano in sequenza prima di toccare un minimo generazionale.",
+   "hashtags": [
+    "#Oro",
+    "#MateriePrime",
+    "#Macroeconomia",
+    "#StoriaFinanziaria",
+    "#CicliDiMercato",
+    "#Investimenti"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Bitcoin dimezza i volumi: l'illusione degli halving",
+   "hook": "IL MITO DELL'HALVING",
+   "beats": [
+    {
+     "say": "Il dimezzamento dell'offerta non garantisce nuovi massimi storici immediati.",
+     "show": "IL MITO DELL'HALVING",
+     "figure": ""
+    },
+    {
+     "say": "I volumi giornalieri sugli exchange ristagnano attorno a 34 miliardi di dollari, lontani dalla soglia di 50 miliardi.",
+     "show": "VOLUMI A $34 MLD",
+     "figure": "$34 MLD"
+    },
+    {
+     "say": "Sia a maggio 2020 sia ad aprile 2024 il mercato ha anticipato l'evento prima di correggere pesantemente.",
+     "show": "COMPRA LA VOCE",
+     "figure": "2024"
+    },
+    {
+     "say": "L'interesse di ricerca su Google è ai minimi relativi, confermando l'assenza di nuovo capitale retail.",
+     "show": "INTERESSE AI MINIMI",
+     "figure": ""
+    },
+    {
+     "say": "Senza volumi in espansione, ogni rimbalzo tecnico rischia di esaurirsi rapidamente.",
+     "show": "ESAURIMENTO RALLY",
+     "figure": ""
+    },
+    {
+     "say": "Un'improvvisa impennata dei volumi sopra 50 miliardi invaliderebbe questo quadro distributivo. Segui per l'aggiornamento.",
+     "show": "IL LIVELLO CHIAVE",
+     "figure": "$50 MLD"
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Bitcoin Capitulation Is Calling (End of The 4-Year Cycle)",
+   "narration": "Il dimezzamento dell'offerta non garantisce nuovi massimi storici immediati. I volumi giornalieri sugli exchange ristagnano attorno a 34 miliardi di dollari, lontani dalla soglia di 50 miliardi. Sia a maggio 2020 sia ad aprile 2024 il mercato ha anticipato l'evento prima di correggere pesantemente. L'interesse di ricerca su Google è ai minimi relativi, confermando l'assenza di nuovo capitale retail. Senza volumi in espansione, ogni rimbalzo tecnico rischia di esaurirsi rapidamente. Un'improvvisa impennata dei volumi sopra 50 miliardi invaliderebbe questo quadro distributivo. Segui per l'aggiornamento.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "I volumi fermi a 34 miliardi e il calo delle ricerche smentiscono la favola dell'halving come rialzo automatico. Il mercato si muove sulla liquidità.",
+   "hashtags": [
+    "#Bitcoin",
+    "#Halving",
+    "#Criptovalute",
+    "#Volumi",
+    "#MercatiFinanziari",
+    "#Trading"
+   ]
+  }
+ ],
+ "en": [
+  {
+   "levels": [],
+   "history": {
+    "symbol": "BTC-USD",
+    "start": "2018-01",
+    "end": "2020-01"
+   },
+   "title": "Bitcoin Tests 400-Week Average: A Structural Shift",
+   "hook": "2018 VS TODAY",
+   "beats": [
+    {
+     "say": "In 2018, Bitcoin always bounced off its 200-week moving average.",
+     "show": "2018 VS TODAY",
+     "figure": "2018"
+    },
+    {
+     "say": "Today, long-term market structure reveals unprecedented weakness.",
+     "show": "HISTORIC BREAK",
+     "figure": ""
+    },
+    {
+     "say": "Between January and December 2018, the asset fell 80%, finding a macro floor at $3,253.",
+     "show": "80% DROP",
+     "figure": "-80%"
+    },
+    {
+     "say": "Now, price has sliced below the 300-week average and is testing the 400-week average.",
+     "show": "400-WEEK AVERAGE",
+     "figure": "400"
+    },
+    {
+     "say": "Diminishing returns across cycles mean each correction demands deeper historical layers of support.",
+     "show": "STRUCTURAL SLOWDOWN",
+     "figure": ""
+    },
+    {
+     "say": "A rapid reclaim of faster moving averages would negate this macro slowdown. Follow for tomorrow's update.",
+     "show": "THE MACRO TEST",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Bitcoin Capitulation Is Calling (End of The 4-Year Cycle)",
+   "narration": "In 2018, Bitcoin always bounced off its 200-week moving average. Today, long-term market structure reveals unprecedented weakness. Between January and December 2018, the asset fell 80%, finding a macro floor at $3,253. Now, price has sliced below the 300-week average and is testing the 400-week average. Diminishing returns across cycles mean each correction demands deeper historical layers of support. A rapid reclaim of faster moving averages would negate this macro slowdown. Follow for tomorrow's update.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Bitcoin is testing its 400-week moving average for the first time in history. Diminishing cycle returns point to structural consolidation.",
+   "hashtags": [
+    "#Bitcoin",
+    "#BTC",
+    "#CryptoAnalysis",
+    "#MacroEconomics",
+    "#MarketCycles",
+    "#TradingStrategy"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "GC=F",
+    "start": "1980-01",
+    "end": "2000-12"
+   },
+   "title": "Gold 1980-2000: Sequential Moving Average Breakdown",
+   "hook": "1980 BLUEPRINT",
+   "beats": [
+    {
+     "say": "After its 1980 peak, gold stayed in a bear market for two decades.",
+     "show": "1980 BLUEPRINT",
+     "figure": "1980"
+    },
+    {
+     "say": "Many assume hard assets cannot suffer protracted multi-year stagnation.",
+     "show": "20-YEAR FREEZE",
+     "figure": "20 YEARS"
+    },
+    {
+     "say": "Its 200, 300, and 400 moving averages rolled over sequentially, one by one.",
+     "show": "CASCADE BREAKDOWN",
+     "figure": ""
+    },
+    {
+     "say": "The ultimate macro bottom did not arrive until late 2000, dropping to $264.",
+     "show": "BOTTOM AT $264",
+     "figure": "$264"
+    },
+    {
+     "say": "Holding non-yielding assets through macro digestions erodes purchasing power for years.",
+     "show": "CAPITAL DRAIN",
+     "figure": ""
+    },
+    {
+     "say": "Will Bitcoin mirror this sequential moving average decay before forming its base? Follow for tomorrow's update.",
+     "show": "A DECADE AHEAD?",
+     "figure": ""
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Bitcoin Capitulation Is Calling (End of The 4-Year Cycle)",
+   "narration": "After its 1980 peak, gold stayed in a bear market for two decades. Many assume hard assets cannot suffer protracted multi-year stagnation. Its 200, 300, and 400 moving averages rolled over sequentially, one by one. The ultimate macro bottom did not arrive until late 2000, dropping to $264. Holding non-yielding assets through macro digestions erodes purchasing power for years. Will Bitcoin mirror this sequential moving average decay before forming its base? Follow for tomorrow's update.",
+   "ticker": "GC=F",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Gold's prolonged bear market from 1980 to 2000 shows how sequential breakdowns in long-term moving averages mark generational resets.",
+   "hashtags": [
+    "#Gold",
+    "#PreciousMetals",
+    "#MacroEconomics",
+    "#MarketHistory",
+    "#BearMarket",
+    "#Investing"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Bitcoin Volumes Dry Up: The Halving Myth",
+   "hook": "THE HALVING MYTH",
+   "beats": [
+    {
+     "say": "Supply halvings do not guarantee an immediate surge to new all-time highs.",
+     "show": "THE HALVING MYTH",
+     "figure": ""
+    },
+    {
+     "say": "Daily exchange volumes are hovering near $34 billion, failing to breach $50 billion.",
+     "show": "$34B DAILY VOLUME",
+     "figure": "$34B"
+    },
+    {
+     "say": "Both in May 2020 and April 2024, price rallied beforehand, turning the halving into a distribution event.",
+     "show": "SELL THE FACT",
+     "figure": "2024"
+    },
+    {
+     "say": "Google search interest has collapsed to multi-month lows, confirming retail participation is absent.",
+     "show": "SEARCH DRY UP",
+     "figure": ""
+    },
+    {
+     "say": "Without incoming liquidity, any interim bounce lacks the fuel for sustainable continuation.",
+     "show": "NO LIQUIDITY",
+     "figure": ""
+    },
+    {
+     "say": "Only a sustained volume breakout above $50 billion would prove this cooling trend wrong. Follow for tomorrow's update.",
+     "show": "WATCH $50 BILLION",
+     "figure": "$50B"
+    }
+   ],
+   "origin": "Jason Pizzino",
+   "source_video": "Bitcoin Capitulation Is Calling (End of The 4-Year Cycle)",
+   "narration": "Supply halvings do not guarantee an immediate surge to new all-time highs. Daily exchange volumes are hovering near $34 billion, failing to breach $50 billion. Both in May 2020 and April 2024, price rallied beforehand, turning the halving into a distribution event. Google search interest has collapsed to multi-month lows, confirming retail participation is absent. Without incoming liquidity, any interim bounce lacks the fuel for sustainable continuation. Only a sustained volume breakout above $50 billion would prove this cooling trend wrong. Follow for tomorrow's update.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Exchange volumes stuck at $34 billion and collapsing search interest indicate that halvings act as distribution phases without genuine liquidity.",
+   "hashtags": [
+    "#Bitcoin",
+    "#BTC",
+    "#Halving",
+    "#CryptoLiquidity",
+    "#GoogleTrends",
+    "#MarketDynamics"
+   ]
+  }
+ ],
+ "carousels": {
+  "it": {
+   "topic": "La fine del ciclo quadriennale di Bitcoin",
+   "caption": "Le medie mobili storiche e i cicli macroeconomici indicano un profondo rallentamento strutturale per Bitcoin. Ecco i fattori che definiscono la fase attuale. Segui per l'aggiornamento di domani.",
+   "sentiment": "bearish",
+   "ticker": "BTC-USD",
+   "slides": [
+    {
+     "title": "Bitcoin e la fine del ciclo",
+     "body": "La caduta del 30% in due giorni non è un semplice incidente tecnico. Segna l'inizio di una lunga digestione macroeconomica.",
+     "say": "Il crollo recente non è una comune correzione, ma il possibile segnale di chiusura per il ciclo quadriennale."
+    },
+    {
+     "title": "La media a 400 settimane",
+     "body": "Dopo aver rotto la media a 300 settimane, il prezzo testa quella a 400 settimane per la prima volta nella storia.",
+     "say": "Se nel 2018 la media a 200 settimane bastava come pavimento, oggi il mercato cerca supporti molto più profondi."
+    },
+    {
+     "title": "Il precedente dell'oro",
+     "body": "Tra il 1980 e il 2000, le medie a lungo termine dell'oro capitolarono in sequenza prima di trovare un minimo finale.",
+     "say": "La storia dell'oro insegna che gli asset privi di rendimento possono trascorrere interi decenni a riassorbire gli eccessi."
+    },
+    {
+     "title": "Volumi e interesse al collasso",
+     "body": "I volumi giornalieri restano compressi a 34 miliardi di dollari, mentre le ricerche online toccano minimi ciclici.",
+     "say": "Senza afflusso di nuovo capitale retail, gli eventi di dimezzamento dell'offerta finiscono per premiare chi vende le notizie."
+    },
+    {
+     "title": "Orizzonte verso il 2030",
+     "body": "I cicli macroeconomici del credito richiedono anni di espansione e contrazione per completare una base solida.",
+     "say": "Un ritorno immediato sopra le vecchie medie cancellerebbe lo scenario: altrimenti attenderemo una lunga fase laterale. Segui per l'aggiornamento."
+    }
+   ],
+   "hashtags": [
+    "#Bitcoin",
+    "#BTC",
+    "#Criptovalute",
+    "#Macroeconomia",
+    "#CicliDiMercato",
+    "#AnalisiTecnica",
+    "#Investimenti",
+    "#Economia"
+   ]
+  },
+  "en": {
+   "topic": "Bitcoin and the Macro Cycle End",
+   "caption": "Historical moving averages and long-term liquidity cycles suggest Bitcoin is entering a protracted macro consolidation. Here is the step-by-step reasoning. Follow for tomorrow's update.",
+   "sentiment": "bearish",
+   "ticker": "BTC-USD",
+   "slides": [
+    {
+     "title": "Bitcoin at the Cycle Turning Point",
+     "body": "A sudden 30% decline over 48 hours is not random noise. It signals a major macroeconomic structural transition.",
+     "say": "Recent sharp losses reveal more than volatility; they reflect the exhaustion of an entire multi-year liquidity cycle."
+    },
+    {
+     "title": "The 400-Week Moving Average",
+     "body": "Having breached the 300-week average, price is testing the 400-week moving average for the first time in history.",
+     "say": "While previous bear markets defended faster averages, diminishing returns now force the trend into deeper structural tests."
+    },
+    {
+     "title": "The Gold Template",
+     "body": "From 1980 to 2000, major moving averages rolled over sequentially before the ultimate macro bottom took shape.",
+     "say": "Commodities and non-yielding assets have historically required extended periods to digest speculative manias."
+    },
+    {
+     "title": "Shrinking Volume and Retail Exit",
+     "body": "Daily trading volumes stall near $34 billion while search interest hits deep cyclical troughs.",
+     "say": "With retail participation missing, supply halving milestones turn into distribution traps rather than drivers of immediate rallies."
+    },
+    {
+     "title": "The Road Ahead",
+     "body": "Macro credit cycles suggest a prolonged period of consolidation before establishing a multi-year secular foundation.",
+     "say": "Only a rapid volume breakout above $50 billion will invalidate this macro digestion phase. Follow for tomorrow's update."
+    }
+   ],
+   "hashtags": [
+    "#Bitcoin",
+    "#BTC",
+    "#CryptoCycles",
+    "#MacroEconomics",
+    "#MarketAnalysis",
+    "#TechnicalAnalysis",
+    "#Investing",
+    "#TradingStrategy"
+   ]
+  }
+ }
+}

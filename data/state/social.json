@@ -1095,5 +1095,33 @@
   "tries": 1,
   "title": "Volatilità: la tassa che paghi senza saperlo (e come ridurla)",
   "done": true
+ },
+ "9dqZJ75Bdpg": {
+  "sent": [
+   "it:s1",
+   "it:s2",
+   "it:s3",
+   "it:c",
+   "it:cv",
+   "en:s1",
+   "en:s2",
+   "en:s3",
+   "en:c",
+   "en:cv"
+  ],
+  "tries": 1,
+  "title": "Bitcoin Capitulation Is Calling (End of The 4-Year Cycle)",
+  "done": true
+ },
+ "fU7K3FWsMXU": {
+  "sent": [
+   "it:h",
+   "en:h",
+   "en:c",
+   "en:cv"
+  ],
+  "tries": 1,
+  "title": "ROBA FOLLE, PARLIAMONE | 0xFriday | 4 Dicembre 2026",
+  "done": true
  }
 }

@@ -1,0 +1,791 @@
+{
+ "it": [
+  {
+   "levels": [],
+   "history": {
+    "symbol": "BTC-USD",
+    "start": "2020-01",
+    "end": "2026-12"
+   },
+   "title": "Bitcoin crolla del 63%: capitolo finale delle perdite?",
+   "hook": "Bitcoin CROLLO -63%",
+   "beats": [
+    {
+     "say": "Bitcoin è sceso del 63% dai massimi, toccando un minimo a 44.996 dollari.",
+     "show": "Bitcoin CROLLO -63%",
+     "figure": "-63%"
+    },
+    {
+     "say": "Tra ottobre 2025 e dicembre 2026 il mercato ha cancellato oltre metà del suo valore.",
+     "show": "Capitolazione storica",
+     "figure": "44.996 $"
+    },
+    {
+     "say": "Nelle ultime sedute le perdite on-chain realizzate hanno toccato picchi mai visti nella storia.",
+     "show": "Perdite record",
+     "figure": ""
+    },
+    {
+     "say": "Nel ciclo passato, picchi simili di perdite hanno coinciso esattamente con i minimi macro.",
+     "show": "Minimo ciclico",
+     "figure": ""
+    },
+    {
+     "say": "Se il copione si ripete, la fase di massimo sconforto prepara la base del recupero.",
+     "show": "Fase accumulo",
+     "figure": ""
+    },
+    {
+     "say": "Resta da vedere se 45.000 dollari basteranno per arrestare le vendite. Segui per l'aggiornamento.",
+     "show": "Quota 45.000",
+     "figure": "45.000 $"
+    }
+   ],
+   "origin": "0xTalks",
+   "source_video": "ROBA FOLLE, PARLIAMONE | 0xFriday | 4 Dicembre 2026",
+   "narration": "Bitcoin è sceso del 63% dai massimi, toccando un minimo a 44.996 dollari. Tra ottobre 2025 e dicembre 2026 il mercato ha cancellato oltre metà del suo valore. Nelle ultime sedute le perdite on-chain realizzate hanno toccato picchi mai visti nella storia. Nel ciclo passato, picchi simili di perdite hanno coinciso esattamente con i minimi macro. Se il copione si ripete, la fase di massimo sconforto prepara la base del recupero. Resta da vedere se 45.000 dollari basteranno per arrestare le vendite. Segui per l'aggiornamento.",
+   "ticker": "BTC-USD",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Bitcoin segna un calo del 63% e perdite realizzate record. La storia mostra che questi picchi precedono i minimi di ciclo.",
+   "hashtags": [
+    "#Bitcoin",
+    "#BTC",
+    "#Criptovalute",
+    "#AnalisiOnChain",
+    "#Trading"
+   ]
+  },
+  {
+   "levels": [
+    52000.0
+   ],
+   "history": {
+    "symbol": "BTC-USD",
+    "start": "2022-01",
+    "end": "2022-12"
+   },
+   "title": "Bitcoin sotto 52.000$: quanto dura la fase orso?",
+   "hook": "Bitcoin SOTTO 52.000$",
+   "beats": [
+    {
+     "say": "Bitcoin scambia sotto i 52.000 dollari, il livello chiave del prezzo realizzato.",
+     "show": "Bitcoin SOTTO 52.000$",
+     "figure": "52.000 $"
+    },
+    {
+     "say": "Tra marzo e novembre 2022 l'asset crollò del 64%, passando da 46.282 a 16.522 dollari.",
+     "show": "Precedente 2022",
+     "figure": "-64%"
+    },
+    {
+     "say": "In quella fase il prezzo restò compresso sotto il valore realizzato per sei mesi interi.",
+     "show": "Sei mesi sotto",
+     "figure": "6 mesi"
+    },
+    {
+     "say": "Nel 2015 la compressione durò quasi un anno prima di un rimbalzo del 15%.",
+     "show": "Attesa prolungata",
+     "figure": ""
+    },
+    {
+     "say": "La metrica MVRV sotto quota 1 indica prezzi depressi per altri quattro o sei mesi.",
+     "show": "MVRV sotto 1",
+     "figure": "< 1"
+    },
+    {
+     "say": "Senza un recupero immediato di 52.000 dollari, la stagnazione proseguirà. Segui per l'aggiornamento.",
+     "show": "Resistenza 52.000$",
+     "figure": "52.000 $"
+    }
+   ],
+   "origin": "0xTalks",
+   "source_video": "ROBA FOLLE, PARLIAMONE | 0xFriday | 4 Dicembre 2026",
+   "narration": "Bitcoin scambia sotto i 52.000 dollari, il livello chiave del prezzo realizzato. Tra marzo e novembre 2022 l'asset crollò del 64%, passando da 46.282 a 16.522 dollari. In quella fase il prezzo restò compresso sotto il valore realizzato per sei mesi interi. Nel 2015 la compressione durò quasi un anno prima di un rimbalzo del 15%. La metrica MVRV sotto quota 1 indica prezzi depressi per altri quattro o sei mesi. Senza un recupero immediato di 52.000 dollari, la stagnazione proseguirà. Segui per l'aggiornamento.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Bitcoin scambia sotto il prezzo realizzato di 52.000 dollari. I cicli passati indicano una fase di compressione tra 4 e 6 mesi.",
+   "hashtags": [
+    "#Bitcoin",
+    "#MVRV",
+    "#BearMarket",
+    "#BTC",
+    "#Crypto"
+   ]
+  },
+  {
+   "levels": [
+    41000.0,
+    44000.0,
+    60000.0
+   ],
+   "history": {
+    "symbol": "BTC-USD",
+    "start": "2021-11",
+    "end": "2022-03"
+   },
+   "title": "Bitcoin a 41.000$: il supporto volumetrico macro",
+   "hook": "Bitcoin SUPPORTO 41.000$",
+   "beats": [
+    {
+     "say": "Bitcoin punta all'area volumetrica compresa tra 41.000 e 44.000 dollari.",
+     "show": "Bitcoin SUPPORTO 41.000$",
+     "figure": "41.000 $"
+    },
+    {
+     "say": "Tra novembre 2021 e gennaio 2022 l'asset perse il 45%, crollando da 65.467 a 36.277 dollari.",
+     "show": "Crollo -45%",
+     "figure": "-45%"
+    },
+    {
+     "say": "Il volume profile mostra una concentrazione di contratti istituzionali proprio tra 41.000 e 44.000.",
+     "show": "Cluster volumi",
+     "figure": "44.000 $"
+    },
+    {
+     "say": "Sopra la testa, la resistenza principale rimane ferma a 60.000 dollari.",
+     "show": "Muro 60.000$",
+     "figure": "60.000 $"
+    },
+    {
+     "say": "Chi ha comprato sui massimi deve gestire il rischio considerando questi blocchi.",
+     "show": "Gestione rischio",
+     "figure": ""
+    },
+    {
+     "say": "Se il livello di 41.000 dollari cede, la discesa proseguirà. Segui per l'aggiornamento.",
+     "show": "Ultimo blocco",
+     "figure": "41.000 $"
+    }
+   ],
+   "origin": "0xTalks",
+   "source_video": "ROBA FOLLE, PARLIAMONE | 0xFriday | 4 Dicembre 2026",
+   "narration": "Bitcoin punta all'area volumetrica compresa tra 41.000 e 44.000 dollari. Tra novembre 2021 e gennaio 2022 l'asset perse il 45%, crollando da 65.467 a 36.277 dollari. Il volume profile mostra una concentrazione di contratti istituzionali proprio tra 41.000 e 44.000. Sopra la testa, la resistenza principale rimane ferma a 60.000 dollari. Chi ha comprato sui massimi deve gestire il rischio considerando questi blocchi. Se il livello di 41.000 dollari cede, la discesa proseguirà. Segui per l'aggiornamento.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "L'analisi volumetrica indica che il supporto critico per Bitcoin si trova tra 41.000 e 44.000 dollari, con resistenza a 60.000.",
+   "hashtags": [
+    "#Bitcoin",
+    "#VolumeProfile",
+    "#BTC",
+    "#Supporti",
+    "#AnalisiTecnica"
+   ]
+  },
+  {
+   "levels": [
+    30000.0,
+    60000.0
+   ],
+   "history": null,
+   "title": "Bitcoin a 30.000$: la soglia limite del ciclo",
+   "hook": "Bitcoin A 30.000$",
+   "beats": [
+    {
+     "say": "Bitcoin vede in 30.000 dollari la linea invalicabile della struttura rialzista macro.",
+     "show": "Bitcoin A 30.000$",
+     "figure": "30.000 $"
+    },
+    {
+     "say": "Il grafico mensile mostra una candela estremamente compressa nella parte inferiore del canale.",
+     "show": "Debolezza mensile",
+     "figure": ""
+    },
+    {
+     "say": "Un'inefficienza strutturale sul timeframe mensile può richiedere fino a diciotto mesi per chiudersi.",
+     "show": "18 mesi attesa",
+     "figure": "18 mesi"
+    },
+    {
+     "say": "La perdita definitiva di quota 30.000 invaliderebbe le premesse storiche di tutti i cicli precedenti.",
+     "show": "Rottura macro",
+     "figure": "30.000 $"
+    },
+    {
+     "say": "Solo il recupero di 60.000 dollari cancella questo scenario negativo. Segui per l'aggiornamento.",
+     "show": "Conferma 60.000$",
+     "figure": "60.000 $"
+    }
+   ],
+   "origin": "0xTalks",
+   "source_video": "ROBA FOLLE, PARLIAMONE | 0xFriday | 4 Dicembre 2026",
+   "narration": "Bitcoin vede in 30.000 dollari la linea invalicabile della struttura rialzista macro. Il grafico mensile mostra una candela estremamente compressa nella parte inferiore del canale. Un'inefficienza strutturale sul timeframe mensile può richiedere fino a diciotto mesi per chiudersi. La perdita definitiva di quota 30.000 invaliderebbe le premesse storiche di tutti i cicli precedenti. Solo il recupero di 60.000 dollari cancella questo scenario negativo. Segui per l'aggiornamento.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Il supporto a 30.000 dollari rappresenta l'ultimo argine macro per Bitcoin. Solo il recupero di 60.000 dollari annullerebbe la debolezza.",
+   "hashtags": [
+    "#Bitcoin",
+    "#GraficoMensile",
+    "#BTC",
+    "#PrezzoBitcoin",
+    "#Trading"
+   ]
+  },
+  {
+   "levels": [
+    52000.0,
+    55000.0
+   ],
+   "history": null,
+   "title": "Bitcoin sotto 55.000$: niente posizioni rialziste",
+   "hook": "Bitcoin SOTTO 55.000$",
+   "beats": [
+    {
+     "say": "Bitcoin rimane in una struttura ribassista senza segnali di acquisto sotto 55.000 dollari.",
+     "show": "Bitcoin SOTTO 55.000$",
+     "figure": "55.000 $"
+    },
+    {
+     "say": "Il grafico giornaliero mostra una prosecuzione ribassista che rischia di comprimersi in un cuneo discendente.",
+     "show": "Cuneo discendente",
+     "figure": ""
+    },
+    {
+     "say": "I tassi di finanziamento sono diventati negativi attorno all'area di supporto a 52.000 dollari.",
+     "show": "Funding negativo",
+     "figure": "52.000 $"
+    },
+    {
+     "say": "Le posizioni ribassiste si sono ammassate sui minimi, aprendo la porta a un potenziale rimbalzo tecnico.",
+     "show": "Rischio squeeze",
+     "figure": ""
+    },
+    {
+     "say": "Senza superare 55.000 dollari ogni rialzo resta vulnerabile. Segui per l'aggiornamento.",
+     "show": "Muro 55.000$",
+     "figure": "55.000 $"
+    }
+   ],
+   "origin": "0xTalks",
+   "source_video": "ROBA FOLLE, PARLIAMONE | 0xFriday | 4 Dicembre 2026",
+   "narration": "Bitcoin rimane in una struttura ribassista senza segnali di acquisto sotto 55.000 dollari. Il grafico giornaliero mostra una prosecuzione ribassista che rischia di comprimersi in un cuneo discendente. I tassi di finanziamento sono diventati negativi attorno all'area di supporto a 52.000 dollari. Le posizioni ribassiste si sono ammassate sui minimi, aprendo la porta a un potenziale rimbalzo tecnico. Senza superare 55.000 dollari ogni rialzo resta vulnerabile. Segui per l'aggiornamento.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Sotto 55.000 dollari il trend di Bitcoin resta marcatamente ribassista. Il funding negativo a 52.000 dollari segnala affollamento di short.",
+   "hashtags": [
+    "#Bitcoin",
+    "#FundingRates",
+    "#ShortSqueeze",
+    "#BTC",
+    "#Crypto"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Bitcoin cancella 1,5 miliardi di dollari in contratti",
+   "hook": "Bitcoin -1,5 MILIARDI",
+   "beats": [
+    {
+     "say": "Bitcoin ha visto sparire 1,5 miliardi di dollari di open interest durante il ribasso.",
+     "show": "Bitcoin -1,5 MILIARDI",
+     "figure": "-1,5 mld $"
+    },
+    {
+     "say": "Il crollo istantaneo dell'11% ha liquidato tra 343.000 e 362.000 Bitcoin di leva finanziaria.",
+     "show": "343.000 BTC spazzati",
+     "figure": "343.000 BTC"
+    },
+    {
+     "say": "Le liquidazioni registrate in una sola giornata hanno superato il crollo di FTX e la pandemia messi insieme.",
+     "show": "Record liquidazioni",
+     "figure": ""
+    },
+    {
+     "say": "Nessun protocollo è stato violato: si è trattato di pura liquidazione a catena forzata dai mercati.",
+     "show": "Flush speculativo",
+     "figure": ""
+    },
+    {
+     "say": "Il mercato ha azzerato la leva speculativa, azzerando le scommesse aggressive. Segui per l'aggiornamento.",
+     "show": "Leva azzerata",
+     "figure": ""
+    }
+   ],
+   "origin": "0xTalks",
+   "source_video": "ROBA FOLLE, PARLIAMONE | 0xFriday | 4 Dicembre 2026",
+   "narration": "Bitcoin ha visto sparire 1,5 miliardi di dollari di open interest durante il ribasso. Il crollo istantaneo dell'11% ha liquidato tra 343.000 e 362.000 Bitcoin di leva finanziaria. Le liquidazioni registrate in una sola giornata hanno superato il crollo di FTX e la pandemia messi insieme. Nessun protocollo è stato violato: si è trattato di pura liquidazione a catena forzata dai mercati. Il mercato ha azzerato la leva speculativa, azzerando le scommesse aggressive. Segui per l'aggiornamento.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Oltre 1,5 miliardi di dollari e 343.000 Bitcoin spazzati via dai contratti derivati. Liquidazioni superiori a FTX e al crollo del 2020.",
+   "hashtags": [
+    "#Bitcoin",
+    "#Liquidazioni",
+    "#OpenInterest",
+    "#BTC",
+    "#LevaFinanziaria"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Bitcoin: 22.000 chiavi proteggono il tesoro di Satoshi",
+   "hook": "Bitcoin 22.000 CHIAVI",
+   "beats": [
+    {
+     "say": "Bitcoin protegge le 1,1 milioni di monete di Satoshi su quasi 22.000 chiavi diverse.",
+     "show": "Bitcoin 22.000 CHIAVI",
+     "figure": "22.000"
+    },
+    {
+     "say": "I timori per i progressi quantistici e dell'intelligenza artificiale hanno scosso i mercati crittografici.",
+     "show": "Ansia quantistica",
+     "figure": ""
+    },
+    {
+     "say": "Gli enti governativi e NIST indicano il 2035 come termine per la migrazione crittografica.",
+     "show": "Scadenza 2035",
+     "figure": "2035"
+    },
+    {
+     "say": "La dispersione su decine di migliaia di indirizzi rende impossibile un attacco istantaneo all'offerta.",
+     "show": "Nessuno shock rapido",
+     "figure": "1,1 mln BTC"
+    },
+    {
+     "say": "Le proposte di aggiornamento tecnico partiranno a inizio 2027. Segui per l'aggiornamento.",
+     "show": "Roadmap 2027",
+     "figure": "2027"
+    }
+   ],
+   "origin": "0xTalks",
+   "source_video": "ROBA FOLLE, PARLIAMONE | 0xFriday | 4 Dicembre 2026",
+   "narration": "Bitcoin protegge le 1,1 milioni di monete di Satoshi su quasi 22.000 chiavi diverse. I timori per i progressi quantistici e dell'intelligenza artificiale hanno scosso i mercati crittografici. Gli enti governativi e NIST indicano il 2035 come termine per la migrazione crittografica. La dispersione su decine di migliaia di indirizzi rende impossibile un attacco istantaneo all'offerta. Le proposte di aggiornamento tecnico partiranno a inizio 2027. Segui per l'aggiornamento.",
+   "ticker": "BTC-USD",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Il tesoro di Satoshi da 1,1 milioni di monete è frammentato su 22.000 chiavi private distinte, allontanando il rischio di un furto quantistico immediato.",
+   "hashtags": [
+    "#Bitcoin",
+    "#Crittografia",
+    "#SatoshiNakamoto",
+    "#Quantum",
+    "#BTC"
+   ]
+  }
+ ],
+ "en": [
+  {
+   "levels": [],
+   "history": {
+    "symbol": "BTC-USD",
+    "start": "2020-01",
+    "end": "2026-12"
+   },
+   "title": "Bitcoin Drops 63%: Is the Realized Loss Capitulation Over?",
+   "hook": "Bitcoin DOWN 63%",
+   "beats": [
+    {
+     "say": "Bitcoin dropped 63% from its peak, hitting a low of 44,996 dollars.",
+     "show": "Bitcoin DOWN 63%",
+     "figure": "-63%"
+    },
+    {
+     "say": "Between October 2025 and December 2026, the market erased over half of its peak value.",
+     "show": "Historic flush",
+     "figure": "$44,996"
+    },
+    {
+     "say": "Recent daily realized losses on-chain reached the largest spikes in Bitcoin history.",
+     "show": "Losses peak",
+     "figure": ""
+    },
+    {
+     "say": "Historically, massive realized loss spikes marked the final capitulation of bear markets.",
+     "show": "Cycle bottom",
+     "figure": ""
+    },
+    {
+     "say": "If historical patterns repeat, this extreme pain zone establishes the cyclical bottom.",
+     "show": "Accumulation zone",
+     "figure": ""
+    },
+    {
+     "say": "Watch whether 45,000 dollars holds as institutional support. Follow for tomorrow's update.",
+     "show": "Target $45,000",
+     "figure": "$45,000"
+    }
+   ],
+   "origin": "0xTalks",
+   "source_video": "ROBA FOLLE, PARLIAMONE | 0xFriday | 4 Dicembre 2026",
+   "narration": "Bitcoin dropped 63% from its peak, hitting a low of 44,996 dollars. Between October 2025 and December 2026, the market erased over half of its peak value. Recent daily realized losses on-chain reached the largest spikes in Bitcoin history. Historically, massive realized loss spikes marked the final capitulation of bear markets. If historical patterns repeat, this extreme pain zone establishes the cyclical bottom. Watch whether 45,000 dollars holds as institutional support. Follow for tomorrow's update.",
+   "ticker": "BTC-USD",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Bitcoin records a 63% drop from highs alongside historic realized loss capitulation. Cycle bottoms often form during these exact phases.",
+   "hashtags": [
+    "#Bitcoin",
+    "#BTC",
+    "#Crypto",
+    "#OnChain",
+    "#MacroTrading"
+   ]
+  },
+  {
+   "levels": [
+    52000.0
+   ],
+   "history": {
+    "symbol": "BTC-USD",
+    "start": "2022-01",
+    "end": "2022-12"
+   },
+   "title": "Bitcoin Below $52,000: How Long Will the Slump Last?",
+   "hook": "Bitcoin BELOW $52,000",
+   "beats": [
+    {
+     "say": "Bitcoin trades below 52,000 dollars, dropping under its key realized price.",
+     "show": "Bitcoin BELOW $52,000",
+     "figure": "$52,000"
+    },
+    {
+     "say": "From March to November 2022, Bitcoin fell 64%, dropping from 46,282 to 16,522 dollars.",
+     "show": "The 2022 drop",
+     "figure": "-64%"
+    },
+    {
+     "say": "Back then, price remained pinned below realized price for six consecutive months.",
+     "show": "Six months low",
+     "figure": "6 months"
+    },
+    {
+     "say": "In 2015, that same compression lasted nearly ten months before a meaningful recovery.",
+     "show": "Extended winter",
+     "figure": ""
+    },
+    {
+     "say": "An MVRV ratio below 1 suggests this cycle could keep prices suppressed for months.",
+     "show": "MVRV below 1",
+     "figure": "< 1"
+    },
+    {
+     "say": "Reclaiming 52,000 dollars is required to exit the danger zone. Follow for tomorrow's update.",
+     "show": "Key level $52,000",
+     "figure": "$52,000"
+    }
+   ],
+   "origin": "0xTalks",
+   "source_video": "ROBA FOLLE, PARLIAMONE | 0xFriday | 4 Dicembre 2026",
+   "narration": "Bitcoin trades below 52,000 dollars, dropping under its key realized price. From March to November 2022, Bitcoin fell 64%, dropping from 46,282 to 16,522 dollars. Back then, price remained pinned below realized price for six consecutive months. In 2015, that same compression lasted nearly ten months before a meaningful recovery. An MVRV ratio below 1 suggests this cycle could keep prices suppressed for months. Reclaiming 52,000 dollars is required to exit the danger zone. Follow for tomorrow's update.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Bitcoin falls below its 52,000 dollar realized price. Historical cycles show sub-realized price drawdowns typically last 4 to 6 months.",
+   "hashtags": [
+    "#Bitcoin",
+    "#BTC",
+    "#CryptoAnalysis",
+    "#MVRV",
+    "#BitcoinCrash"
+   ]
+  },
+  {
+   "levels": [
+    41000.0,
+    44000.0,
+    60000.0
+   ],
+   "history": {
+    "symbol": "BTC-USD",
+    "start": "2021-11",
+    "end": "2022-03"
+   },
+   "title": "Bitcoin at $41,000: Macro Volume Support in Focus",
+   "hook": "Bitcoin $41,000 SUPPORT",
+   "beats": [
+    {
+     "say": "Bitcoin targets the critical volume cluster between 41,000 and 44,000 dollars.",
+     "show": "Bitcoin $41,000 SUPPORT",
+     "figure": "$41,000"
+    },
+    {
+     "say": "Between November 2021 and January 2022, Bitcoin fell 45%, dropping from 65,467 to 36,277 dollars.",
+     "show": "Past -45% drop",
+     "figure": "-45%"
+    },
+    {
+     "say": "The macro volume profile shows institutional liquidity clustered between 41,000 and 44,000.",
+     "show": "Volume node",
+     "figure": "$44,000"
+    },
+    {
+     "say": "On the upside, overhead resistance remains anchored at 60,000 dollars.",
+     "show": "Ceiling $60,000",
+     "figure": "$60,000"
+    },
+    {
+     "say": "Testing these nodes will determine whether big buyers defend the cyclical structure.",
+     "show": "Buyer defense",
+     "figure": ""
+    },
+    {
+     "say": "Losing 41,000 dollars opens the door to deeper drawdowns. Follow for tomorrow's update.",
+     "show": "Defend $41,000",
+     "figure": "$41,000"
+    }
+   ],
+   "origin": "0xTalks",
+   "source_video": "ROBA FOLLE, PARLIAMONE | 0xFriday | 4 Dicembre 2026",
+   "narration": "Bitcoin targets the critical volume cluster between 41,000 and 44,000 dollars. Between November 2021 and January 2022, Bitcoin fell 45%, dropping from 65,467 to 36,277 dollars. The macro volume profile shows institutional liquidity clustered between 41,000 and 44,000. On the upside, overhead resistance remains anchored at 60,000 dollars. Testing these nodes will determine whether big buyers defend the cyclical structure. Losing 41,000 dollars opens the door to deeper drawdowns. Follow for tomorrow's update.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Bitcoin approaches its macro volume cluster between 41,000 and 44,000 dollars. Major resistance sits at 60,000 dollars.",
+   "hashtags": [
+    "#Bitcoin",
+    "#VolumeProfile",
+    "#CryptoTrading",
+    "#BTC",
+    "#MarketAnalysis"
+   ]
+  },
+  {
+   "levels": [
+    30000.0,
+    60000.0
+   ],
+   "history": null,
+   "title": "Bitcoin at $30,000: The Cycle's Last Stand",
+   "hook": "Bitcoin AT $30,000",
+   "beats": [
+    {
+     "say": "Bitcoin marks 30,000 dollars as the absolute line in the sand for its macro thesis.",
+     "show": "Bitcoin AT $30,000",
+     "figure": "$30,000"
+    },
+    {
+     "say": "The monthly chart candle sits deeply compressed at the lower end of the range.",
+     "show": "Monthly weakness",
+     "figure": ""
+    },
+    {
+     "say": "Macro chart inefficiencies can take up to eighteen months to fully resolve.",
+     "show": "18-month lag",
+     "figure": "18 months"
+    },
+    {
+     "say": "Losing 30,000 dollars would represent a structural failure worse than the 2022 bear market.",
+     "show": "Structural breakdown",
+     "figure": "$30,000"
+    },
+    {
+     "say": "Only reclaiming 60,000 dollars restores long-term upward momentum. Follow for tomorrow's update.",
+     "show": "Reclaim $60,000",
+     "figure": "$60,000"
+    }
+   ],
+   "origin": "0xTalks",
+   "source_video": "ROBA FOLLE, PARLIAMONE | 0xFriday | 4 Dicembre 2026",
+   "narration": "Bitcoin marks 30,000 dollars as the absolute line in the sand for its macro thesis. The monthly chart candle sits deeply compressed at the lower end of the range. Macro chart inefficiencies can take up to eighteen months to fully resolve. Losing 30,000 dollars would represent a structural failure worse than the 2022 bear market. Only reclaiming 60,000 dollars restores long-term upward momentum. Follow for tomorrow's update.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Bitcoin views the 30,000 dollar level as its final cyclical defense. Reclaiming 60,000 is vital to reverse current weakness.",
+   "hashtags": [
+    "#Bitcoin",
+    "#TechnicalAnalysis",
+    "#BTC",
+    "#CryptoLevels",
+    "#MarketCrash"
+   ]
+  },
+  {
+   "levels": [
+    52000.0,
+    55000.0
+   ],
+   "history": null,
+   "title": "Bitcoin Under $55,000: No Ground for Long Trades",
+   "hook": "Bitcoin UNDER $55,000",
+   "beats": [
+    {
+     "say": "Bitcoin trades in a dominant downtrend with zero technical validation for long positions below 55,000.",
+     "show": "Bitcoin UNDER $55,000",
+     "figure": "$55,000"
+    },
+    {
+     "say": "Daily price action points toward a falling wedge compression before the next move.",
+     "show": "Downward wedge",
+     "figure": ""
+    },
+    {
+     "say": "Perpetual funding rates turned deeply negative as the market tested 52,000 dollars.",
+     "show": "Negative funding",
+     "figure": "$52,000"
+    },
+    {
+     "say": "Shorts are heavily crowded at the bottom, creating fuel for a violent short squeeze.",
+     "show": "Crowded shorts",
+     "figure": ""
+    },
+    {
+     "say": "Until 55,000 dollars is reclaimed, upside moves remain temporary counter-trend rallies. Follow for tomorrow's update.",
+     "show": "Target $55,000",
+     "figure": "$55,000"
+    }
+   ],
+   "origin": "0xTalks",
+   "source_video": "ROBA FOLLE, PARLIAMONE | 0xFriday | 4 Dicembre 2026",
+   "narration": "Bitcoin trades in a dominant downtrend with zero technical validation for long positions below 55,000. Daily price action points toward a falling wedge compression before the next move. Perpetual funding rates turned deeply negative as the market tested 52,000 dollars. Shorts are heavily crowded at the bottom, creating fuel for a violent short squeeze. Until 55,000 dollars is reclaimed, upside moves remain temporary counter-trend rallies. Follow for tomorrow's update.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Bitcoin remains locked in a bearish continuation pattern below 55,000 dollars. Negative funding at 52,000 indicates crowded short positioning.",
+   "hashtags": [
+    "#Bitcoin",
+    "#ShortSqueeze",
+    "#CryptoTrading",
+    "#BTC",
+    "#PriceAction"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Bitcoin Erases $1.5 Billion in Derivatives Flush",
+   "hook": "Bitcoin -$1.5 BILLION",
+   "beats": [
+    {
+     "say": "Bitcoin saw 1.5 billion dollars in open interest completely erased during the drop.",
+     "show": "Bitcoin -$1.5 BILLION",
+     "figure": "-$1.5B"
+    },
+    {
+     "say": "An 11% slide wiped out between 343,000 and 362,000 Bitcoin worth of speculative leverage.",
+     "show": "343K BTC wiped",
+     "figure": "343,000 BTC"
+    },
+    {
+     "say": "Single-day liquidations exceeded the combined totals of the FTX collapse and the 2020 crash.",
+     "show": "Record liquidations",
+     "figure": ""
+    },
+    {
+     "say": "The sell-off occurred without any protocol exploit, driven entirely by forced margin liquidations.",
+     "show": "Leverage reset",
+     "figure": ""
+    },
+    {
+     "say": "This complete speculative flush cleans the market order books. Follow for tomorrow's update.",
+     "show": "Clean books",
+     "figure": ""
+    }
+   ],
+   "origin": "0xTalks",
+   "source_video": "ROBA FOLLE, PARLIAMONE | 0xFriday | 4 Dicembre 2026",
+   "narration": "Bitcoin saw 1.5 billion dollars in open interest completely erased during the drop. An 11% slide wiped out between 343,000 and 362,000 Bitcoin worth of speculative leverage. Single-day liquidations exceeded the combined totals of the FTX collapse and the 2020 crash. The sell-off occurred without any protocol exploit, driven entirely by forced margin liquidations. This complete speculative flush cleans the market order books. Follow for tomorrow's update.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Bitcoin liquidations in a single day surpassed both FTX and March 2020 combined, eliminating 1.5 billion dollars in open interest.",
+   "hashtags": [
+    "#Bitcoin",
+    "#Liquidations",
+    "#CryptoNews",
+    "#BTC",
+    "#Futures"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Bitcoin: 22,000 Keys Shield Satoshi's Fortune",
+   "hook": "Bitcoin 22,000 KEYS",
+   "beats": [
+    {
+     "say": "Bitcoin shields Satoshi's 1.1 million coins across nearly 22,000 distinct private keys.",
+     "show": "Bitcoin 22,000 KEYS",
+     "figure": "22,000"
+    },
+    {
+     "say": "Recent chatter surrounding artificial intelligence and quantum computing ignited broad cryptographic panic.",
+     "show": "Quantum panic",
+     "figure": ""
+    },
+    {
+     "say": "Official cybersecurity timelines from NIST project post-quantum migration targets out to 2035.",
+     "show": "Target 2035",
+     "figure": "2035"
+    },
+    {
+     "say": "An attacker would have to break thousands of independent addresses simultaneously, preventing sudden supply shocks.",
+     "show": "No sudden dump",
+     "figure": "1.1M BTC"
+    },
+    {
+     "say": "Draft proposals for post-quantum signatures arrive in January 2027. Follow for tomorrow's update.",
+     "show": "Draft 2027",
+     "figure": "2027"
+    }
+   ],
+   "origin": "0xTalks",
+   "source_video": "ROBA FOLLE, PARLIAMONE | 0xFriday | 4 Dicembre 2026",
+   "narration": "Bitcoin shields Satoshi's 1.1 million coins across nearly 22,000 distinct private keys. Recent chatter surrounding artificial intelligence and quantum computing ignited broad cryptographic panic. Official cybersecurity timelines from NIST project post-quantum migration targets out to 2035. An attacker would have to break thousands of independent addresses simultaneously, preventing sudden supply shocks. Draft proposals for post-quantum signatures arrive in January 2027. Follow for tomorrow's update.",
+   "ticker": "BTC-USD",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Satoshi's 1.1 million Bitcoin stash is split across 22,000 separate private keys, mitigating sudden systemic supply risk from quantum advances.",
+   "hashtags": [
+    "#Bitcoin",
+    "#Cryptography",
+    "#SatoshiNakamoto",
+    "#BTC",
+    "#Tech"
+   ]
+  }
+ ],
+ "carousels": {
+  "en": {
+   "topic": "Bitcoin Crash and Critical Macro Levels",
+   "caption": "Deep dive into Bitcoin's current market structure: record liquidations, volume nodes, and multi-year cyclical levels. Follow for tomorrow's update.",
+   "sentiment": "bearish",
+   "ticker": "BTC-USD",
+   "slides": [
+    {
+     "title": "Bitcoin at $44,996: The Crossroads",
+     "body": "A 63% drawdown from historical peaks triggered record liquidations and opened a critical market phase.",
+     "say": "Bitcoin printed a low at 44,996 dollars after a 63% drop from its peak, completely purging leverage across derivatives."
+    },
+    {
+     "title": "Record Realized Loss Spikes",
+     "body": "On-chain realized losses reached historic single-day peaks, mirroring previous cycle capitulation moments.",
+     "say": "Daily realized losses surged to record highs, a metric that historically coincided with the final stages of bear markets."
+    },
+    {
+     "title": "Sub-$52,000 Realized Price Compression",
+     "body": "Trading beneath the 52,000 dollar realized price puts the MVRV ratio into cyclical floor territory.",
+     "say": "The market remains below its 52,000 dollar realized price, a condition that past cycles sustained for four to six months."
+    },
+    {
+     "title": "Volume Support at $41,000",
+     "body": "Volume profiling shows heavy institutional demand waiting between 41,000 and 44,000 dollars.",
+     "say": "Institutional volume nodes establish primary downside support between 41,000 and 44,000 dollars."
+    },
+    {
+     "title": "The $30,000 Macro Floor",
+     "body": "The 30,000 dollar milestone marks the absolute floor for the long-term cyclical thesis.",
+     "say": "Breaking below 30,000 dollars would invalidate historical adoption trends and fracture the macro bull framework."
+    },
+    {
+     "title": "Resistance Sits at $55,000",
+     "body": "No valid bullish continuation exists until the price firmly recaptures 55,000 and 60,000 dollars.",
+     "say": "Only reclaiming 55,000 dollars will neutralize the immediate bearish trend. Follow for tomorrow's update."
+    }
+   ],
+   "hashtags": [
+    "#Bitcoin",
+    "#BTC",
+    "#CryptoAnalysis",
+    "#MarketStructure",
+    "#MVRV",
+    "#Trading",
+    "#Crypto"
+   ]
+  }
+ }
+}
