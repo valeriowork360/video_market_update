@@ -784,12 +784,12 @@
  },
  "mZJxUUBDNBE": {
   "status": "pending",
-  "attempts": 0,
+  "attempts": 1,
   "channel": "Jeremy Lefebvre Clips",
   "title": "AMD & Palantir Shareholders! Here's What Comes NEXT",
   "first_seen": "2026-12-04T04:32:27.107799+00:00",
-  "tries": 2,
-  "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
+  "tries": 3,
+  "last_error": "gemini-3.5-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on"
  },
  "qfwdW25cy4w": {
   "status": "done",
@@ -811,21 +811,21 @@
  },
  "3tE5eHp7I5U": {
   "status": "pending",
-  "attempts": 0,
+  "attempts": 1,
   "channel": "Jeremy Lefebvre Clips",
   "title": "ATTENTION! This Stock is COLLAPSING After Hours",
   "first_seen": "2026-12-04T07:30:09.857842+00:00",
-  "tries": 2,
-  "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
+  "tries": 3,
+  "last_error": "gemini-3.7-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again "
  },
  "U-XmTsaQe3Y": {
   "status": "pending",
-  "attempts": 0,
+  "attempts": 1,
   "channel": "Jeremy Lefebvre Clips",
   "title": "2027 STOCK MARKET WARNING! Investors Need to See This",
   "first_seen": "2026-12-04T07:30:10.804003+00:00",
-  "tries": 2,
-  "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
+  "tries": 3,
+  "last_error": "gemini-3.7-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on"
  },
  "SEsZQcK2k68": {
   "status": "pending",
@@ -856,11 +856,20 @@
  },
  "fU7K3FWsMXU": {
   "status": "pending",
-  "attempts": 1,
+  "attempts": 2,
   "channel": "0xTalks",
   "title": "ROBA FOLLE, PARLIAMONE | 0xFriday | 4 Dicembre 2026",
   "first_seen": "2026-12-04T23:16:43.589401+00:00",
+  "tries": 2,
+  "last_error": "gemini-3.7-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again "
+ },
+ "9dqZJ75Bdpg": {
+  "status": "pending",
+  "attempts": 1,
+  "channel": "Jason Pizzino",
+  "title": "Bitcoin Capitulation Is Calling (End of The 4-Year Cycle)",
+  "first_seen": "2026-12-05T04:24:54.371196+00:00",
   "tries": 1,
-  "last_error": "video non leggibile da Gemini (privato, live in corso o non pronto)"
+  "last_error": "gemini-3.7-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again "
  }
 }
