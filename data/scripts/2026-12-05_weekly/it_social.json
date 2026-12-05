@@ -1,0 +1,49 @@
+{
+ "shorts": [],
+ "carousels": [
+  {
+   "topic": "Bitcoin crolla e Wall Street frena",
+   "caption": "Una settimana difficile per i mercati vede Bitcoin arretrare del 29% e Wall Street frenare sui supporti chiave. Nvidia rinvia il bilancio trimestrale mentre i rendimenti obbligazionari restano elevati. Segui per l'aggiornamento di domani.",
+   "sentiment": "neutral",
+   "ticker": null,
+   "hashtags": [
+    "#Bitcoin",
+    "#WallStreet",
+    "#Nvidia",
+    "#Nasdaq",
+    "#MercatiFinanziari",
+    "#Finanza",
+    "#Trading",
+    "#Criptovalute",
+    "#SP500"
+   ],
+   "slides": [
+    {
+     "title": "Bitcoin crolla a 42.000 dollari: perché?",
+     "body": "Ecco cosa è successo questa settimana tra vendite record, lo stop di Nvidia e le tensioni a Wall Street."
+    },
+    {
+     "title": "Crollo record per Bitcoin",
+     "body": "Con un ribasso del 29% Bitcoin scivola a 42.079 dollari, testando la media a 400 settimane dopo la rottura di quota 48.000."
+    },
+    {
+     "title": "Wall Street frena sui supporti",
+     "body": "L'indice S&P 500 arretra a 7.297 punti. Senza la tenuta dei 7.300 punti il rischio è una ricerca di supporti verso quota 7.100."
+    },
+    {
+     "title": "Nvidia rinvia il bilancio",
+     "body": "Nvidia rinvia il deposito trimestrale dopo le audizioni a Washington e cede oltre il 37% dai massimi, appesantendo l'intero Nasdaq."
+    },
+    {
+     "title": "Rendimento decennale sopra il 5%",
+     "body": "Il rendimento del titolo decennale americano sale al 5%, comprimendo i multipli azionari e premiando la rotazione verso comparti difensivi."
+    },
+    {
+     "title": "Cosa aspettarsi adesso",
+     "body": "La volatilità impone disciplina mentre i mercati attendono la Federal Reserve: segui per l'aggiornamento di domani."
+    }
+   ]
+  }
+ ],
+ "model": "gemini-3.8-flash"
+}

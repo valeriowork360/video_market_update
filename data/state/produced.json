@@ -573,5 +573,56 @@
    "9dqZJ75Bdpg",
    "fU7K3FWsMXU"
   ]
+ },
+ "2026-12-05_weekly": {
+  "langs": {
+   "it": {
+    "long": true,
+    "title": "Bitcoin crolla del 29%, Nvidia rinvia il 10-Q e Wall Street frena",
+    "sent": [
+     "c:1"
+    ],
+    "shorts": 0,
+    "carousels": 1,
+    "social": true
+   },
+   "en": {
+    "long": true,
+    "title": "Bitcoin Crashes 29% as Nvidia Shakes Wall Street: Weekly Recap",
+    "sent": [
+     "c:1"
+    ],
+    "shorts": 0,
+    "carousels": 1,
+    "social": true
+   }
+  },
+  "notes": [
+   "AqOWziMo2zg",
+   "RunXZnmIsR0",
+   "aVVHohyVE8c",
+   "jgIEADXFa_U",
+   "oJMk7Ouadco",
+   "AFy_nbUNhWM",
+   "kolUQ5JgC0g",
+   "6jIipw139c0",
+   "ZeIweVtBVYk",
+   "fanj6AutdD8",
+   "kZh7f6fmfN0",
+   "kraQeXqfWfM",
+   "3tE5eHp7I5U",
+   "WclvRCsBSl8",
+   "mLZE5F2J6vc",
+   "qfwdW25cy4w",
+   "9dqZJ75Bdpg",
+   "U-XmTsaQe3Y",
+   "4Sl5SIyTpc4",
+   "Wiet0gRedZw",
+   "6Dza4FZDv0A",
+   "W-EeCjrJ3qM",
+   "RtYbR03Pie0",
+   "fU7K3FWsMXU",
+   "HkWemOYpJPQ"
+  ]
  }
 }

@@ -1,0 +1,50 @@
+{
+ "shorts": [],
+ "carousels": [
+  {
+   "topic": "Bitcoin Crash and Market Volatility",
+   "caption": "Bitcoin tumbled 29% this week while tech stocks faced sharp pressure following Nvidia's delayed regulatory filing. Critical support levels are being tested across both crypto and equities as yields hold near 5.0%. How are you managing your portfolio risk right now?",
+   "sentiment": "neutral",
+   "ticker": null,
+   "hashtags": [
+    "#Bitcoin",
+    "#Crypto",
+    "#Nvidia",
+    "#StockMarket",
+    "#SP500",
+    "#Nasdaq",
+    "#Investing",
+    "#Finance",
+    "#Economy",
+    "#VIX"
+   ],
+   "slides": [
+    {
+     "title": "Bitcoin Crashes 29%: What Just Happened?",
+     "body": "Here is everything you need to know about this week's crypto liquidation and Wall Street selloff."
+    },
+    {
+     "title": "Historic Crypto Liquidations",
+     "body": "Bitcoin dropped 29% to $42,079, breaking below cycle supports, while Ethereum plunged 22% to $1,294 amid heavy volume and quantum concerns."
+    },
+    {
+     "title": "Nvidia Shakes Wall Street",
+     "body": "Nvidia pulled back over 37% from highs after delaying its quarterly filing, pressuring mega-cap tech and wiping out weekly index gains."
+    },
+    {
+     "title": "Equities Flat as VIX Spikes",
+     "body": "The S&P 500 closed flat at 7,297 after Friday's drop. Meanwhile, the VIX surged 17% to 22 and benchmark Treasury yields reached 5.0%."
+    },
+    {
+     "title": "December Seasonality Ahead",
+     "body": "Following three negative autumn months, December historically closes higher every time, despite aggressive tax-loss selling during the first three weeks."
+    },
+    {
+     "title": "The Bottom Line",
+     "body": "Controlling drawdown risk protects capital far more effectively than attempting to time speculative bottoms. Follow for tomorrow's update."
+    }
+   ]
+  }
+ ],
+ "model": "gemini-3.8-flash"
+}
