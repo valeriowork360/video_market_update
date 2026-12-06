@@ -770,7 +770,7 @@
   "channel": "Jeremy Lefebvre Clips",
   "title": "THIS STOCK Is Setting Up for a MASSIVE RUN! Huge Opportunity",
   "first_seen": "2026-12-04T04:32:19.047274+00:00",
-  "tries": 4,
+  "tries": 5,
   "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
  },
  "0KDPjKvpPFE": {
@@ -783,13 +783,13 @@
   "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
  },
  "mZJxUUBDNBE": {
-  "status": "pending",
+  "status": "done",
   "attempts": 1,
   "channel": "Jeremy Lefebvre Clips",
   "title": "AMD & Palantir Shareholders! Here's What Comes NEXT",
   "first_seen": "2026-12-04T04:32:27.107799+00:00",
-  "tries": 4,
-  "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
+  "tries": 5,
+  "done_at": "2026-12-06T02:38:09.302739+00:00"
  },
  "qfwdW25cy4w": {
   "status": "done",
@@ -833,7 +833,7 @@
   "channel": "Jeremy Lefebvre Clips",
   "title": "HUGE UPSIDE POTENTIAL! My December 2026 Stock Picks",
   "first_seen": "2026-12-04T07:30:17.786216+00:00",
-  "tries": 4,
+  "tries": 5,
   "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
  },
  "WclvRCsBSl8": {
