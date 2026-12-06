@@ -1,0 +1,168 @@
+{
+ "market_relevance": 10,
+ "scope": "global",
+ "kind": "stock pick",
+ "summary": "The author discusses six core stocks he plans to buy in December, emphasizing fundamental projections, long-term wealth compounding, and ignoring short-term market noise. He highlights Celsius Holdings, Netflix, and American Express, providing detailed valuation models and multi-year compound growth rates up to 2030. Following a sharp intraday drop in Celsius due to conference commentary, he evaluates his broader portfolio and explains why certain winners like Palantir and Celsius remain non-negotiable long-term holds. Finally, he ranks his positions and weighs potential sale candidates such as Estee Lauder and Revolve against his disciplined investment framework.",
+ "digest_it": "L'autore presenta sei azioni da comprare a dicembre, tra cui Celsius, Netflix e American Express, analizzandone i fondamentali a lungo termine. Sottolinea l'importanza di ignorare il rumore di mercato a breve termine e di concentrarsi sulla crescita pluriennale del portafoglio. Successivamente, esamina il calo recente di Celsius e discute i titoli in portafoglio, distinguendo tra quelli che terrebbe per sempre e quelli cedibili in teoria.",
+ "author_tone": "bullish",
+ "tone_evidence": "He expresses extreme excitement about multiple stocks and highlights high projected multi-year compound returns.",
+ "key_points": [
+  {
+   "point": "Celsius is ranked second in Amazon's beverage best sellers.",
+   "timestamp": "02:17"
+  },
+  {
+   "point": "Netflix projected base case reaches $78 billion revenue by 2030 with a 30% compounding rate.",
+   "timestamp": "07:17"
+  },
+  {
+   "point": "American Express projected revenue reaches $113 billion by 2030 with strong protection models.",
+   "timestamp": "08:30"
+  },
+  {
+   "point": "Compound interest calculator shows $1,500 monthly investment grows to $1.8 million at 10% over 25 years.",
+   "timestamp": "05:32"
+  },
+  {
+   "point": "Celsius stock dropped roughly 9% after an investor conference held during trading hours.",
+   "timestamp": "14:02"
+  },
+  {
+   "point": "Celsius follows pricing set by market leaders Monster and Red Bull rather than leading.",
+   "timestamp": "17:08"
+  },
+  {
+   "point": "Palantir, Meta, AMD, ELF, Cheesecake Factory, Amazon, Estee Lauder, Honest, SoFi, Revolve, and Celsius are reviewed.",
+   "timestamp": "18:33"
+  },
+  {
+   "point": "Palantir, SoFi, ELF, and Celsius are considered non-negotiable sells that he refuses to part with.",
+   "timestamp": "19:26"
+  }
+ ],
+ "moments": [
+  {
+   "timestamp": "00:00",
+   "topic": "Celsius Holdings investment overview",
+   "claim": "Celsius is heating up with key investor conferences and strong Amazon rankings.",
+   "details": "The author highlights upcoming investor conferences and Amazon best-seller lists where Celsius ranks high in multiple beverage categories, competing against major brands. He advises listening to investor conferences as a primary source of detailed company information.",
+   "surprise": "Celsius ranks as the number two best seller in Amazon's broader beverage category.",
+   "kind": "reasoning",
+   "ticker": "CELH",
+   "conclusion": "Celsius shows strong fundamentals and market positioning for multi-year growth.",
+   "reasoning": "Identify conference schedule -> review past management statements -> anticipate better insight than earnings calls -> conclude on stock momentum.",
+   "correlation": "Investor conference attendance leads to better direct insights than standard earnings calls.",
+   "question": "Are you paying attention to investor conferences for your holdings?"
+  },
+  {
+   "timestamp": "06:40",
+   "topic": "Netflix stock analysis",
+   "claim": "Netflix offers incredible multi-year upside with strong projected revenue growth by 2030.",
+   "details": "The author projects Netflix revenue around $78 billion by 2030 with net income near $27 billion. Even under conservative bear-case scenarios, the stock yields a 20% plus compound annual growth rate.",
+   "surprise": "Even the bear case gives a 20% plus compound annual growth rate.",
+   "kind": "setup",
+   "ticker": "NFLX",
+   "scenario": "Base case: 78B revenue, 27B net income, 30% compounding rate; Bear case: 20% compound annual growth.",
+   "conclusion": "Netflix remains a top pick despite conservative valuation adjustments.",
+   "reasoning": "Examine revenue projections -> apply 25-30 PE multiples -> calculate compound growth -> evaluate bear case resilience.",
+   "correlation": "Higher revenue scale combined with steady PE multiples generates strong double-digit returns.",
+   "question": "Is your bear case still outperforming the S&P 500?",
+   "levels": [
+    {
+     "value": 61.58,
+     "label": "high"
+    }
+   ]
+  },
+  {
+   "timestamp": "08:10",
+   "topic": "American Express business model resilience",
+   "claim": "American Express is a well-protected business model with strong multi-year compounding potential.",
+   "details": "The author projects AXP to reach $113 billion in revenue and $20 billion in net income by 2030. Using a 28-33 PE multiple, the stock offers a 30% compound annual growth rate.",
+   "surprise": "AXP outperforms the S&P 500 even under conservative bear-case assumptions.",
+   "kind": "setup",
+   "ticker": "AXP",
+   "scenario": "Base case: 113B revenue, 20B net income, 30% compound growth; Bear case: 5% revenue growth, double-digit returns.",
+   "conclusion": "American Express provides exceptional downside protection and outperformance.",
+   "reasoning": "Assess moat durability -> project revenue and net income -> apply standard PE multiples -> calculate expected return.",
+   "correlation": "Strong balance sheet and high profit margins drive long-term earnings per share growth.",
+   "question": "Can any competitor disrupt American Express's moat over the next decade?",
+   "levels": [
+    {
+     "value": 315.85,
+     "label": "high"
+    }
+   ]
+  },
+  {
+   "timestamp": "14:02",
+   "topic": "Celsius stock drop and long-term outlook",
+   "claim": "Celsius suffered a sharp temporary drop following investor conference commentary, but the author's long-term thesis remains unchanged.",
+   "details": "The stock gained earlier in the day before falling nearly 9% within minutes following an investor conference. The author notes that Celsius brand growth will take time to recover after cutting products going into fall, making short-term recovery unlikely over the next few quarters. However, he views it similarly to how he viewed Monster in the past, maintaining multi-year conviction.",
+   "surprise": "The stock dropped 9% in a matter of minutes following conference remarks.",
+   "kind": "opinion",
+   "ticker": "CELH",
+   "conclusion": "Celsius does not lead on pricing, following Monster and Red Bull instead, which the author considers a smart strategy for a smaller player.",
+   "reasoning": "Company conference -> market reaction causes sharp drop -> author maintains long-term view because brand growth takes time. Disproven if fundamental energy drink market share collapses permanently.",
+   "correlation": "Fireside chat at investor conference linked directly to immediate intraday stock sell-off.",
+   "question": "Can Celsius recover its momentum within the next few quarters after cutting products?",
+   "history": {
+    "symbol": "CELH",
+    "start": "2024-06",
+    "end": "2024-12",
+    "story": "Stock experienced strong gains followed by a sudden 9% intraday drop after conference remarks.",
+    "parallel": "Compared to early days of Monster beverage stock volatility."
+   }
+  },
+  {
+   "timestamp": "17:56",
+   "topic": "Evaluating portfolio stocks to sell",
+   "claim": "When asked which stock he would sell from his public portfolio, the author categorizes holdings into non-negotiable holds and potential candidates.",
+   "details": "Reviewing his green positions including Palantir, Meta, AMD, ELF, Cheesecake Factory, Amazon, Estee Lauder, Honest, SoFi, Revolve, and Celsius, he eliminates holdings he refuses to sell. Palantir, ELF, and SoFi are deemed non-negotiable because he wants to hold them for decades. He narrows down potential sale candidates between Estee Lauder and Revolve, ultimately leaning toward Revolve.",
+   "surprise": "Palantir total gains exceed 175,000 dollars while other holdings show massive percentage increases.",
+   "kind": "opinion",
+   "ticker": "PLTR",
+   "conclusion": "If forced to pick between Estee Lauder and Revolve to sell, he would choose Revolve while keeping long-term winners.",
+   "reasoning": "List of green stocks -> filter out core long-term holdings -> compare remaining candidates -> select weakest candidate. Disproven if valuation expansion forces a re-evaluation.",
+   "correlation": "Public portfolio performance linked to individual company long-term brand durability.",
+   "question": "Which of your winning stocks would you sacrifice if forced to liquidate one position?"
+  }
+ ],
+ "tickers": [
+  "CELH",
+  "NFLX",
+  "AXP",
+  "PLTR",
+  "META",
+  "AMD",
+  "AMZN",
+  "SOFI",
+  "EL",
+  "ELF"
+ ],
+ "predictions": [
+  "Netflix revenue to reach approximately $78 billion by 2030",
+  "American Express revenue to reach approximately $113 billion by 2030",
+  "Celsius brand will take several quarters to recover its growth momentum."
+ ],
+ "catalysts": [
+  "Morgan Stanley Global Consumer and Retail Conference on December 2, 2026",
+  "Upcoming earnings reports and future investor conferences for portfolio companies"
+ ],
+ "rumors": [],
+ "curiosities": [
+  "The author records cyber Monday data while managing multiple home renovation projects.",
+  "The author compares his long-term holding strategy for Celsius to how he viewed Monster Beverage back in the 2000s."
+ ],
+ "promo": false,
+ "language": "en",
+ "video_id": "SEsZQcK2k68",
+ "title": "HUGE UPSIDE POTENTIAL! My December 2026 Stock Picks",
+ "author": "Jeremy Lefebvre Clips",
+ "url": "https://www.youtube.com/watch?v=SEsZQcK2k68",
+ "published": "2026-12-06T12:00:14+00:00",
+ "duration_min": 22,
+ "partial": false,
+ "analysed_at": "2026-12-06T19:03:07.542728+00:00",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -828,13 +828,13 @@
   "done_at": "2026-12-05T13:39:57.357886+00:00"
  },
  "SEsZQcK2k68": {
-  "status": "pending",
+  "status": "done",
   "attempts": 0,
   "channel": "Jeremy Lefebvre Clips",
   "title": "HUGE UPSIDE POTENTIAL! My December 2026 Stock Picks",
   "first_seen": "2026-12-04T07:30:17.786216+00:00",
-  "tries": 5,
-  "last_error": "Gemini non riesce ad aprire questo video adesso (live appena finita, video riservato o rimosso)"
+  "tries": 6,
+  "done_at": "2026-12-06T19:03:07.543107+00:00"
  },
  "WclvRCsBSl8": {
   "status": "done",
