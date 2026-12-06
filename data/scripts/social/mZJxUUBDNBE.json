@@ -1,0 +1,312 @@
+{
+ "it": [
+  {
+   "levels": [],
+   "history": {
+    "symbol": "AAPL",
+    "start": "2023-12",
+    "end": "2023-12"
+   },
+   "title": "Apple a 190 $: la lezione di Warren Buffett",
+   "hook": "APPLE A 190 $",
+   "beats": [
+    {
+     "say": "Apple a 190 dollari è diventata la scommessa più redditizia di Warren Buffett.",
+     "show": "APPLE A 190 $",
+     "figure": "190 $"
+    },
+    {
+     "say": "Buffett non ha comprato ai primi iPhone, ma solo quando il multiplo prezzo utili è sceso.",
+     "show": "INGRESSO RITARDATO",
+     "figure": ""
+    },
+    {
+     "say": "Il titolo è partito da 21 dollari all'inizio del ciclo fino a toccare 195 dollari a dicembre 2023.",
+     "show": "DA 21 A 195 $",
+     "figure": "21 $"
+    },
+    {
+     "say": "Sempre a dicembre 2023 il minimo è stato a 190 dollari, con un calo di appena il -3% in zero mesi.",
+     "show": "CALO DEL -3%",
+     "figure": "-3%"
+    },
+    {
+     "say": "Aspettare un modello di business collaudato batte quasi sempre la speculazione precoce sulle novità.",
+     "show": "MODELLO COLLAUDATO",
+     "figure": ""
+    },
+    {
+     "say": "I flussi di cassa solidi premiano la pazienza. Segui per l'aggiornamento di domani.",
+     "show": "FLUSSI SOLIDI",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "AMD & Palantir Shareholders! Here's What Comes NEXT",
+   "narration": "Apple a 190 dollari è diventata la scommessa più redditizia di Warren Buffett. Buffett non ha comprato ai primi iPhone, ma solo quando il multiplo prezzo utili è sceso. Il titolo è partito da 21 dollari all'inizio del ciclo fino a toccare 195 dollari a dicembre 2023. Sempre a dicembre 2023 il minimo è stato a 190 dollari, con un calo di appena il -3% in zero mesi. Aspettare un modello di business collaudato batte quasi sempre la speculazione precoce sulle novità. I flussi di cassa solidi premiano la pazienza. Segui per l'aggiornamento di domani.",
+   "ticker": "AAPL",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "La strategia di Warren Buffett su Apple dimostra il valore della pazienza e dei multipli ragionevoli rispetto all'hype iniziale. Segui per l'aggiornamento di domani.",
+   "hashtags": [
+    "#Apple",
+    "#WarrenBuffett",
+    "#Finanza",
+    "#Investimenti",
+    "#Borsa"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "AMD con chip x86: accordo per i robotaxi Waymo",
+   "hook": "AMD CHIP X86",
+   "beats": [
+    {
+     "say": "AMD fornirà i suoi processori x86 alla flotta di robotaxi di Waymo.",
+     "show": "AMD CHIP X86",
+     "figure": "x86"
+    },
+    {
+     "say": "L'accordo pluriennale porta i chip edge di AMD direttamente sulle piattaforme di guida autonoma.",
+     "show": "ACCORDO PLURIENNALE",
+     "figure": ""
+    },
+    {
+     "say": "Waymo ha preferito l'architettura AMD invece di utilizzare i chip proprietari di Google.",
+     "show": "BATTE GOOGLE",
+     "figure": ""
+    },
+    {
+     "say": "I chip elaboreranno i dati grezzi dei sensori prima di inviarli al cervello di guida.",
+     "show": "DATI SENSORI",
+     "figure": ""
+    },
+    {
+     "say": "AMD guadagna una posizione strategica nell'intelligenza artificiale fisica. Segui per l'aggiornamento di domani.",
+     "show": "AI FISICA",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "AMD & Palantir Shareholders! Here's What Comes NEXT",
+   "narration": "AMD fornirà i suoi processori x86 alla flotta di robotaxi di Waymo. L'accordo pluriennale porta i chip edge di AMD direttamente sulle piattaforme di guida autonoma. Waymo ha preferito l'architettura AMD invece di utilizzare i chip proprietari di Google. I chip elaboreranno i dati grezzi dei sensori prima di inviarli al cervello di guida. AMD guadagna una posizione strategica nell'intelligenza artificiale fisica. Segui per l'aggiornamento di domani.",
+   "ticker": "AMD",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "AMD si assicura una partnership pluriennale con Waymo per equipaggiare i robotaxi con processori x86. Segui per l'aggiornamento di domani.",
+   "hashtags": [
+    "#AMD",
+    "#Waymo",
+    "#Robotaxi",
+    "#Semiconduttori",
+    "#IntelligenzaArtificiale"
+   ]
+  }
+ ],
+ "en": [
+  {
+   "levels": [],
+   "history": {
+    "symbol": "AAPL",
+    "start": "2023-12",
+    "end": "2023-12"
+   },
+   "title": "Apple at $190: Buffett's Masterclass in Value",
+   "hook": "APPLE AT $190",
+   "beats": [
+    {
+     "say": "Apple at $190 became Warren Buffett's most profitable investment of all time.",
+     "show": "APPLE AT $190",
+     "figure": "$190"
+    },
+    {
+     "say": "Buffett skipped the initial iPhone hype and waited for the price to earnings multiple to compress.",
+     "show": "PATIENT ENTRY",
+     "figure": ""
+    },
+    {
+     "say": "The stock rose from $21 early on to a peak of $195 in December 2023.",
+     "show": "FROM $21 TO $195",
+     "figure": "$21"
+    },
+    {
+     "say": "In December 2023 the low hit $190, marking a drop of -3% in zero months.",
+     "show": "DROP OF -3%",
+     "figure": "-3%"
+    },
+    {
+     "say": "Waiting for durable cash flows easily outperforms jumping early into unproven speculative hype.",
+     "show": "PROVEN CASH FLOW",
+     "figure": ""
+    },
+    {
+     "say": "Real business value always wins over time. Follow for tomorrow's update.",
+     "show": "VALUE WINS",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "AMD & Palantir Shareholders! Here's What Comes NEXT",
+   "narration": "Apple at $190 became Warren Buffett's most profitable investment of all time. Buffett skipped the initial iPhone hype and waited for the price to earnings multiple to compress. The stock rose from $21 early on to a peak of $195 in December 2023. In December 2023 the low hit $190, marking a drop of -3% in zero months. Waiting for durable cash flows easily outperforms jumping early into unproven speculative hype. Real business value always wins over time. Follow for tomorrow's update.",
+   "ticker": "AAPL",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Warren Buffett's historic Apple trade proves that buying durable models at sensible valuations beats speculative hype. Follow for tomorrow's update.",
+   "hashtags": [
+    "#Apple",
+    "#WarrenBuffett",
+    "#Investing",
+    "#Stocks",
+    "#ValueInvesting"
+   ]
+  },
+  {
+   "levels": [
+    80.0,
+    274.0
+   ],
+   "history": null,
+   "title": "Palantir at $274: New Street High Price Target",
+   "hook": "PALANTIR AT $274",
+   "beats": [
+    {
+     "say": "Palantir at $274: Bernstein's new price target implies a massive 63% upside.",
+     "show": "PALANTIR AT $274",
+     "figure": "$274"
+    },
+    {
+     "say": "A five-year expansion deal with FIS continues driving rapid commercial revenue growth.",
+     "show": "5-YEAR DEAL",
+     "figure": "5"
+    },
+    {
+     "say": "Wall Street remains split, with price targets ranging widely from $80 to $274.",
+     "show": "FROM $80 TO $274",
+     "figure": "$80"
+    },
+    {
+     "say": "Reaching the top target requires scaling up to $100 billion in annual recurring revenue.",
+     "show": "$100B REVENUE",
+     "figure": "$100"
+    },
+    {
+     "say": "Valuation multiples leave zero room for disappointment. Follow for tomorrow's update.",
+     "show": "GROWTH MATTERS",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "AMD & Palantir Shareholders! Here's What Comes NEXT",
+   "narration": "Palantir at $274: Bernstein's new price target implies a massive 63% upside. A five-year expansion deal with FIS continues driving rapid commercial revenue growth. Wall Street remains split, with price targets ranging widely from $80 to $274. Reaching the top target requires scaling up to $100 billion in annual recurring revenue. Valuation multiples leave zero room for disappointment. Follow for tomorrow's update.",
+   "ticker": "PLTR",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Palantir's latest five-year deal fuels ambitious analyst targets up to $274, against cautious floors of $80. Follow for tomorrow's update.",
+   "hashtags": [
+    "#Palantir",
+    "#PLTR",
+    "#Stocks",
+    "#AIStocks",
+    "#TechInvesting"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "AMD on x86 Chips: Powering Waymo's Robotaxis",
+   "hook": "AMD X86 CHIPS",
+   "beats": [
+    {
+     "say": "AMD won a deal to power Waymo's robotaxi fleet with x86 chips.",
+     "show": "AMD X86 CHIPS",
+     "figure": "x86"
+    },
+    {
+     "say": "The multiyear agreement deploys AMD embedded processors directly into autonomous driving platforms.",
+     "show": "MULTIYEAR DEAL",
+     "figure": ""
+    },
+    {
+     "say": "Waymo selected external AMD silicon instead of relying on in-house Google hardware.",
+     "show": "BEATS GOOGLE",
+     "figure": ""
+    },
+    {
+     "say": "These processors handle raw sensor data right before routing it into the driving brain.",
+     "show": "SENSOR DATA",
+     "figure": ""
+    },
+    {
+     "say": "AMD captures a critical footprint in edge physical AI. Follow for tomorrow's update.",
+     "show": "PHYSICAL AI",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "AMD & Palantir Shareholders! Here's What Comes NEXT",
+   "narration": "AMD won a deal to power Waymo's robotaxi fleet with x86 chips. The multiyear agreement deploys AMD embedded processors directly into autonomous driving platforms. Waymo selected external AMD silicon instead of relying on in-house Google hardware. These processors handle raw sensor data right before routing it into the driving brain. AMD captures a critical footprint in edge physical AI. Follow for tomorrow's update.",
+   "ticker": "AMD",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "AMD secures a multiyear partnership with Waymo to process sensor data across autonomous robotaxis. Follow for tomorrow's update.",
+   "hashtags": [
+    "#AMD",
+    "#Waymo",
+    "#Robotaxi",
+    "#Semiconductors",
+    "#EdgeAI"
+   ]
+  }
+ ],
+ "carousels": {
+  "en": {
+   "topic": "Balancing AI catalysts and value investing",
+   "caption": "From enterprise wins at AMD and Palantir to Warren Buffett's historic entry into Apple: separating durable earnings from speculative momentum. Follow for tomorrow's update.",
+   "sentiment": "neutral",
+   "ticker": null,
+   "slides": [
+    {
+     "title": "From Palantir to Apple: Beyond Hype",
+     "body": "Here is how real enterprise contracts and durable business models beat speculative market hype.",
+     "say": "We break down major catalyst deals for Palantir and AMD, contrasting today's tech frenzy with the timeless investment discipline of Warren Buffett."
+    },
+    {
+     "title": "AMD Powers Waymo Robotaxis",
+     "body": "A multiyear deal deploys x86 processors into Alphabet's autonomous fleet, beating in-house hardware to process raw sensor feeds.",
+     "say": "First, AMD secured a key automotive win by embedding its x86 processors directly into autonomous vehicles, displacing in-house Google hardware."
+    },
+    {
+     "title": "Palantir: $274 Bull Target",
+     "body": "Following a five-year contract with FIS, analyst targets diverge widely from $80 to $274 based on recurring revenue projections.",
+     "say": "In enterprise software, Palantir sparks extreme debate. A five-year contract pushes aggressive upside targets toward $274, while skeptical models hold down at $80."
+    },
+    {
+     "title": "Apple: $190 Value Masterclass",
+     "body": "Buffett entered only after multiples compressed: the position expanded from $21 to $190, closing December 2023 with minimal drawdown.",
+     "say": "To understand valuation, history offers clarity. Warren Buffett created his biggest winner in Apple by waiting for valuation multiples to compress rather than chasing early launches."
+    },
+    {
+     "title": "Speculation Versus Proven Fundamentals",
+     "body": "While unproven startups reach extreme paper valuations, disciplined investors demand proven cash flows and historical durability before putting money at risk.",
+     "say": "Prudent investing avoids binary bets that swing between doubling or dropping 50%, choosing predictable earnings over unproven technological promises."
+    },
+    {
+     "title": "Compounding Over Home Runs",
+     "body": "Sustainable wealth comes from accumulating steady double-digit compounders rather than chasing volatile ten-baggers. Follow for tomorrow's update.",
+     "say": "A resilient portfolio of steady compounders routinely outperforms high-risk gambles over full market cycles. Follow for tomorrow."
+    }
+   ],
+   "hashtags": [
+    "#Investing",
+    "#Palantir",
+    "#AMD",
+    "#Apple",
+    "#WarrenBuffett",
+    "#Stocks",
+    "#Finance",
+    "#WallStreet"
+   ]
+  }
+ }
+}
