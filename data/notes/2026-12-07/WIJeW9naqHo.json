@@ -1,0 +1,145 @@
+{
+ "market_relevance": 10,
+ "scope": "global",
+ "kind": "macro",
+ "summary": "Marco Casario analyzes the opening of overnight and 24/7 trading on major US and European exchanges, examining historical data for the S&P 500 over the past decade. He demonstrates that while night sessions have historically yielded higher returns than daytime trading, this premium has significantly compressed since 2021 as market imbalances reduced. He cautions investors that nighttime trading carries unique risks, including wider spreads, lack of stop-loss execution, and restricted order types.",
+ "digest_it": "L'autore analizza l'apertura delle borse notturne e 24/7, mostrando che i rendimenti notturni storicamente superiori si sono ridotti dal 2021. Spiega che la notte offre premi di rischio ma comporta svantaggi come spread più ampi e l'inoperatività degli stop-loss.",
+ "author_tone": "cautious",
+ "tone_evidence": "He warns viewers about the hidden costs and risks of trading at night, advising caution despite the allure of extended hours.",
+ "key_points": [
+  {
+   "point": "Overnight S&P 500 investments returned 29.500 dollars over 10 years compared to 13.100 dollars during daytime sessions.",
+   "timestamp": "00:16"
+  },
+  {
+   "point": "Nighttime returns for the S&P 500 over a 10-year period reached 11,45% annually versus 2,77% for daytime sessions.",
+   "timestamp": "02:30"
+  },
+  {
+   "point": "Studies from the Federal Reserve Bank of New York show that overnight returns have shrunk to near zero since 2021 due to reduced closing imbalances.",
+   "timestamp": "06:36"
+  },
+  {
+   "point": "Nighttime trading restricts orders exclusively to limit orders, with market orders, stop-losses, and options disabled.",
+   "timestamp": "08:38"
+  },
+  {
+   "point": "An academic study cited by the author measures an additional cost of approximately 7 cents per action during nighttime sessions.",
+   "timestamp": "09:00"
+  }
+ ],
+ "moments": [
+  {
+   "timestamp": "00:15",
+   "topic": "S&P 500 night versus day performance",
+   "claim": "Nighttime trading on US markets has historically generated significantly higher returns than daytime trading over the last decade.",
+   "details": "Ten thousand dollars invested exclusively at night in the S&P 500 grew to 29.500 dollars over ten years, while daytime-only investments reached 13.100 dollars. This performance discrepancy raises questions about whether extending trading hours alters these historical gains.",
+   "surprise": "Night returns were more than double daytime returns over a ten-year span.",
+   "kind": "history",
+   "ticker": "^GSPC",
+   "conclusion": "Night returns represent compensation for holding risk when markets are closed.",
+   "reasoning": "Question: Does night trading destroy daytime profits? -> Evidence: Historical 10-year data shows night returns outperforming day returns -> Conclusion: Night returns exist as compensation for risk, not as a free gift.",
+   "correlation": "Links nighttime holding periods to liquidity provision compensation for market makers.",
+   "question": "If night becomes day, does the overnight profit disappear?",
+   "history": {
+    "symbol": "^GSPC",
+    "start": "2016-11",
+    "end": "2026-11",
+    "story": "Night investments grew to 29.500 dollars while day investments reached 13.100 dollars over 10 years.",
+    "parallel": "Comparing historical night versus day returns to evaluate the impact of expanded trading hours."
+   }
+  },
+  {
+   "timestamp": "01:00",
+   "topic": "Global exchange schedule changes",
+   "claim": "Major exchanges like NASDAQ and Deutsche Börse are introducing extended or 24/7 trading sessions, though major brokers are adopting them gradually.",
+   "details": "Wall Street sessions are expanding with new overnight slots, and Deutsche Börse allows 24/7 trading on DAX actions starting October 2026. However, major institutions like Fidelity are waiting until 2027, and many brokers have not yet decided on overnight operations.",
+   "surprise": "Deutsche Börse implemented 24/7 trading for DAX actions on a digital platform.",
+   "kind": "news",
+   "conclusion": "The infrastructure for night trading exists, but broker adoption is fragmented.",
+   "reasoning": "Question: Are all brokers offering night trading immediately? -> Evidence: Regulatory approvals exist, but major institutions like Fidelity postpone adoption until 2027 -> Conclusion: Night trading is available in theory, but not universally supported by brokers yet.",
+   "correlation": "Links regulatory approval from SEC and BaFin to the gradual rollout by retail brokers.",
+   "question": "Will your broker support overnight trading?"
+  },
+  {
+   "timestamp": "02:20",
+   "topic": "Detailed S&P 500 return breakdown",
+   "claim": "Analyzing S&P 500 ETF data day by day shows that night returns significantly outperform day returns while experiencing about 85% of the day's volatility.",
+   "details": "Over a 10-year period, night trading returned 11,45% annually compared to 2,77% during the day, maintaining a better risk-adjusted return ratio. However, night volatility is roughly 85% of daytime volatility, contradicting the myth that nighttime risk is negligible.",
+   "surprise": "Night volatility reaches 85% of daytime volatility.",
+   "kind": "reasoning",
+   "ticker": "^GSPC",
+   "conclusion": "Night returns are higher, but risk is also higher than commonly perceived.",
+   "reasoning": "Question: Is night risk really half of day risk? -> Evidence: S&P 500 nighttime volatility is 85% of daytime volatility -> Conclusion: Risk at night is substantial and not just half of daytime risk.",
+   "correlation": "Links higher annual night returns (+11,45%) to higher relative volatility (85% of day).",
+   "question": "Does night trading offer lower risk?"
+  },
+  {
+   "timestamp": "03:28",
+   "topic": "Four reasons for the overnight drift",
+   "claim": "The overnight return premium is driven by news flow, closing order imbalances, investor demographics, and compensation for holding overnight risk.",
+   "details": "First, news arrives overnight from Asia and Europe while US markets sleep. Second, closing order imbalances require market makers to absorb overnight risk. Third, different demographic groups trade at closing versus opening. Fourth, traders are compensated for being unable to exit positions during negative overnight events.",
+   "surprise": "Flow of international news explains a large portion of the night-day return gap.",
+   "kind": "reasoning",
+   "ticker": "^GSPC",
+   "conclusion": "Overnight returns compensate market participants for liquidity provision and inability to exit.",
+   "reasoning": "Question: Why does overnight return exist? -> Evidence: Federal Reserve research points to order imbalances and liquidity compensation -> Conclusion: Night returns pay for the inability to react to shocks.",
+   "correlation": "Links closing order imbalances and market maker inventory risk to the overnight return premium.",
+   "question": "Why do markets pay you to hold overnight?"
+  },
+  {
+   "timestamp": "06:16",
+   "topic": "Decline of the overnight drift since 2021",
+   "claim": "Federal Reserve research shows that the overnight return premium has dropped to near zero since 2021 because closing imbalances decreased.",
+   "details": "Between 1998 and 2020, a single overnight hour yielded about 3,7% annually, particularly around European market openings. However, updated Federal Reserve studies show this return has fallen close to zero because closing imbalances halved, reducing the compensation required by liquidity providers.",
+   "surprise": "The historical overnight return premium has dropped to near zero since 2021.",
+   "kind": "history",
+   "ticker": "^GSPC",
+   "conclusion": "The overnight premium has largely evaporated due to lower closing imbalances.",
+   "reasoning": "Question: Have overnight returns remained constant over time? -> Evidence: Fed studies show post-2021 overnight returns collapsed as closing imbalances halved -> Conclusion: Increased participation and liquidity have compressed the overnight premium.",
+   "correlation": "Links reduced closing order imbalances to the compression of overnight returns.",
+   "question": "Did overnight returns disappear after 2021?",
+   "history": {
+    "symbol": "^GSPC",
+    "start": "1998-01",
+    "end": "2020-12",
+    "story": "A single overnight hour yielded 3,7% annually between 1998 and 2020, but dropped close to zero after 2021.",
+    "parallel": "Comparing pre-2021 overnight returns with post-2021 data to show the disappearance of the anomaly."
+   }
+  },
+  {
+   "timestamp": "08:30",
+   "topic": "Trading conditions and rules at night",
+   "claim": "Trading during nighttime sessions involves severe restrictions, including limit-only orders, inactive stop-losses, and wider spreads.",
+   "details": "At night, market orders and stop-losses do not execute, options cannot be traded, and single stocks moving over 20% are temporarily blocked until regular hours. Studies indicate an additional cost of about 7 cents per share during night sessions due to wider spreads.",
+   "surprise": "Stop-loss orders do not trigger during nighttime trading sessions.",
+   "kind": "reasoning",
+   "conclusion": "Night trading requires strict adherence to limit orders and awareness of unprotected risks.",
+   "reasoning": "Question: Can you trade normally at night? -> Evidence: Orders are restricted to limit orders, and stop-losses do not function -> Conclusion: Night trading exposes investors to unmitigated gap risks without stop protection.",
+   "correlation": "Links nighttime trading restrictions to increased execution costs and unmitigated downside risks.",
+   "question": "Are you protected by stop-losses at night?"
+  }
+ ],
+ "tickers": [
+  "^GSPC"
+ ],
+ "predictions": [],
+ "catalysts": [
+  "Fidelity adoption of overnight trading by 2027"
+ ],
+ "rumors": [],
+ "curiosities": [
+  "Two US ETFs launched in June 2022 specifically to capture overnight returns were forced to close after 14 months due to changing market dynamics."
+ ],
+ "promo": true,
+ "language": "it",
+ "video_id": "WIJeW9naqHo",
+ "title": "Wall Street aperta 23 ore:i tuoi soldi rendono meno (cosi dicono)",
+ "author": "Marco Casario",
+ "url": "https://www.youtube.com/watch?v=WIJeW9naqHo",
+ "published": "2026-12-07T10:59:58+00:00",
+ "duration_min": 11,
+ "partial": false,
+ "analysed_at": "2026-12-07T23:37:15.846642+00:00",
+ "model": "gemini-3.5-flash-lite"
+}

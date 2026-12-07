@@ -880,5 +880,32 @@
   "first_seen": "2026-12-07T09:50:07.930727+00:00",
   "tries": 1,
   "done_at": "2026-12-07T09:51:36.507776+00:00"
+ },
+ "p-aDKejPBBI": {
+  "status": "done",
+  "attempts": 0,
+  "channel": "MindTheChart",
+  "title": "SPUTO FATTI SU BITCOIN CHE NESSUNO HA LE PALLE DI DIRE..",
+  "first_seen": "2026-12-07T23:35:19.331666+00:00",
+  "tries": 1,
+  "done_at": "2026-12-07T23:35:42.329782+00:00"
+ },
+ "RgB1kxglJ6g": {
+  "status": "done",
+  "attempts": 0,
+  "channel": "Marco Casario EXTRA",
+  "title": "Perché il tuo PAC non fa il 7% ogni anno: l'errore sull'Interesse Composto",
+  "first_seen": "2026-12-07T23:35:42.331208+00:00",
+  "tries": 1,
+  "done_at": "2026-12-07T23:37:00.947030+00:00"
+ },
+ "WIJeW9naqHo": {
+  "status": "done",
+  "attempts": 0,
+  "channel": "Marco Casario",
+  "title": "Wall Street aperta 23 ore:i tuoi soldi rendono meno (cosi dicono)",
+  "first_seen": "2026-12-07T23:37:00.948503+00:00",
+  "tries": 1,
+  "done_at": "2026-12-07T23:37:15.846971+00:00"
  }
 }
