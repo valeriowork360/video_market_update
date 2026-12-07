@@ -871,5 +871,14 @@
   "first_seen": "2026-12-05T04:24:54.371196+00:00",
   "tries": 2,
   "done_at": "2026-12-05T08:14:11.475031+00:00"
+ },
+ "hotZx2P6Lhs": {
+  "status": "done",
+  "attempts": 0,
+  "channel": "Jason Pizzino",
+  "title": "Bitcoin: The Cycle Is Repeating (Crypto Roadmap for 2027)",
+  "first_seen": "2026-12-07T09:50:07.930727+00:00",
+  "tries": 1,
+  "done_at": "2026-12-07T09:51:36.507776+00:00"
  }
 }
