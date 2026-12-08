@@ -1,0 +1,498 @@
+{
+ "it": [
+  {
+   "levels": [],
+   "history": {
+    "symbol": "^GSPC",
+    "start": "1900-01",
+    "end": "1996-12"
+   },
+   "title": "S&P 500 a -10%: 53 crolli in 96 anni",
+   "hook": "S&P 500 -10%",
+   "beats": [
+    {
+     "say": "S&P 500 ha registrato 53 crolli di almeno il 10% in 96 anni.",
+     "show": "S&P 500 -10%",
+     "figure": "-10%"
+    },
+    {
+     "say": "Tra il 1900 e il 1996 l'indice ha subito una correzione del 10% ogni anno e mezzo.",
+     "show": "96 ANNI STORIA",
+     "figure": "96"
+    },
+    {
+     "say": "Per ben 15 volte le perdite hanno superato il 25%.",
+     "show": "CROLLI DEL 25%",
+     "figure": "-25%"
+    },
+    {
+     "say": "Due guerre mondiali e la Grande Depressione non hanno fermato la crescita delle aziende americane.",
+     "show": "CRISI E RIPRESA",
+     "figure": ""
+    },
+    {
+     "say": "I ribassi a doppia cifra sono la normalità del mercato, non motivi per vendere in perdita.",
+     "show": "DOPPIA CIFRA",
+     "figure": ""
+    },
+    {
+     "say": "Il tempo sul mercato batte il panico. Segui per l'aggiornamento.",
+     "show": "TEMPO BATTE PANICO",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "The FASTEST WAY to Become a GREAT INVESTOR!",
+   "narration": "S&P 500 ha registrato 53 crolli di almeno il 10% in 96 anni. Tra il 1900 e il 1996 l'indice ha subito una correzione del 10% ogni anno e mezzo. Per ben 15 volte le perdite hanno superato il 25%. Due guerre mondiali e la Grande Depressione non hanno fermato la crescita delle aziende americane. I ribassi a doppia cifra sono la normalità del mercato, non motivi per vendere in perdita. Il tempo sul mercato batte il panico. Segui per l'aggiornamento.",
+   "ticker": "^GSPC",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "I dati storici dello S&P 500 mostrano che le correzioni sono parte naturale della crescita economica. Segui per l'aggiornamento.",
+   "hashtags": [
+    "#SP500",
+    "#WallStreet",
+    "#Investimenti",
+    "#MercatiFinanziari",
+    "#Finanza"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Nvidia a 2x: analizzare 100 trimestrali",
+   "hook": "Nvidia 100 TRIMESTRALI",
+   "beats": [
+    {
+     "say": "Nvidia si analizza ascoltando 100 trimestrali a velocità 2x.",
+     "show": "Nvidia 100 TRIMESTRALI",
+     "figure": "100"
+    },
+    {
+     "say": "Studiare i colossi tecnologici richiede di comprendere il modello aziendale prima dei multipli di bilancio.",
+     "show": "MODELLO PRIMA",
+     "figure": ""
+    },
+    {
+     "say": "I bilanci possono mostrare ottimi margini anche quando il vantaggio competitivo sta svanendo.",
+     "show": "TRAPPOLA MULTIPLI",
+     "figure": ""
+    },
+    {
+     "say": "Ascoltare le conference call a velocità doppia accelera la comprensione dei vantaggi competitivi reali.",
+     "show": "VELOCITÀ 2X",
+     "figure": "2x"
+    },
+    {
+     "say": "Comprendere il modello operativo batte qualsiasi grafico. Segui per l'aggiornamento.",
+     "show": "VANTAGGIO REALE",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "The FASTEST WAY to Become a GREAT INVESTOR!",
+   "narration": "Nvidia si analizza ascoltando 100 trimestrali a velocità 2x. Studiare i colossi tecnologici richiede di comprendere il modello aziendale prima dei multipli di bilancio. I bilanci possono mostrare ottimi margini anche quando il vantaggio competitivo sta svanendo. Ascoltare le conference call a velocità doppia accelera la comprensione dei vantaggi competitivi reali. Comprendere il modello operativo batte qualsiasi grafico. Segui per l'aggiornamento.",
+   "ticker": "NVDA",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Comprendere a fondo il vantaggio competitivo di un'azienda batte l'analisi superficiale dei bilanci. Segui per l'aggiornamento.",
+   "hashtags": [
+    "#Nvidia",
+    "#Azioni",
+    "#BigTech",
+    "#Investire",
+    "#Analisi"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "S&P 500 a 20 titoli: la regola anti-panico",
+   "hook": "S&P 500 20 TITOLI",
+   "beats": [
+    {
+     "say": "S&P 500 si affronta con un portafoglio diversificato su 20 titoli.",
+     "show": "S&P 500 20 TITOLI",
+     "figure": "20"
+    },
+    {
+     "say": "Concentrare il capitale su una o due scommesse espone al disastro totale durante i crolli.",
+     "show": "RISCHIO CONCENTRAZIONE",
+     "figure": ""
+    },
+    {
+     "say": "Puntare su 10 o 20 società solide preserva il rendimento e protegge dagli errori gravi.",
+     "show": "DIVERSIFICAZIONE REALE",
+     "figure": "10-20"
+    },
+    {
+     "say": "Investire con cadenza mensile costante elimina l'emotività e accumula quote a prezzi favorevoli.",
+     "show": "PIANO MENSILE",
+     "figure": ""
+    },
+    {
+     "say": "La costanza batte sempre la ricerca del colpo singolo. Segui per l'aggiornamento.",
+     "show": "COSTANZA E RESA",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "The FASTEST WAY to Become a GREAT INVESTOR!",
+   "narration": "S&P 500 si affronta con un portafoglio diversificato su 20 titoli. Concentrare il capitale su una o due scommesse espone al disastro totale durante i crolli. Puntare su 10 o 20 società solide preserva il rendimento e protegge dagli errori gravi. Investire con cadenza mensile costante elimina l'emotività e accumula quote a prezzi favorevoli. La costanza batte sempre la ricerca del colpo singolo. Segui per l'aggiornamento.",
+   "ticker": "^GSPC",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Costruire una diversificazione su 10-20 titoli protegge il portafoglio dalle fluttuazioni estreme. Segui per l'aggiornamento.",
+   "hashtags": [
+    "#SP500",
+    "#Portafoglio",
+    "#Diversificazione",
+    "#Investimenti",
+    "#Finanza"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "S&P 500 a leva: rischio liquidazione al 100%",
+   "hook": "S&P 500 0% MARGINE",
+   "beats": [
+    {
+     "say": "S&P 500 con leva finanziaria espone al 100% di rischio liquidazione.",
+     "show": "S&P 500 0% MARGINE",
+     "figure": "0%"
+    },
+    {
+     "say": "Operare a debito sembra redditizio durante le fasi rialziste ma si trasforma in trappola.",
+     "show": "DEBITO E RISCHIO",
+     "figure": ""
+    },
+    {
+     "say": "L'unione tra leva e volatilità costringe a liquidare proprio sui minimi di mercato.",
+     "show": "STOP FORZATO",
+     "figure": "100%"
+    },
+    {
+     "say": "Mantenere zero leva permette di superare qualsiasi ritracciamento senza perdere il controllo.",
+     "show": "ZERO LEVA",
+     "figure": "0"
+    },
+    {
+     "say": "Senza margine non esiste panico che possa azzerare il conto. Segui per l'aggiornamento.",
+     "show": "CONTROLLO TOTALE",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "The FASTEST WAY to Become a GREAT INVESTOR!",
+   "narration": "S&P 500 con leva finanziaria espone al 100% di rischio liquidazione. Operare a debito sembra redditizio durante le fasi rialziste ma si trasforma in trappola. L'unione tra leva e volatilità costringe a liquidare proprio sui minimi di mercato. Mantenere zero leva permette di superare qualsiasi ritracciamento senza perdere il controllo. Senza margine non esiste panico che possa azzerare il conto. Segui per l'aggiornamento.",
+   "ticker": "^GSPC",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "L'uso della leva finanziaria amplifica le perdite e causa liquidazioni forzate nei momenti peggiori. Segui per l'aggiornamento.",
+   "hashtags": [
+    "#SP500",
+    "#LevaFinanziaria",
+    "#RiskManagement",
+    "#Trading",
+    "#Finanza"
+   ]
+  }
+ ],
+ "en": [
+  {
+   "levels": [],
+   "history": {
+    "symbol": "^GSPC",
+    "start": "1900-01",
+    "end": "1996-12"
+   },
+   "title": "S&P 500 Down 10%: 53 Drops in 96 Years",
+   "hook": "S&P 500 -10%",
+   "beats": [
+    {
+     "say": "S&P 500 dropped 10% or more 53 times over a 96-year span.",
+     "show": "S&P 500 -10%",
+     "figure": "-10%"
+    },
+    {
+     "say": "Between 1900 and 1996, the market experienced a major correction every two years.",
+     "show": "96 YEAR DATA",
+     "figure": "96"
+    },
+    {
+     "say": "Even worse, 15 separate declines exceeded a brutal 25% loss.",
+     "show": "25% DRAWDOWNS",
+     "figure": "-25%"
+    },
+    {
+     "say": "Yet through two world wars and the Great Depression, corporate earnings kept climbing.",
+     "show": "CRISIS TO GROWTH",
+     "figure": ""
+    },
+    {
+     "say": "Double-digit pullbacks are routine market mechanics, not reasons to sell.",
+     "show": "ROUTINE PULLBACKS",
+     "figure": ""
+    },
+    {
+     "say": "Staying invested beats trying to time crashes. Follow for tomorrow's update.",
+     "show": "TIME BEATS TIMING",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "The FASTEST WAY to Become a GREAT INVESTOR!",
+   "narration": "S&P 500 dropped 10% or more 53 times over a 96-year span. Between 1900 and 1996, the market experienced a major correction every two years. Even worse, 15 separate declines exceeded a brutal 25% loss. Yet through two world wars and the Great Depression, corporate earnings kept climbing. Double-digit pullbacks are routine market mechanics, not reasons to sell. Staying invested beats trying to time crashes. Follow for tomorrow's update.",
+   "ticker": "^GSPC",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Historical data on the S&P 500 proves corrections are routine steps in long-term expansion. Follow for tomorrow's update.",
+   "hashtags": [
+    "#SP500",
+    "#StockMarket",
+    "#Investing",
+    "#MarketData",
+    "#WallStreet"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Nvidia at 2x: Studying 100 Earnings Calls",
+   "hook": "Nvidia 100 EARNINGS",
+   "beats": [
+    {
+     "say": "Nvidia requires studying 100 earnings calls at 2x speed to master.",
+     "show": "Nvidia 100 EARNINGS",
+     "figure": "100"
+    },
+    {
+     "say": "Analyzing mega-cap leaders demands understanding the operational engine before touching the balance sheet.",
+     "show": "MODEL OVER NUMBERS",
+     "figure": ""
+    },
+    {
+     "say": "Financial ratios can easily deceive investors when competitive advantages are already evaporating.",
+     "show": "RATIO TRAP",
+     "figure": ""
+    },
+    {
+     "say": "Processing management commentary at double speed exposes industry shifts before the crowd notices.",
+     "show": "SPEED ADVANTAGE",
+     "figure": "2x"
+    },
+    {
+     "say": "Deep business understanding beats chart reading every time. Follow for tomorrow's update.",
+     "show": "OPERATIONAL EDGE",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "The FASTEST WAY to Become a GREAT INVESTOR!",
+   "narration": "Nvidia requires studying 100 earnings calls at 2x speed to master. Analyzing mega-cap leaders demands understanding the operational engine before touching the balance sheet. Financial ratios can easily deceive investors when competitive advantages are already evaporating. Processing management commentary at double speed exposes industry shifts before the crowd notices. Deep business understanding beats chart reading every time. Follow for tomorrow's update.",
+   "ticker": "NVDA",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Understanding the structural moat of industry giants is the true secret to long-term stock selection. Follow for tomorrow's update.",
+   "hashtags": [
+    "#Nvidia",
+    "#Stocks",
+    "#BigTech",
+    "#Earnings",
+    "#Investing"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "S&P 500 with 20 Stocks: The Anti-Panic Rule",
+   "hook": "S&P 500 20 STOCKS",
+   "beats": [
+    {
+     "say": "S&P 500 portfolios survive market panics with 20 carefully selected stocks.",
+     "show": "S&P 500 20 STOCKS",
+     "figure": "20"
+    },
+    {
+     "say": "Over-concentrating into one or two hot names is the quickest route to total capital destruction.",
+     "show": "CONCENTRATION TRAP",
+     "figure": ""
+    },
+    {
+     "say": "Spreading capital across 10 to 20 dominant businesses preserves upside while eliminating catastrophic ruin.",
+     "show": "PORTFOLIO SHIELD",
+     "figure": "10-20"
+    },
+    {
+     "say": "Investing consistently once a month turns extreme market volatility into an accumulation machine.",
+     "show": "MONTHLY DISCIPLINE",
+     "figure": ""
+    },
+    {
+     "say": "Disciplined diversification beats high-risk stock picking. Follow for tomorrow's update.",
+     "show": "LONG TERM EDGE",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "The FASTEST WAY to Become a GREAT INVESTOR!",
+   "narration": "S&P 500 portfolios survive market panics with 20 carefully selected stocks. Over-concentrating into one or two hot names is the quickest route to total capital destruction. Spreading capital across 10 to 20 dominant businesses preserves upside while eliminating catastrophic ruin. Investing consistently once a month turns extreme market volatility into an accumulation machine. Disciplined diversification beats high-risk stock picking. Follow for tomorrow's update.",
+   "ticker": "^GSPC",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Diversifying across ten to twenty resilient stocks provides growth while preventing catastrophic loss. Follow for tomorrow's update.",
+   "hashtags": [
+    "#SP500",
+    "#Portfolio",
+    "#Diversification",
+    "#StockMarket",
+    "#Wealth"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "S&P 500 on Margin: 100% Liquidation Risk",
+   "hook": "S&P 500 0% MARGIN",
+   "beats": [
+    {
+     "say": "S&P 500 margin trading brings a 100% risk of forced liquidation.",
+     "show": "S&P 500 0% MARGIN",
+     "figure": "0%"
+    },
+    {
+     "say": "Borrowing money to boost returns works until volatility triggers an unexpected margin call.",
+     "show": "LEVERAGE TRAP",
+     "figure": ""
+    },
+    {
+     "say": "Debt paired with violent market swings forces sales at the absolute bottom.",
+     "show": "FORCED SELLING",
+     "figure": "100%"
+    },
+    {
+     "say": "Holding zero debt protects capital through severe drawdowns without losing control.",
+     "show": "ZERO LEVERAGE",
+     "figure": "0"
+    },
+    {
+     "say": "Avoiding margin keeps you in the game permanently. Follow for tomorrow's update.",
+     "show": "SURVIVE CRASHES",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "The FASTEST WAY to Become a GREAT INVESTOR!",
+   "narration": "S&P 500 margin trading brings a 100% risk of forced liquidation. Borrowing money to boost returns works until volatility triggers an unexpected margin call. Debt paired with violent market swings forces sales at the absolute bottom. Holding zero debt protects capital through severe drawdowns without losing control. Avoiding margin keeps you in the game permanently. Follow for tomorrow's update.",
+   "ticker": "^GSPC",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Pairing market volatility with borrowed money is the fastest catalyst for total portfolio wipeouts. Follow for tomorrow's update.",
+   "hashtags": [
+    "#SP500",
+    "#MarginDebt",
+    "#RiskManagement",
+    "#Investing",
+    "#Finance"
+   ]
+  }
+ ],
+ "carousels": {
+  "it": {
+   "topic": "Regole fondamentali per investire a lungo",
+   "caption": "Navigare i mercati azionari richiede metodo, orizzonte temporale e gestione rigorosa del rischio. Ecco i principi storici per far crescere il capitale nel tempo. Segui per l'aggiornamento.",
+   "sentiment": "bullish",
+   "ticker": "^GSPC",
+   "slides": [
+    {
+     "title": "S&P 500: le 5 regole d'oro",
+     "body": "Ecco come navigare i crolli di mercato e far crescere il capitale nel tempo.",
+     "say": "I grandi mercati finanziari mettono costantemente alla prova la disciplina degli investitori. Queste cinque regole storiche spiegano come proteggere e moltiplicare il proprio capitale nel tempo."
+    },
+    {
+     "title": "53 correzioni in 96 anni",
+     "body": "Tra il 1900 e il 1996 l'indice ha perso il 10% ogni anno e mezzo, continuando comunque a salire.",
+     "say": "I ribassi a doppia cifra fanno parte del normale ciclo economico. La storia dimostra che le grandi crisi aziendali sono sempre state riassorbite da una crescita costante."
+    },
+    {
+     "title": "Diversificare su 20 titoli",
+     "body": "Distribuire il capitale su dieci o venti aziende solide riduce il rischio di fallimento catastrofico.",
+     "say": "Concentrarsi su un unico titolo espone al disastro in caso di errore. Un portafoglio equilibrato garantisce invece una solida partecipazione ai rialzi con perdite limitate."
+    },
+    {
+     "title": "Studiare il modello aziendale",
+     "body": "Analizzare il vantaggio competitivo prima dei bilanci evita di cadere nella trappola di multipli ingannevoli.",
+     "say": "I dati contabili possono mostrare profitti temporanei, ma solo un modello di business dominante e difendibile assicura una reale tenuta operativa negli anni."
+    },
+    {
+     "title": "Zero debiti e leva",
+     "body": "Utilizzare il margine espone alla liquidazione forzata durante le vendite di panico più violente.",
+     "say": "La combinazione tra volatilità improvvisa e denaro preso a prestito distrugge interi patrimoni. Operare senza debito permette di mantenere il controllo emotivo e patrimoniale."
+    },
+    {
+     "title": "Il motore del rendimento",
+     "body": "Reinvestire i dividendi con versamenti mensili costanti trasforma il tempo nella tua arma più potente. Segui per l'aggiornamento.",
+     "say": "La vera ricchezza si accumula con la disciplina mensile e il reinvestimento continuo delle cedole. Segui per l'aggiornamento."
+    }
+   ],
+   "hashtags": [
+    "#SP500",
+    "#Investimenti",
+    "#Borsa",
+    "#FinanzaPersonale",
+    "#MercatiFinanziari",
+    "#WallStreet",
+    "#EducazioneFinanziaria",
+    "#Risparmio"
+   ]
+  },
+  "en": {
+   "topic": "Core Rules for Long-Term Investing",
+   "caption": "Navigating equity markets demands process, patience, and rigorous risk control. Here are the timeless principles to compound wealth. Follow for tomorrow's update.",
+   "sentiment": "bullish",
+   "ticker": "^GSPC",
+   "slides": [
+    {
+     "title": "S&P 500: 5 Proven Rules",
+     "body": "How to survive severe market drawdowns and build compounding wealth over decades.",
+     "say": "Major financial markets constantly test investor resolve through violent downturns. These five foundational principles reveal how to protect and expand capital over decades."
+    },
+    {
+     "title": "53 Drops in 96 Years",
+     "body": "Between 1900 and 1996, the benchmark corrected by 10% every eighteen months while growing significantly.",
+     "say": "Double-digit pullbacks represent normal market mechanics rather than catastrophic endings. Historical data shows resilient corporate earnings routinely overcome severe economic recessions."
+    },
+    {
+     "title": "Spread Across 20 Stocks",
+     "body": "Allocating capital across ten to twenty resilient businesses protects against single-stock wipeouts without sacrificing returns.",
+     "say": "Over-concentrating into a single favorite name remains the fastest route to ruin. A balanced selection lets winners run while isolating inevitable mistakes."
+    },
+    {
+     "title": "Business Models Over Numbers",
+     "body": "Analyzing competitive moats before balance sheets prevents buying declining businesses with deceptively cheap valuations.",
+     "say": "Financial ratios often reflect past success rather than future durability. Understanding operational dominance ensures capital flows into companies that can defend their pricing power."
+    },
+    {
+     "title": "Eliminate Margin Debt",
+     "body": "Leverage paired with volatility forces devastating liquidations at the exact bottom of market crashes.",
+     "say": "Borrowing money destroys holding power when panic strikes. Staying completely unleveraged guarantees you never get liquidated during turbulent market corrections."
+    },
+    {
+     "title": "Reinvest Every Dividend",
+     "body": "Consistent monthly contributions combined with dividend compounding create an unstoppable long-term wealth engine. Follow for tomorrow's update.",
+     "say": "Long-term compounding requires regular monthly habits and letting cash flows accumulate uninterrupted. Follow for tomorrow's update."
+    }
+   ],
+   "hashtags": [
+    "#SP500",
+    "#Investing",
+    "#StockMarket",
+    "#PersonalFinance",
+    "#FinancialFreedom",
+    "#WallStreet",
+    "#WealthBuilding",
+    "#CompoundInterest"
+   ]
+  }
+ }
+}
