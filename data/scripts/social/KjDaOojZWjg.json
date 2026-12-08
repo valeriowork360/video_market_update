@@ -1,0 +1,444 @@
+{
+ "it": [
+  {
+   "levels": [
+    55000.0,
+    40000.0,
+    38000.0
+   ],
+   "history": null,
+   "title": "Bitcoin a 55.000 $: Capitolazione Senza Inversione",
+   "hook": "Capitolazione Bitcoin",
+   "beats": [
+    {
+     "say": "Bitcoin mostra volumi da capitolazione, ma il trend ribassista prosegue.",
+     "show": "Capitolazione Bitcoin",
+     "figure": "55.000 $"
+    },
+    {
+     "say": "Le vendite estreme ricordano i minimi di mercato del passato.",
+     "show": "Segnali di Minimo",
+     "figure": ""
+    },
+    {
+     "say": "Manca ancora la conferma di un'inversione di tendenza sui timeframe superiori.",
+     "show": "Nessuna Inversione",
+     "figure": ""
+    },
+    {
+     "say": "Senza il recupero di 55.000 dollari, si rischia il consolidamento verso 40.000.",
+     "show": "Supporto a 40k",
+     "figure": "40.000 $"
+    },
+    {
+     "say": "Sotto quel livello il bersaglio successivo si trova a 38.000 dollari.",
+     "show": "Target a 38k",
+     "figure": "38.000 $"
+    },
+    {
+     "say": "Solo una tenuta sopra 55.000 confermerà il minimo. Segui per altro.",
+     "show": "Livello 55k",
+     "figure": "55.000 $"
+    }
+   ],
+   "origin": "Michael Pizzino",
+   "source_video": "Bitcoin and Stocks Are Sending Very Different Signals",
+   "narration": "Bitcoin mostra volumi da capitolazione, ma il trend ribassista prosegue. Le vendite estreme ricordano i minimi di mercato del passato. Manca ancora la conferma di un'inversione di tendenza sui timeframe superiori. Senza il recupero di 55.000 dollari, si rischia il consolidamento verso 40.000. Sotto quel livello il bersaglio successivo si trova a 38.000 dollari. Solo una tenuta sopra 55.000 confermerà il minimo. Segui per altro.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Bitcoin mostra volumi record di capitolazione, ma la tendenza ribassista richiede il recupero di 55.000 dollari per essere invertita.",
+   "hashtags": [
+    "#Bitcoin",
+    "#BTC",
+    "#Crypto",
+    "#Criptovalute",
+    "#Trading",
+    "#Mercati"
+   ]
+  },
+  {
+   "levels": [
+    7400.0,
+    7100.0
+   ],
+   "history": null,
+   "title": "S&P 500 a 7.400: Respinto sui Volumi Bassi",
+   "hook": "S&P 500 Respinto",
+   "beats": [
+    {
+     "say": "S&P 500 subisce pressioni di vendita dopo la resistenza a 7.400 punti.",
+     "show": "S&P 500 Respinto",
+     "figure": "7.400"
+    },
+    {
+     "say": "Il recente rialzo ha raggiunto il punto medio con volumi molto bassi.",
+     "show": "Rimbalzo Debole",
+     "figure": ""
+    },
+    {
+     "say": "I guadagni senza volumi indicano che i venditori mantengono il controllo del mercato.",
+     "show": "Venditori Attivi",
+     "figure": ""
+    },
+    {
+     "say": "L'indice resta incastrato tra la resistenza di 7.400 e il supporto di 7.100.",
+     "show": "Supporto a 7.100",
+     "figure": "7.100"
+    },
+    {
+     "say": "Una rottura sotto quota 7.100 accelererebbe la spinta ribassista.",
+     "show": "Rischio Ribasso",
+     "figure": "7.100"
+    },
+    {
+     "say": "Attesa fase laterale fino alla rottura di 7.400. Segui per aggiornamenti.",
+     "show": "Resistenza 7.400",
+     "figure": "7.400"
+    }
+   ],
+   "origin": "Michael Pizzino",
+   "source_video": "Bitcoin and Stocks Are Sending Very Different Signals",
+   "narration": "S&P 500 subisce pressioni di vendita dopo la resistenza a 7.400 punti. Il recente rialzo ha raggiunto il punto medio con volumi molto bassi. I guadagni senza volumi indicano che i venditori mantengono il controllo del mercato. L'indice resta incastrato tra la resistenza di 7.400 e il supporto di 7.100. Una rottura sotto quota 7.100 accelererebbe la spinta ribassista. Attesa fase laterale fino alla rottura di 7.400. Segui per aggiornamenti.",
+   "ticker": "^GSPC",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "L'S&P 500 mostra debolezza sui volumi e resta compresso nel canale compreso tra 7.100 e 7.400 punti.",
+   "hashtags": [
+    "#SP500",
+    "#Borsa",
+    "#Azionario",
+    "#Trading",
+    "#Finanza",
+    "#Mercati"
+   ]
+  },
+  {
+   "levels": [
+    3600.0,
+    3900.0,
+    4000.0
+   ],
+   "history": null,
+   "title": "Oro a 3.600 $: Target a 4.000 $",
+   "hook": "Oro Tiene 3.600",
+   "beats": [
+    {
+     "say": "L'oro mantiene la forza sopra il supporto chiave di 3.600 dollari.",
+     "show": "Oro Tiene 3.600",
+     "figure": "3.600 $"
+    },
+    {
+     "say": "Il metallo evidenzia solidità nonostante le pressioni sui mercati globali.",
+     "show": "Forza Relativa",
+     "figure": ""
+    },
+    {
+     "say": "I venti macroeconomici contrari non frenano l'accumulazione dei compratori.",
+     "show": "Fase Accumulo",
+     "figure": ""
+    },
+    {
+     "say": "La tenuta di 3.600 favorisce la prosecuzione verso 3.900 dollari.",
+     "show": "Target 3.900 $",
+     "figure": "3.900 $"
+    },
+    {
+     "say": "La resistenza principale al rialzo si posiziona a 4.000 dollari.",
+     "show": "Resistenza 4.000 $",
+     "figure": "4.000 $"
+    },
+    {
+     "say": "La struttura rimane rialzista sopra 3.600. Segui per altro.",
+     "show": "Supporto 3.600 $",
+     "figure": "3.600 $"
+    }
+   ],
+   "origin": "Michael Pizzino",
+   "source_video": "Bitcoin and Stocks Are Sending Very Different Signals",
+   "narration": "L'oro mantiene la forza sopra il supporto chiave di 3.600 dollari. Il metallo evidenzia solidità nonostante le pressioni sui mercati globali. I venti macroeconomici contrari non frenano l'accumulazione dei compratori. La tenuta di 3.600 favorisce la prosecuzione verso 3.900 dollari. La resistenza principale al rialzo si posiziona a 4.000 dollari. La struttura rimane rialzista sopra 3.600. Segui per altro.",
+   "ticker": "GC=F",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "L'oro conferma la forza relativa difendendo 3.600 dollari e puntando alle resistenze superiori fino a 4.000 dollari.",
+   "hashtags": [
+    "#Oro",
+    "#Gold",
+    "#MateriePrime",
+    "#Trading",
+    "#Finanza",
+    "#Mercati"
+   ]
+  }
+ ],
+ "en": [
+  {
+   "levels": [
+    55000.0,
+    40000.0,
+    38000.0
+   ],
+   "history": null,
+   "title": "Bitcoin at $55,000: Capitulation Without Reversal",
+   "hook": "Bitcoin Capitulation",
+   "beats": [
+    {
+     "say": "Bitcoin shows massive sell-off volume, but the downtrend remains unbroken.",
+     "show": "Bitcoin Capitulation",
+     "figure": "$55,000"
+    },
+    {
+     "say": "Extreme liquidations resemble historic market bottom formations.",
+     "show": "Bottom Signals",
+     "figure": ""
+    },
+    {
+     "say": "Price action still lacks bullish confirmation on higher timeframes.",
+     "show": "No Reversal Yet",
+     "figure": ""
+    },
+    {
+     "say": "Failing to reclaim 55,000 points toward consolidation near 40,000 dollars.",
+     "show": "Support at 40k",
+     "figure": "$40,000"
+    },
+    {
+     "say": "Losing that target range opens downside exposure to 38,000 dollars.",
+     "show": "Low Target 38k",
+     "figure": "$38,000"
+    },
+    {
+     "say": "Only a hold above 55,000 confirms a real bottom. Follow for updates.",
+     "show": "Watch 55k Level",
+     "figure": "$55,000"
+    }
+   ],
+   "origin": "Michael Pizzino",
+   "source_video": "Bitcoin and Stocks Are Sending Very Different Signals",
+   "narration": "Bitcoin shows massive sell-off volume, but the downtrend remains unbroken. Extreme liquidations resemble historic market bottom formations. Price action still lacks bullish confirmation on higher timeframes. Failing to reclaim 55,000 points toward consolidation near 40,000 dollars. Losing that target range opens downside exposure to 38,000 dollars. Only a hold above 55,000 confirms a real bottom. Follow for updates.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Bitcoin experiences high-volume liquidations, but technical confirmation requires a sustained push above $55,000.",
+   "hashtags": [
+    "#Bitcoin",
+    "#BTC",
+    "#Crypto",
+    "#CryptoNews",
+    "#Trading",
+    "#Markets"
+   ]
+  },
+  {
+   "levels": [
+    7400.0,
+    7100.0
+   ],
+   "history": null,
+   "title": "S&P 500 at 7,400: Rejection on Low Volume",
+   "hook": "S&P 500 Rejection",
+   "beats": [
+    {
+     "say": "S&P 500 faces selling pressure after touching 7,400 points.",
+     "show": "S&P 500 Rejection",
+     "figure": "7,400"
+    },
+    {
+     "say": "The bounce reached the midpoint on unusually low trading volume.",
+     "show": "Low Volume Rally",
+     "figure": ""
+    },
+    {
+     "say": "Low volume gains signal that sellers are taking back control.",
+     "show": "Sellers Take Over",
+     "figure": ""
+    },
+    {
+     "say": "The index remains trapped between 7,400 resistance and 7,100 support.",
+     "show": "Support at 7,100",
+     "figure": "7,100"
+    },
+    {
+     "say": "A breakdown below 7,100 opens the door to deeper selling.",
+     "show": "Breakdown Risk",
+     "figure": "7,100"
+    },
+    {
+     "say": "Expect choppy price action until 7,400 clears. Follow for updates.",
+     "show": "Watch 7,400 Level",
+     "figure": "7,400"
+    }
+   ],
+   "origin": "Michael Pizzino",
+   "source_video": "Bitcoin and Stocks Are Sending Very Different Signals",
+   "narration": "S&P 500 faces selling pressure after touching 7,400 points. The bounce reached the midpoint on unusually low trading volume. Low volume gains signal that sellers are taking back control. The index remains trapped between 7,400 resistance and 7,100 support. A breakdown below 7,100 opens the door to deeper selling. Expect choppy price action until 7,400 clears. Follow for updates.",
+   "ticker": "^GSPC",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Low volume rally in the S&P 500 triggers seller rejection, keeping price trapped inside key technical bounds.",
+   "hashtags": [
+    "#SP500",
+    "#Stocks",
+    "#StockMarket",
+    "#Trading",
+    "#Finance",
+    "#Markets"
+   ]
+  },
+  {
+   "levels": [
+    3600.0,
+    3900.0,
+    4000.0
+   ],
+   "history": null,
+   "title": "Gold Holds $3,600: Next Target $4,000",
+   "hook": "Gold Holds 3,600",
+   "beats": [
+    {
+     "say": "Gold holds strong above crucial support at 3,600 dollars.",
+     "show": "Gold Holds 3,600",
+     "figure": "$3,600"
+    },
+    {
+     "say": "The metal demonstrates relative strength despite broader market headwinds.",
+     "show": "Relative Strength",
+     "figure": ""
+    },
+    {
+     "say": "Macroeconomic pressures have failed to derail ongoing buyer accumulation.",
+     "show": "Buyers Accumulate",
+     "figure": ""
+    },
+    {
+     "say": "Holding 3,600 supports a technical expansion toward 3,900 dollars.",
+     "show": "Target $3,900",
+     "figure": "$3,900"
+    },
+    {
+     "say": "The major overhead resistance target stands at 4,000 dollars.",
+     "show": "Target $4,000",
+     "figure": "$4,000"
+    },
+    {
+     "say": "The bullish structure stays valid above 3,600. Follow for updates.",
+     "show": "Watch 3,600 Support",
+     "figure": "$3,600"
+    }
+   ],
+   "origin": "Michael Pizzino",
+   "source_video": "Bitcoin and Stocks Are Sending Very Different Signals",
+   "narration": "Gold holds strong above crucial support at 3,600 dollars. The metal demonstrates relative strength despite broader market headwinds. Macroeconomic pressures have failed to derail ongoing buyer accumulation. Holding 3,600 supports a technical expansion toward 3,900 dollars. The major overhead resistance target stands at 4,000 dollars. The bullish structure stays valid above 3,600. Follow for updates.",
+   "ticker": "GC=F",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Gold demonstrates resilience above $3,600 support, setting up potential targets at $3,900 and $4,000.",
+   "hashtags": [
+    "#Gold",
+    "#Commodities",
+    "#Trading",
+    "#Finance",
+    "#Investing",
+    "#Markets"
+   ]
+  }
+ ],
+ "carousels": {
+  "it": {
+   "topic": "Divergenza tra Azioni, Bitcoin e Oro",
+   "caption": "Analisi dei livelli tecnici chiave su Bitcoin, S&P 500, oro e petrolio mentre si avvicinano i dati su inflazione e tassi. Segui per aggiornamenti.",
+   "sentiment": "neutral",
+   "ticker": null,
+   "slides": [
+    {
+     "title": "Divergenza di Mercato: Bitcoin, Azioni e Oro",
+     "body": "I livelli tecnici mostrano segnali opposti tra i principali mercati finanziari.",
+     "say": "I mercati globali inviano segnali contrastanti mentre le azioni incontrano resistenze e le criptovalute testano livelli chiave."
+    },
+    {
+     "title": "Segnali su Bitcoin",
+     "body": "La capitolazione ad alti volumi ricorda i minimi storici, ma occorre recuperare 55.000 dollari per confermare l'inversione.",
+     "say": "Bitcoin mostra volumi record di vendita, ma l'inversione richiede il recupero stabile di cinquantacinquemila dollari."
+    },
+    {
+     "title": "S&P 500 Respinto",
+     "body": "L'S&P 500 è stato respinto a 7.400 punti con volumi deboli, restando sopra il supporto di 7.100.",
+     "say": "Nel frattempo, gli indici azionari subiscono un rifiuto su volumi bassi, rimanendo compressi in un canale."
+    },
+    {
+     "title": "Oro Punta a 4.000 $",
+     "body": "L'oro mantiene la forza sopra il supporto di 3.600 dollari, puntando verso le resistenze a 3.900 e 4.000 dollari.",
+     "say": "L'oro continua a mostrare forza relativa, mantenendo il target a quattromila dollari."
+    },
+    {
+     "title": "Calo del Petrolio",
+     "body": "Il petrolio sotto 80 dollari al barile allenta le pressioni inflazionistiche, insieme al dollaro sotto quota 104,5.",
+     "say": "Il calo del petrolio allenta le tensioni inflazionistiche, offrendo respiro alle attività a rischio."
+    },
+    {
+     "title": "Volatilità in Arrivo",
+     "body": "Le prossime decisioni della banca centrale e i dati sull'inflazione decideranno la direzione dei mercati.",
+     "say": "I prossimi dati macroeconomici determineranno la nuova tendenza principale. Segui per altro."
+    }
+   ],
+   "hashtags": [
+    "#Mercati",
+    "#Borsa",
+    "#Bitcoin",
+    "#SP500",
+    "#Oro",
+    "#Petrolio",
+    "#Trading",
+    "#Finanza"
+   ]
+  },
+  "en": {
+   "topic": "Divergence in Bitcoin, Stocks, and Gold",
+   "caption": "Technical analysis across Bitcoin, S&P 500, Gold, and Oil as key macroeconomic data releases approach. Follow for daily updates.",
+   "sentiment": "neutral",
+   "ticker": null,
+   "slides": [
+    {
+     "title": "Market Divergence: Bitcoin, Stocks, and Gold",
+     "body": "Key technical levels reveal opposing signals across global financial markets.",
+     "say": "Global markets are sending mixed signals as stocks face resistance and crypto tests key support."
+    },
+    {
+     "title": "Bitcoin Capitulation Signals",
+     "body": "High volume capitulation resembles historical bottoms, but price action requires reclaiming $55,000 to confirm a major trend reversal.",
+     "say": "Bitcoin shows record selling volume, yet a trend reversal demands holding above fifty-five thousand dollars."
+    },
+    {
+     "title": "S&P 500 Rejection",
+     "body": "The S&P 500 was rejected at 7,400 points on weak volume, keeping price trapped above 7,100 support.",
+     "say": "Meanwhile, equity indices face rejection on low volume, staying range bound until major levels break."
+    },
+    {
+     "title": "Gold Bulls Target $4,000",
+     "body": "Gold maintains strength above $3,600 support, paving the path toward overhead targets between $3,900 and $4,000.",
+     "say": "Gold continues to outperform, keeping its bullish target of four thousand dollars intact."
+    },
+    {
+     "title": "Crude Oil Weakness",
+     "body": "Crude oil closing beneath $80 per barrel reduces inflation pressures, aiding broader risk assets alongside a weaker dollar below 104.5.",
+     "say": "Lower oil prices ease inflation pressure, creating potential tailwinds for risk assets ahead of central bank events."
+    },
+    {
+     "title": "Volatility Ahead",
+     "body": "Upcoming central bank decisions and inflation data will determine whether support levels hold or breakdowns accelerate.",
+     "say": "Crucial macroeconomic data will trigger the next major market move. Follow for updates."
+    }
+   ],
+   "hashtags": [
+    "#Markets",
+    "#Stocks",
+    "#Bitcoin",
+    "#SP500",
+    "#Gold",
+    "#CrudeOil",
+    "#Trading",
+    "#Finance"
+   ]
+  }
+ }
+}

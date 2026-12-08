@@ -1,0 +1,936 @@
+{
+ "it": [
+  {
+   "levels": [
+    33.25
+   ],
+   "history": null,
+   "title": "SOXL crolla del 90%: supporto chiave a 33,25 dollari",
+   "hook": "SOXL -90%",
+   "beats": [
+    {
+     "say": "SOXL è crollato del 90% dai massimi storici.",
+     "show": "SOXL -90%",
+     "figure": "-90%"
+    },
+    {
+     "say": "Gli ETF a leva sui semiconduttori affrontano liquidazioni di massa.",
+     "show": "LIQUIDAZIONI TECH",
+     "figure": ""
+    },
+    {
+     "say": "Se il prezzo rompe il supporto di 33,25 dollari, la pressione di vendita aumenterà.",
+     "show": "SOTTO $33,25",
+     "figure": "33,25 $"
+    },
+    {
+     "say": "Se i chip principali non stabilizzano gli indici, i prodotti a leva subiranno perdite del 15%.",
+     "show": "RISCHIO -15%",
+     "figure": "-15%"
+    },
+    {
+     "say": "Senza una base sui semiconduttori, il settore tech rischia un ulteriore ribasso.",
+     "show": "SUPPORTO CHIAVE",
+     "figure": ""
+    },
+    {
+     "say": "Il settore AI necessita di stabilizzazione prima di invertire la rotta. Segui per l'aggiornamento di domani.",
+     "show": "PROSSIMA MOVA",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "They are Panic Selling at any price!",
+   "narration": "SOXL è crollato del 90% dai massimi storici. Gli ETF a leva sui semiconduttori affrontano liquidazioni di massa. Se il prezzo rompe il supporto di 33,25 dollari, la pressione di vendita aumenterà. Se i chip principali non stabilizzano gli indici, i prodotti a leva subiranno perdite del 15%. Senza una base sui semiconduttori, il settore tech rischia un ulteriore ribasso. Il settore AI necessita di stabilizzazione prima di invertire la rotta. Segui per l'aggiornamento di domani.",
+   "ticker": "SOXL",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Gli ETF a leva sui semiconduttori subiscono forti perdite. Livello chiave da monitorare a 33,25 dollari.",
+   "hashtags": [
+    "#SOXL",
+    "#Semiconduttori",
+    "#Borsa",
+    "#Trading",
+    "#Investimenti"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "META",
+    "start": "2018-09",
+    "end": "2018-12"
+   },
+   "title": "Meta giù del 24%: il parallelo storico del 2018",
+   "hook": "META -24%",
+   "beats": [
+    {
+     "say": "Meta è crollata del 24% tra settembre e dicembre 2018.",
+     "show": "META -24%",
+     "figure": "-24%"
+    },
+    {
+     "say": "Il titolo è sceso da 163 dollari a settembre 2018 fino al minimo di 124 dollari a dicembre 2018.",
+     "show": "DA 163 A 124 $",
+     "figure": "124 $"
+    },
+    {
+     "say": "La contrazione è durata 3 mesi, spingendo Nvidia a perdere il 47% nello stesso trimestre.",
+     "show": "3 MESI CORREZIONE",
+     "figure": "3 mesi"
+    },
+    {
+     "say": "Oggi la contrazione delle valutazioni tech mostra la stessa identica traiettoria del 2018.",
+     "show": "PARALLELO 2018",
+     "figure": ""
+    },
+    {
+     "say": "Le correzioni di fine anno possono prolungarsi oltre le attese durante le fasi di contrazione monetaria.",
+     "show": "RISCHIO NATALE",
+     "figure": ""
+    },
+    {
+     "say": "La storia mostra che il minimo definitivo richiede tempo prima del recupero pluriennale. Segui per l'aggiornamento di domani.",
+     "show": "IL MINIMO",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "They are Panic Selling at any price!",
+   "narration": "Meta è crollata del 24% tra settembre e dicembre 2018. Il titolo è sceso da 163 dollari a settembre 2018 fino al minimo di 124 dollari a dicembre 2018. La contrazione è durata 3 mesi, spingendo Nvidia a perdere il 47% nello stesso trimestre. Oggi la contrazione delle valutazioni tech mostra la stessa identica traiettoria del 2018. Le correzioni di fine anno possono prolungarsi oltre le attese durante le fasi di contrazione monetaria. La storia mostra che il minimo definitivo richiede tempo prima del recupero pluriennale. Segui per l'aggiornamento di domani.",
+   "ticker": "META",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "La correzione attuale richiama il selloff del 2018 sul settore tecnologico.",
+   "hashtags": [
+    "#Meta",
+    "#Nvidia",
+    "#Borsa",
+    "#Mercati",
+    "#Investimenti"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "AMD",
+    "start": "2026-01",
+    "end": "2026-03"
+   },
+   "title": "AMD scende del 26%: la lezione del timing d'ingresso",
+   "hook": "AMD -26%",
+   "beats": [
+    {
+     "say": "AMD è scesa del 26% in appena 1 mese.",
+     "show": "AMD -26%",
+     "figure": "-26%"
+    },
+    {
+     "say": "Il titolo è passato dal picco di 260 dollari a gennaio 2026 al minimo di 192 dollari a marzo 2026.",
+     "show": "DA 260 A 192 $",
+     "figure": "192 $"
+    },
+    {
+     "say": "Chi ha acquistato sotto 100 dollari negli anni precedenti ha mantenuto un enorme margine di sicurezza.",
+     "show": "SOTTO $100",
+     "figure": "100 $"
+    },
+    {
+     "say": "Le fasi di forte flessione ciclica creano le migliori opportunità di accumulo sui semiconduttori.",
+     "show": "ACCUMULO CHIP",
+     "figure": ""
+    },
+    {
+     "say": "Comprare sui picchi comporta correzioni dolorose, mentre la ricerca sui fondamentali protegge il capitale.",
+     "show": "FONDAMENTALI",
+     "figure": ""
+    },
+    {
+     "say": "L'accumulo su livelli di supporto chiave determina i rendimenti di lungo periodo. Segui per l'aggiornamento di domani.",
+     "show": "PROSPETTIVA",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "They are Panic Selling at any price!",
+   "narration": "AMD è scesa del 26% in appena 1 mese. Il titolo è passato dal picco di 260 dollari a gennaio 2026 al minimo di 192 dollari a marzo 2026. Chi ha acquistato sotto 100 dollari negli anni precedenti ha mantenuto un enorme margine di sicurezza. Le fasi di forte flessione ciclica creano le migliori opportunità di accumulo sui semiconduttori. Comprare sui picchi comporta correzioni dolorose, mentre la ricerca sui fondamentali protegge il capitale. L'accumulo su livelli di supporto chiave determina i rendimenti di lungo periodo. Segui per l'aggiornamento di domani.",
+   "ticker": "AMD",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Analisi del prezzo d'ingresso su AMD tra picchi di mercato e fasi di contrazione.",
+   "hashtags": [
+    "#AMD",
+    "#Semiconduttori",
+    "#Borsa",
+    "#Trading",
+    "#Investimenti"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Nvidia giù del 33%: reset del sentiment sull'AI",
+   "hook": "Nvidia -33%",
+   "beats": [
+    {
+     "say": "Nvidia è scesa del 33% dai massimi estivi.",
+     "show": "Nvidia -33%",
+     "figure": "-33%"
+    },
+    {
+     "say": "I titoli legati all'intelligenza artificiale affrontano una profonda correzione di sentiment.",
+     "show": "RESET AI",
+     "figure": ""
+    },
+    {
+     "say": "Non si tratta di un fallimento strutturale, ma del ridimensionamento di valutazioni estreme.",
+     "show": "RESET VALUTAZIONI",
+     "figure": ""
+    },
+    {
+     "say": "L'espansione dei datacenter determinerà il tempo necessario per la stabilizzazione.",
+     "show": "DATACENTER AI",
+     "figure": ""
+    },
+    {
+     "say": "La fase di consolidamento deve completarsi prima di un nuovo ciclo rialzista. Segui per l'aggiornamento di domani.",
+     "show": "PROSSIMO CICLO",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "They are Panic Selling at any price!",
+   "narration": "Nvidia è scesa del 33% dai massimi estivi. I titoli legati all'intelligenza artificiale affrontano una profonda correzione di sentiment. Non si tratta di un fallimento strutturale, ma del ridimensionamento di valutazioni estreme. L'espansione dei datacenter determinerà il tempo necessario per la stabilizzazione. La fase di consolidamento deve completarsi prima di un nuovo ciclo rialzista. Segui per l'aggiornamento di domani.",
+   "ticker": "NVDA",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Nvidia subisce una contrazione del 33% mentre il sentiment sull'IA si riallinea.",
+   "hashtags": [
+    "#Nvidia",
+    "#IntelligenzaArtificiale",
+    "#Borsa",
+    "#Tech",
+    "#Investimenti"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Debito a margine a 1,5 mila miliardi: rischio di liquidazione",
+   "hook": "DEBITO $1,5 T",
+   "beats": [
+    {
+     "say": "Il debito a margine è salito a 1,5 mila miliardi di dollari.",
+     "show": "DEBITO $1,5 T",
+     "figure": "1,5 mila milia"
+    },
+    {
+     "say": "L'indebitamento per acquistare azioni è aumentato di 500 miliardi di dollari in soli dodici mesi.",
+     "show": "+500 MILIARDI",
+     "figure": "500 miliardi $"
+    },
+    {
+     "say": "L'uso di leva finanziaria sui massimi di mercato aumenta la vulnerabilità dei portafogli.",
+     "show": "LEVA SUI MASSIMI",
+     "figure": ""
+    },
+    {
+     "say": "Eventuali correzioni improvvise innescano vendite forzate e liquidazioni a catena.",
+     "show": "RISCHIO LIQUIDAZIONI",
+     "figure": ""
+    },
+    {
+     "say": "L'eccesso di leva vicino ai picchi porta inevitabilmente a gravi perdite finanziarie. Segui per l'aggiornamento di domani.",
+     "show": "GESTIONE RISCHIO",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "They are Panic Selling at any price!",
+   "narration": "Il debito a margine è salito a 1,5 mila miliardi di dollari. L'indebitamento per acquistare azioni è aumentato di 500 miliardi di dollari in soli dodici mesi. L'uso di leva finanziaria sui massimi di mercato aumenta la vulnerabilità dei portafogli. Eventuali correzioni improvvise innescano vendite forzate e liquidazioni a catena. L'eccesso di leva vicino ai picchi porta inevitabilmente a gravi perdite finanziarie. Segui per l'aggiornamento di domani.",
+   "ticker": null,
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Il debito a margine sfonda quota 1,5 mila miliardi di dollari aumentando il rischio di correzioni.",
+   "hashtags": [
+    "#Debito",
+    "#Borsa",
+    "#Trading",
+    "#Mercati",
+    "#Investimenti"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "S&P 500 in salita del 4%: portafogli retail in difficoltà",
+   "hook": "S&P 500 +4%",
+   "beats": [
+    {
+     "say": "L'indice S&P 500 sale del 4% mentre molti portafogli crollano.",
+     "show": "S&P 500 +4%",
+     "figure": "+4%"
+    },
+    {
+     "say": "Gli indici azionari restano positivi dall'inizio dell'anno nonostante la forte volatilità.",
+     "show": "INDICI IN POSITIVO",
+     "figure": ""
+    },
+    {
+     "say": "Molti investitori retail registrano perdite pesanti a causa di un'esecuzione avventata e del cattivo timing.",
+     "show": "PORTAFOGLI DISTRUTTI",
+     "figure": ""
+    },
+    {
+     "say": "Distruggere capitale mentre il mercato sale evidenzia l'assenza di gestione del rischio.",
+     "show": "ERRORE DI TIMING",
+     "figure": ""
+    },
+    {
+     "say": "La disciplina nella costruzione del portafoglio evita liquidazioni dettate dal panico. Segui per l'aggiornamento di domani.",
+     "show": "DISCIPLINA OPERATIVA",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "They are Panic Selling at any price!",
+   "narration": "L'indice S&P 500 sale del 4% mentre molti portafogli crollano. Gli indici azionari restano positivi dall'inizio dell'anno nonostante la forte volatilità. Molti investitori retail registrano perdite pesanti a causa di un'esecuzione avventata e del cattivo timing. Distruggere capitale mentre il mercato sale evidenzia l'assenza di gestione del rischio. La disciplina nella costruzione del portafoglio evita liquidazioni dettate dal panico. Segui per l'aggiornamento di domani.",
+   "ticker": "^GSPC",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "I principali indici restano positivi mentre molti investitori subiscono perdite per errori di timing.",
+   "hashtags": [
+    "#SP500",
+    "#Borsa",
+    "#Trading",
+    "#Investimenti",
+    "#Mercati"
+   ]
+  },
+  {
+   "levels": [
+    500.0
+   ],
+   "history": null,
+   "title": "Micron sotto 500 dollari: i target AI per il 2027",
+   "hook": "MICRON $500",
+   "beats": [
+    {
+     "say": "Micron sotto 500 dollari apre nuove opportunità nell'intelligenza artificiale.",
+     "show": "MICRON $500",
+     "figure": "500 $"
+    },
+    {
+     "say": "La selezione dei titoli per il 2027 richiede livelli di ingresso fortemente scontati.",
+     "show": "TARGET 2027",
+     "figure": ""
+    },
+    {
+     "say": "Se Micron scende sotto 500 dollari, diventa un'area chiave di accumulo.",
+     "show": "SOTTO $500",
+     "figure": "500 $"
+    },
+    {
+     "say": "Se Caterpillar ritraccia sotto 500 dollari, la domanda industriale conferma il segnale d'acquisto.",
+     "show": "CATERPILLAR $500",
+     "figure": "500 $"
+    },
+    {
+     "say": "AMD completa il paniere di titoli guida per il prossimo ciclo tecnologico.",
+     "show": "PANIERE TECH",
+     "figure": ""
+    },
+    {
+     "say": "Accumulare sui supporti fondamentali offre il miglior rapporto rischio rendimento. Segui per l'aggiornamento di domani.",
+     "show": "RISCHIO RENDIMENTO",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "They are Panic Selling at any price!",
+   "narration": "Micron sotto 500 dollari apre nuove opportunità nell'intelligenza artificiale. La selezione dei titoli per il 2027 richiede livelli di ingresso fortemente scontati. Se Micron scende sotto 500 dollari, diventa un'area chiave di accumulo. Se Caterpillar ritraccia sotto 500 dollari, la domanda industriale conferma il segnale d'acquisto. AMD completa il paniere di titoli guida per il prossimo ciclo tecnologico. Accumulare sui supporti fondamentali offre il miglior rapporto rischio rendimento. Segui per l'aggiornamento di domani.",
+   "ticker": "AMD",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Micron e Caterpillar identificano i livelli di ingresso strategici verso il 2027.",
+   "hashtags": [
+    "#Micron",
+    "#AMD",
+    "#Caterpillar",
+    "#Borsa",
+    "#Investimenti"
+   ]
+  },
+  {
+   "levels": [
+    90.39,
+    300.0
+   ],
+   "history": null,
+   "title": "RH a 90 dollari: target a 300 dollari in 30 mesi",
+   "hook": "RH $300",
+   "beats": [
+    {
+     "say": "RH quota a 90 dollari con un target a 300 dollari.",
+     "show": "RH $300",
+     "figure": "300 $"
+    },
+    {
+     "say": "Il titolo presenta un profilo di rischio e rendimento asimmetrico nei prossimi 30 mesi.",
+     "show": "30 MESI ORIZZONTE",
+     "figure": "30 mesi"
+    },
+    {
+     "say": "Se il mercato immobiliare resta compresso, il prezzo rischia di azzerarsi.",
+     "show": "RISCHIO ZERO",
+     "figure": "0 $"
+    },
+    {
+     "say": "Se i tassi d'interesse scendono, il recupero dell'edilizia spingerà il titolo sopra 300 dollari.",
+     "show": "SOPRA $300",
+     "figure": "300 $"
+    },
+    {
+     "say": "La capitalizzazione di 1,71 miliardi rende l'operazione ad alto rendimento potenziale.",
+     "show": "VALUTAZIONE $1.71B",
+     "figure": "1,71 miliardi "
+    },
+    {
+     "say": "Gli investimenti ad alta volatilità richiedono una gestione rigorosa del capitale. Segui per l'aggiornamento di domani.",
+     "show": "ASIMMETRIA",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "They are Panic Selling at any price!",
+   "narration": "RH quota a 90 dollari con un target a 300 dollari. Il titolo presenta un profilo di rischio e rendimento asimmetrico nei prossimi 30 mesi. Se il mercato immobiliare resta compresso, il prezzo rischia di azzerarsi. Se i tassi d'interesse scendono, il recupero dell'edilizia spingerà il titolo sopra 300 dollari. La capitalizzazione di 1,71 miliardi rende l'operazione ad alto rendimento potenziale. Gli investimenti ad alta volatilità richiedono una gestione rigorosa del capitale. Segui per l'aggiornamento di domani.",
+   "ticker": "RH",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "RH mostra uno scenario binario tra ripresa immobiliare e rischio di insolvenza.",
+   "hashtags": [
+    "#RH",
+    "#Immobiliare",
+    "#Borsa",
+    "#Trading",
+    "#Investimenti"
+   ]
+  }
+ ],
+ "en": [
+  {
+   "levels": [
+    33.25
+   ],
+   "history": null,
+   "title": "SOXL Drops 90%: Key Support at $33.25",
+   "hook": "SOXL -90%",
+   "beats": [
+    {
+     "say": "SOXL collapsed 90% from its historical highs.",
+     "show": "SOXL -90%",
+     "figure": "-90%"
+    },
+    {
+     "say": "Leveraged semiconductor ETFs are facing severe double-digit selloffs.",
+     "show": "TECH LIQUIDATION",
+     "figure": ""
+    },
+    {
+     "say": "If price breaks below $33.25 support, selling pressure will accelerate.",
+     "show": "BELOW $33.25",
+     "figure": "$33.25"
+    },
+    {
+     "say": "If main chip stocks do not stabilize, leveraged products risk losing another 15%.",
+     "show": "15% DOWNSIDE",
+     "figure": "-15%"
+    },
+    {
+     "say": "Broad tech indexes must find a floor to stop this liquidation cascade.",
+     "show": "KEY SUPPORT",
+     "figure": ""
+    },
+    {
+     "say": "The AI trade needs market stabilization before a durable rally can start. Follow for tomorrow's update.",
+     "show": "NEXT MOVE",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "They are Panic Selling at any price!",
+   "narration": "SOXL collapsed 90% from its historical highs. Leveraged semiconductor ETFs are facing severe double-digit selloffs. If price breaks below $33.25 support, selling pressure will accelerate. If main chip stocks do not stabilize, leveraged products risk losing another 15%. Broad tech indexes must find a floor to stop this liquidation cascade. The AI trade needs market stabilization before a durable rally can start. Follow for tomorrow's update.",
+   "ticker": "SOXL",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Leveraged chip ETFs face steep liquidations as technical levels break. Watch key support at $33.25.",
+   "hashtags": [
+    "#SOXL",
+    "#Semiconductors",
+    "#StockMarket",
+    "#Trading",
+    "#TechStocks"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "META",
+    "start": "2018-09",
+    "end": "2018-12"
+   },
+   "title": "Meta Drops 24%: The 2018 Market Parallel",
+   "hook": "META -24%",
+   "beats": [
+    {
+     "say": "Meta dropped 24% between September and December 2018.",
+     "show": "META -24%",
+     "figure": "-24%"
+    },
+    {
+     "say": "The stock fell from top 163 in September 2018 to low 124 in December 2018.",
+     "show": "FROM $163 TO $124",
+     "figure": "$124"
+    },
+    {
+     "say": "The fall lasted 3 months, with Nvidia losing 47% during that same quarter.",
+     "show": "3 MONTH DROP",
+     "figure": "3 months"
+    },
+    {
+     "say": "Today's technical damage across tech equities mirrors the exact late 2018 cascade.",
+     "show": "2018 PARALLEL",
+     "figure": ""
+    },
+    {
+     "say": "Tightening cycles historically prolong market selloffs through the holiday period.",
+     "show": "HOLIDAY SELLOFF",
+     "figure": ""
+    },
+    {
+     "say": "History shows bottoming process takes patience before a multi-year recovery begins. Follow for tomorrow's update.",
+     "show": "MARKET BOTTOM",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "They are Panic Selling at any price!",
+   "narration": "Meta dropped 24% between September and December 2018. The stock fell from top 163 in September 2018 to low 124 in December 2018. The fall lasted 3 months, with Nvidia losing 47% during that same quarter. Today's technical damage across tech equities mirrors the exact late 2018 cascade. Tightening cycles historically prolong market selloffs through the holiday period. History shows bottoming process takes patience before a multi-year recovery begins. Follow for tomorrow's update.",
+   "ticker": "META",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Comparing today's tech contraction with the late 2018 pullbacks across major equities.",
+   "hashtags": [
+    "#Meta",
+    "#Nvidia",
+    "#StockMarket",
+    "#TechStocks",
+    "#Investing"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "AMD",
+    "start": "2026-01",
+    "end": "2026-03"
+   },
+   "title": "AMD Drops 26%: Entry Pricing Case Study",
+   "hook": "AMD -26%",
+   "beats": [
+    {
+     "say": "AMD fell 26% in just 1 month.",
+     "show": "AMD -26%",
+     "figure": "-26%"
+    },
+    {
+     "say": "The stock dropped from top 260 in January 2026 to low 192 in March 2026.",
+     "show": "FROM $260 TO $192",
+     "figure": "$192"
+    },
+    {
+     "say": "Accumulating below $100 in previous cycles provided massive gains through market drawdowns.",
+     "show": "BELOW $100",
+     "figure": "$100"
+    },
+    {
+     "say": "Cyclical tech pullbacks match past semiconductor cycles before new demand expansion.",
+     "show": "CYCLE PARALLEL",
+     "figure": ""
+    },
+    {
+     "say": "Buying near market tops leads to severe drawdowns, while disciplined entries protect capital.",
+     "show": "ENTRY TIMING",
+     "figure": ""
+    },
+    {
+     "say": "Patience and fundamental analysis generate outsized long-term investment performance. Follow for tomorrow's update.",
+     "show": "LONG TERM",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "They are Panic Selling at any price!",
+   "narration": "AMD fell 26% in just 1 month. The stock dropped from top 260 in January 2026 to low 192 in March 2026. Accumulating below $100 in previous cycles provided massive gains through market drawdowns. Cyclical tech pullbacks match past semiconductor cycles before new demand expansion. Buying near market tops leads to severe drawdowns, while disciplined entries protect capital. Patience and fundamental analysis generate outsized long-term investment performance. Follow for tomorrow's update.",
+   "ticker": "AMD",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Evaluating entry pricing discipline on AMD through semiconductor market cycles.",
+   "hashtags": [
+    "#AMD",
+    "#Semiconductors",
+    "#StockMarket",
+    "#Investing",
+    "#TechStocks"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Nvidia Drops 33%: AI Sentiment Reset",
+   "hook": "Nvidia -33%",
+   "beats": [
+    {
+     "say": "Nvidia dropped 33% from its summer peak.",
+     "show": "Nvidia -33%",
+     "figure": "-33%"
+    },
+    {
+     "say": "AI-adjacent equities are undergoing a severe sentiment reset across the market.",
+     "show": "AI RESET",
+     "figure": ""
+    },
+    {
+     "say": "This drawdown reflects valuation compression rather than a breakdown in company fundamentals.",
+     "show": "VALUATION RESET",
+     "figure": ""
+    },
+    {
+     "say": "Datacenter buildout pacing will dictate how fast chip stocks establish a floor.",
+     "show": "DATACENTER CAPEX",
+     "figure": ""
+    },
+    {
+     "say": "Sector consolidation must finish before a new upward trend can resume. Follow for tomorrow's update.",
+     "show": "NEXT TREND",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "They are Panic Selling at any price!",
+   "narration": "Nvidia dropped 33% from its summer peak. AI-adjacent equities are undergoing a severe sentiment reset across the market. This drawdown reflects valuation compression rather than a breakdown in company fundamentals. Datacenter buildout pacing will dictate how fast chip stocks establish a floor. Sector consolidation must finish before a new upward trend can resume. Follow for tomorrow's update.",
+   "ticker": "NVDA",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Nvidia pulls back 33% from highs as AI trade valuations reset across the sector.",
+   "hashtags": [
+    "#Nvidia",
+    "#AI",
+    "#StockMarket",
+    "#TechStocks",
+    "#Investing"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Margin Debt Hits $1.5 Trillion: Liquidation Risk",
+   "hook": "MARGIN DEBT $1.5T",
+   "beats": [
+    {
+     "say": "Margin debt surged to over $1.5 trillion dollars.",
+     "show": "MARGIN DEBT $1.5T",
+     "figure": "$1.5 trillion"
+    },
+    {
+     "say": "Borrowing to trade stocks jumped by $500 billion in a single year.",
+     "show": "+$500 BILLION",
+     "figure": "$500 billion"
+    },
+    {
+     "say": "Adding leverage near market tops leaves retail portfolios completely exposed during pullbacks.",
+     "show": "LEVERAGE DANGER",
+     "figure": ""
+    },
+    {
+     "say": "Sudden market drops force margin calls and trigger liquidation cascades.",
+     "show": "MARGIN CALL RISK",
+     "figure": ""
+    },
+    {
+     "say": "Excessive leverage near peaks inevitably results in severe portfolio destruction. Follow for tomorrow's update.",
+     "show": "RISK MANAGEMENT",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "They are Panic Selling at any price!",
+   "narration": "Margin debt surged to over $1.5 trillion dollars. Borrowing to trade stocks jumped by $500 billion in a single year. Adding leverage near market tops leaves retail portfolios completely exposed during pullbacks. Sudden market drops force margin calls and trigger liquidation cascades. Excessive leverage near peaks inevitably results in severe portfolio destruction. Follow for tomorrow's update.",
+   "ticker": null,
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Margin debt reaches record $1.5 trillion level, increasing liquidation risks during drawdowns.",
+   "hashtags": [
+    "#MarginDebt",
+    "#StockMarket",
+    "#Trading",
+    "#RiskManagement",
+    "#Investing"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "S&P 500 Up 4%: Retail Portfolios Collapse",
+   "hook": "S&P 500 +4%",
+   "beats": [
+    {
+     "say": "S&P 500 is up 4% while individual portfolios collapse.",
+     "show": "S&P 500 +4%",
+     "figure": "+4%"
+    },
+    {
+     "say": "Major stock indexes remain positive for the year despite heavy sector rotation.",
+     "show": "INDEXES POSITIVE",
+     "figure": ""
+    },
+    {
+     "say": "Poor execution and emotional timing destroyed capital even as benchmark indexes advanced.",
+     "show": "PORTFOLIO DAMAGE",
+     "figure": ""
+    },
+    {
+     "say": "Losing money in an advancing market signals extreme recklessness and concentrated risk.",
+     "show": "POOR EXECUTION",
+     "figure": ""
+    },
+    {
+     "say": "Disciplined position sizing is essential to survive underlying market volatility. Follow for tomorrow's update.",
+     "show": "PORTFOLIO RULE",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "They are Panic Selling at any price!",
+   "narration": "S&P 500 is up 4% while individual portfolios collapse. Major stock indexes remain positive for the year despite heavy sector rotation. Poor execution and emotional timing destroyed capital even as benchmark indexes advanced. Losing money in an advancing market signals extreme recklessness and concentrated risk. Disciplined position sizing is essential to survive underlying market volatility. Follow for tomorrow's update.",
+   "ticker": "^GSPC",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Benchmark indices remain positive while concentrated retail portfolios suffer deep drawdowns.",
+   "hashtags": [
+    "#SP500",
+    "#StockMarket",
+    "#Trading",
+    "#Investing",
+    "#Finance"
+   ]
+  },
+  {
+   "levels": [
+    500.0
+   ],
+   "history": null,
+   "title": "Micron Target Below $500: Top 2027 AI Plays",
+   "hook": "MICRON $500",
+   "beats": [
+    {
+     "say": "Micron target below $500 signals future AI opportunities.",
+     "show": "MICRON $500",
+     "figure": "$500"
+    },
+    {
+     "say": "Top picks for 2027 require acquiring quality assets at deep valuation discounts.",
+     "show": "2027 BASKET",
+     "figure": ""
+    },
+    {
+     "say": "If Micron drops below $500, it reaches a major long-term accumulation zone.",
+     "show": "BELOW $500",
+     "figure": "$500"
+    },
+    {
+     "say": "If Caterpillar pulls back under $500, industrial AI demand strengthens the entry case.",
+     "show": "CAT UNDER $500",
+     "figure": "$500"
+    },
+    {
+     "say": "AMD rounds out the primary basket for the next technology hardware cycle.",
+     "show": "CHIP LEADERS",
+     "figure": ""
+    },
+    {
+     "say": "Accumulating quality leaders at support levels delivers superior risk-adjusted returns. Follow for tomorrow's update.",
+     "show": "ENTRY STRATEGY",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "They are Panic Selling at any price!",
+   "narration": "Micron target below $500 signals future AI opportunities. Top picks for 2027 require acquiring quality assets at deep valuation discounts. If Micron drops below $500, it reaches a major long-term accumulation zone. If Caterpillar pulls back under $500, industrial AI demand strengthens the entry case. AMD rounds out the primary basket for the next technology hardware cycle. Accumulating quality leaders at support levels delivers superior risk-adjusted returns. Follow for tomorrow's update.",
+   "ticker": "AMD",
+   "sentiment": "bullish",
+   "sources": [],
+   "caption": "Key target prices for Micron and Caterpillar ahead of the 2027 market cycle.",
+   "hashtags": [
+    "#Micron",
+    "#AMD",
+    "#Caterpillar",
+    "#StockMarket",
+    "#Investing"
+   ]
+  },
+  {
+   "levels": [
+    90.39,
+    300.0
+   ],
+   "history": null,
+   "title": "RH Trades at $90: Target Above $300",
+   "hook": "RH $300",
+   "beats": [
+    {
+     "say": "RH trades at $90 with potential target above $300.",
+     "show": "RH $300",
+     "figure": "$300"
+    },
+    {
+     "say": "The stock offers a binary risk profile over a thirty month investment horizon.",
+     "show": "30 MONTH HORIZON",
+     "figure": "30 months"
+    },
+    {
+     "say": "If housing conditions stay depressed, the business faces total downside risk.",
+     "show": "DOWNSIDE RISK",
+     "figure": "$0"
+    },
+    {
+     "say": "If interest rates drop, housing recovery will push shares past $300.",
+     "show": "TARGET $300",
+     "figure": "$300"
+    },
+    {
+     "say": "A $1.71 billion market cap leaves room for massive potential upside.",
+     "show": "CAPITALIZATION",
+     "figure": "$1.71 billion"
+    },
+    {
+     "say": "High risk opportunities require strict position sizing to survive market uncertainty. Follow for tomorrow's update.",
+     "show": "RISK PROFILE",
+     "figure": ""
+    }
+   ],
+   "origin": "Jeremy Lefebvre",
+   "source_video": "They are Panic Selling at any price!",
+   "narration": "RH trades at $90 with potential target above $300. The stock offers a binary risk profile over a thirty month investment horizon. If housing conditions stay depressed, the business faces total downside risk. If interest rates drop, housing recovery will push shares past $300. A $1.71 billion market cap leaves room for massive potential upside. High risk opportunities require strict position sizing to survive market uncertainty. Follow for tomorrow's update.",
+   "ticker": "RH",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "RH presents an asymmetric risk-reward setup linked directly to interest rate housing dynamics.",
+   "hashtags": [
+    "#RH",
+    "#HousingMarket",
+    "#StockMarket",
+    "#Investing",
+    "#Trading"
+   ]
+  }
+ ],
+ "carousels": {
+  "it": {
+   "topic": "Panico sui mercati e leva finanziaria",
+   "caption": "Analisi completa sulla correzione dei titoli tecnologici, sul debito a margine e sulle opportunità nei livelli chiave per il 2027. Segui per l'aggiornamento di domani.",
+   "sentiment": "bearish",
+   "ticker": "SOXL",
+   "slides": [
+    {
+     "title": "Mercati in panico: -90% per SOXL",
+     "body": "Ecco cosa rivela l'analisi dettagliata sui semiconduttori e sul debito a leva.",
+     "say": "Il mercato azionario mostra forti divergenze tra indici generali e singoli settori tecnologici."
+    },
+    {
+     "title": "Liquidazioni sui chip a leva",
+     "body": "SOXL perde il 90% dai massimi storici mentre il debito a margine supera 1,5 mila miliardi di dollari.",
+     "say": "L'eccesso di leva finanziaria ha amplificato le perdite, portando gli ETF a leva a subire pesanti liquidazioni."
+    },
+    {
+     "title": "Il parallelo con il 2018",
+     "body": "Nel 2018 Meta perse il 24% in tre mesi prima di trovare un minimo solido.",
+     "say": "Nel finale del 2018 la contrazione delle valutazioni causò vendite estese prima del recupero pluriennale."
+    },
+    {
+     "title": "Rotazione verso i consumi",
+     "body": "Celsius guadagna il 27% negli ultimi sei mesi superando i colossi tecnologici.",
+     "say": "I capitali si stanno spostando dai titoli tecnologici sovraffollati verso società di crescita difensiva."
+    },
+    {
+     "title": "Livelli chiave per il 2027",
+     "body": "Micron sotto 500 dollari e Caterpillar rappresentano le aree di accumulo principali.",
+     "say": "Accumulare aziende di qualità sui supporti fondamentali è la chiave per affrontare la volatilità."
+    },
+    {
+     "title": "Prospettiva di lungo termine",
+     "body": "Mantenere una strategia disciplinata protegge il capitale durante le correzioni di mercato. Segui per l'aggiornamento di domani.",
+     "say": "La pazienza e la gestione del rischio permettono di superare le fasi di panico. Segui per l'aggiornamento di domani."
+    }
+   ],
+   "hashtags": [
+    "#Borsa",
+    "#Semiconduttori",
+    "#Investimenti",
+    "#Trading",
+    "#Tech",
+    "#Mercati",
+    "#Economia",
+    "#Finanza"
+   ]
+  },
+  "en": {
+   "topic": "Market Panic and Leverage Risks",
+   "caption": "In-depth breakdown of tech sector drawdowns, surging margin debt, and key accumulation levels for 2027. Follow for tomorrow's update.",
+   "sentiment": "bearish",
+   "ticker": "SOXL",
+   "slides": [
+    {
+     "title": "Market panic: SOXL drops 90%",
+     "body": "Here is what key tech levels and record margin debt reveal about market conditions.",
+     "say": "Stock markets are showing deep divergences between main benchmarks and leveraged technology trades."
+    },
+    {
+     "title": "Leveraged chip selloff",
+     "body": "SOXL plunged 90% from peak while margin debt topped $1.5 trillion dollars.",
+     "say": "Excessive borrowing pushed leveraged ETFs into severe liquidation cascades during recent pullbacks."
+    },
+    {
+     "title": "The 2018 historical parallel",
+     "body": "Meta fell 24% over three months in late 2018 before bottoming out.",
+     "say": "Late 2018 showed that valuation compression can extend selloffs before setting up multi-year gains."
+    },
+    {
+     "title": "Rotation into defensive growth",
+     "body": "Celsius gained 27% over six months while overcrowded AI plays corrected.",
+     "say": "Capital is rotating out of concentrated tech names and into resilient consumer growth stocks."
+    },
+    {
+     "title": "Key levels for 2027",
+     "body": "Micron under $500 and Caterpillar target strategic long-term entry points.",
+     "say": "Disciplined accumulation at major support levels prepares portfolios for the next market cycle."
+    },
+    {
+     "title": "Long term compounding focus",
+     "body": "Staying disciplined through short-term chaos protects capital and builds lasting wealth. Follow for tomorrow's update.",
+     "say": "Patience and proper risk management are essential to survive volatile market conditions. Follow for tomorrow's update."
+    }
+   ],
+   "hashtags": [
+    "#StockMarket",
+    "#Semiconductors",
+    "#Investing",
+    "#Trading",
+    "#TechStocks",
+    "#Finance",
+    "#Markets",
+    "#Economy"
+   ]
+  }
+ }
+}
