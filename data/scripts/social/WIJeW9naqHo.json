@@ -1,0 +1,432 @@
+{
+ "it": [
+  {
+   "levels": [],
+   "history": {
+    "symbol": "^GSPC",
+    "start": "2016-11",
+    "end": "2026-11"
+   },
+   "title": "S&P 500: la notte batte il giorno con 29.500 dollari",
+   "hook": "NOTTE BATTE GIORNO",
+   "beats": [
+    {
+     "say": "S&P 500: investire di notte ha reso più del doppio rispetto al giorno.",
+     "show": "NOTTE BATTE GIORNO",
+     "figure": "29.500 $"
+    },
+    {
+     "say": "Diecimila dollari investiti solo nelle ore notturne sono saliti a 29.500 dollari in dieci anni.",
+     "show": "CRESCITA RECORD",
+     "figure": "29.500 $"
+    },
+    {
+     "say": "La stessa cifra investita solo di giorno si è fermata ad appena 13.100 dollari.",
+     "show": "SESSIONE DIURNA",
+     "figure": "13.100 $"
+    },
+    {
+     "say": "Tra il massimo di 7.812 punti di ottobre 2026 e il minimo di 6.910 di novembre 2026, la discesa è stata del 12% in un mese.",
+     "show": "CALO MENSILE",
+     "figure": "-12%"
+    },
+    {
+     "say": "Questo extra rendimento non è un regalo: ripaga chi accetta il rischio di restare bloccato a mercati chiusi.",
+     "show": "PREMIO AL RISCHIO",
+     "figure": ""
+    },
+    {
+     "say": "Con Wall Street verso le 23 ore di apertura, questo vantaggio storico rischia di azzerarsi del tutto.",
+     "show": "SESSIONI ESTESE",
+     "figure": "23 ORE"
+    },
+    {
+     "say": "Più ore di contrattazione aumentano la liquidità ma cancellano l'anomalia. Segui per l'aggiornamento.",
+     "show": "FINE ANOMALIA",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario",
+   "source_video": "Wall Street aperta 23 ore:i tuoi soldi rendono meno (cosi dicono)",
+   "narration": "S&P 500: investire di notte ha reso più del doppio rispetto al giorno. Diecimila dollari investiti solo nelle ore notturne sono saliti a 29.500 dollari in dieci anni. La stessa cifra investita solo di giorno si è fermata ad appena 13.100 dollari. Tra il massimo di 7.812 punti di ottobre 2026 e il minimo di 6.910 di novembre 2026, la discesa è stata del 12% in un mese. Questo extra rendimento non è un regalo: ripaga chi accetta il rischio di restare bloccato a mercati chiusi. Con Wall Street verso le 23 ore di apertura, questo vantaggio storico rischia di azzerarsi del tutto. Più ore di contrattazione aumentano la liquidità ma cancellano l'anomalia. Segui per l'aggiornamento.",
+   "ticker": "^GSPC",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "S&P 500: i guadagni notturni hanno superato nettamente quelli diurni negli ultimi dieci anni. Segui per l'aggiornamento quotidiano.",
+   "hashtags": [
+    "#SP500",
+    "#WallStreet",
+    "#BorsaAmericana",
+    "#Trading",
+    "#Finanza"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "^GSPC",
+    "start": "1998-01",
+    "end": "2020-12"
+   },
+   "title": "S&P 500: il rendimento notturno del 3,7% svanisce",
+   "hook": "PREMIO AZZERATO",
+   "beats": [
+    {
+     "say": "S&P 500: lo storico rendimento notturno del 3,7% annuo è sceso vicino allo zero.",
+     "show": "PREMIO AZZERATO",
+     "figure": "3,7%"
+    },
+    {
+     "say": "Tra il 1998 e dicembre 2020, una sola ora notturna rendeva il 3,7% annuo.",
+     "show": "ANOMALIA PASSATA",
+     "figure": "3,7%"
+    },
+    {
+     "say": "A dicembre 2020 l'indice ha toccato 3.756 punti, chiudendo un ciclo durato oltre vent'anni.",
+     "show": "MASSIMO 2020",
+     "figure": "3.756"
+    },
+    {
+     "say": "Dal 2021 questo premio è crollato perché gli squilibri d'ordine in chiusura si sono dimezzati.",
+     "show": "SQUILIBRI DIMEZZATI",
+     "figure": "-50%"
+    },
+    {
+     "say": "I market maker non pagano più un extra per assorbire posizioni fuori orario.",
+     "show": "MENO COMPENSO",
+     "figure": ""
+    },
+    {
+     "say": "Chi apre posizioni notturne oggi non gode più di alcun vantaggio statistico. Segui per l'aggiornamento.",
+     "show": "NESSUN VANTAGGIO",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario",
+   "source_video": "Wall Street aperta 23 ore:i tuoi soldi rendono meno (cosi dicono)",
+   "narration": "S&P 500: lo storico rendimento notturno del 3,7% annuo è sceso vicino allo zero. Tra il 1998 e dicembre 2020, una sola ora notturna rendeva il 3,7% annuo. A dicembre 2020 l'indice ha toccato 3.756 punti, chiudendo un ciclo durato oltre vent'anni. Dal 2021 questo premio è crollato perché gli squilibri d'ordine in chiusura si sono dimezzati. I market maker non pagano più un extra per assorbire posizioni fuori orario. Chi apre posizioni notturne oggi non gode più di alcun vantaggio statistico. Segui per l'aggiornamento.",
+   "ticker": "^GSPC",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "S&P 500: la rendita da trading notturno è collassata dopo il 2021 con il calo degli squilibri a mercato. Segui per l'aggiornamento.",
+   "hashtags": [
+    "#SP500",
+    "#BorsaAmericana",
+    "#MercatiFinanziari",
+    "#TradingOnline",
+    "#WallStreet"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Trading notturno: stop-loss a zero e spread larghi",
+   "hook": "STOP-LOSS DISATTIVI",
+   "beats": [
+    {
+     "say": "Trading notturno: gli ordini stop-loss non scattano nelle sessioni estese.",
+     "show": "STOP-LOSS DISATTIVI",
+     "figure": "0"
+    },
+    {
+     "say": "Wall Street apre fino a 23 ore, ma le condizioni operative cambiano drasticamente.",
+     "show": "SESSIONE 23 ORE",
+     "figure": "23 ORE"
+    },
+    {
+     "say": "Di notte sono ammessi solo ordini limite, con uno spread maggiorato di 7 centesimi ad azione.",
+     "show": "SPREAD PIÙ CARO",
+     "figure": "7 CENT"
+    },
+    {
+     "say": "Se un singolo titolo registra una variazione oltre il 20%, il trading viene sospeso fino al mattino.",
+     "show": "BLOCCO TITOLI",
+     "figure": "20%"
+    },
+    {
+     "say": "Operare al buio espone a crolli improvvisi senza paracadute automatico. Segui per l'aggiornamento.",
+     "show": "SENZA PARACADUTE",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario",
+   "source_video": "Wall Street aperta 23 ore:i tuoi soldi rendono meno (cosi dicono)",
+   "narration": "Trading notturno: gli ordini stop-loss non scattano nelle sessioni estese. Wall Street apre fino a 23 ore, ma le condizioni operative cambiano drasticamente. Di notte sono ammessi solo ordini limite, con uno spread maggiorato di 7 centesimi ad azione. Se un singolo titolo registra una variazione oltre il 20%, il trading viene sospeso fino al mattino. Operare al buio espone a crolli improvvisi senza paracadute automatico. Segui per l'aggiornamento.",
+   "ticker": null,
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Le sessioni notturne di borsa comportano spread più ampi e stop-loss inattivi. Segui per l'aggiornamento quotidiano.",
+   "hashtags": [
+    "#Trading",
+    "#Borsa",
+    "#WallStreet",
+    "#RischioTrading",
+    "#FinanzaPersonale"
+   ]
+  }
+ ],
+ "en": [
+  {
+   "levels": [],
+   "history": {
+    "symbol": "^GSPC",
+    "start": "2016-11",
+    "end": "2026-11"
+   },
+   "title": "S&P 500: Night Beats Day With $29,500",
+   "hook": "NIGHT BEATS DAY",
+   "beats": [
+    {
+     "say": "S&P 500 overnight gains crushed daytime returns by more than double.",
+     "show": "NIGHT BEATS DAY",
+     "figure": "$29,500"
+    },
+    {
+     "say": "Ten thousand dollars invested only overnight grew to 29,500 dollars over ten years.",
+     "show": "NIGHT RETURN",
+     "figure": "$29,500"
+    },
+    {
+     "say": "The exact same capital invested only during daytime sessions reached just 13,100 dollars.",
+     "show": "DAY RETURN",
+     "figure": "$13,100"
+    },
+    {
+     "say": "Between the peak at 7,812 in October 2026 and the low of 6,910 in November 2026, it fell 12% in one month.",
+     "show": "ONE MONTH DROP",
+     "figure": "-12%"
+    },
+    {
+     "say": "Overnight profit is not free money: it compensates investors for illiquidity while markets are closed.",
+     "show": "RISK PREMIUM",
+     "figure": ""
+    },
+    {
+     "say": "As Wall Street moves to 23-hour trading, this historical edge is vanishing.",
+     "show": "23-HOUR SESSIONS",
+     "figure": "23 HOURS"
+    },
+    {
+     "say": "Continuous trading expands access but permanently removes the overnight drift. Follow for tomorrow's update.",
+     "show": "EDGE GONE",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario",
+   "source_video": "Wall Street aperta 23 ore:i tuoi soldi rendono meno (cosi dicono)",
+   "narration": "S&P 500 overnight gains crushed daytime returns by more than double. Ten thousand dollars invested only overnight grew to 29,500 dollars over ten years. The exact same capital invested only during daytime sessions reached just 13,100 dollars. Between the peak at 7,812 in October 2026 and the low of 6,910 in November 2026, it fell 12% in one month. Overnight profit is not free money: it compensates investors for illiquidity while markets are closed. As Wall Street moves to 23-hour trading, this historical edge is vanishing. Continuous trading expands access but permanently removes the overnight drift. Follow for tomorrow's update.",
+   "ticker": "^GSPC",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "S&P 500 historical data shows overnight holding beat daytime trading over a decade. Follow for tomorrow's update.",
+   "hashtags": [
+    "#SP500",
+    "#WallStreet",
+    "#Stocks",
+    "#TradingStrategy",
+    "#Investing"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "^GSPC",
+    "start": "1998-01",
+    "end": "2020-12"
+   },
+   "title": "S&P 500: 3.7% Overnight Edge Collapses to Zero",
+   "hook": "EDGE TO ZERO",
+   "beats": [
+    {
+     "say": "S&P 500 overnight gains of 3.7% annually have dropped to near zero.",
+     "show": "EDGE TO ZERO",
+     "figure": "3.7%"
+    },
+    {
+     "say": "Between 1998 and December 2020, holding a single overnight hour returned 3.7% per year.",
+     "show": "HISTORIC RETURN",
+     "figure": "3.7%"
+    },
+    {
+     "say": "In December 2020 the index closed at 3,756 points, concluding a two-decade market pattern.",
+     "show": "DECEMBER 2020",
+     "figure": "3,756"
+    },
+    {
+     "say": "Since 2021 this premium collapsed because closing order imbalances were cut in half.",
+     "show": "IMBALANCES HALVED",
+     "figure": "-50%"
+    },
+    {
+     "say": "Market makers no longer demand or offer extra returns to warehouse overnight inventory.",
+     "show": "MARGIN SQUEEZE",
+     "figure": ""
+    },
+    {
+     "say": "Holding equities through the night no longer offers a statistical edge. Follow for tomorrow's update.",
+     "show": "EDGE CLOSED",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario",
+   "source_video": "Wall Street aperta 23 ore:i tuoi soldi rendono meno (cosi dicono)",
+   "narration": "S&P 500 overnight gains of 3.7% annually have dropped to near zero. Between 1998 and December 2020, holding a single overnight hour returned 3.7% per year. In December 2020 the index closed at 3,756 points, concluding a two-decade market pattern. Since 2021 this premium collapsed because closing order imbalances were cut in half. Market makers no longer demand or offer extra returns to warehouse overnight inventory. Holding equities through the night no longer offers a statistical edge. Follow for tomorrow's update.",
+   "ticker": "^GSPC",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "S&P 500 overnight returns collapsed toward zero after 2021 as closing order imbalances halved. Follow for tomorrow's update.",
+   "hashtags": [
+    "#SP500",
+    "#WallStreet",
+    "#TradingEdge",
+    "#StockMarket",
+    "#Fed"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Overnight Trading: Stop-Loss Down to Zero",
+   "hook": "NO STOP-LOSS",
+   "beats": [
+    {
+     "say": "Overnight trading disables stop-loss orders across extended sessions.",
+     "show": "NO STOP-LOSS",
+     "figure": "0"
+    },
+    {
+     "say": "Major exchanges are expanding to 23 hours, but execution mechanics change completely.",
+     "show": "23-HOUR TRADING",
+     "figure": "23 HOURS"
+    },
+    {
+     "say": "Platforms only accept limit orders, while spreads widen by roughly 7 cents per share.",
+     "show": "WIDER SPREADS",
+     "figure": "7 CENTS"
+    },
+    {
+     "say": "Any stock swinging more than 20% faces an immediate trading halt until the regular open.",
+     "show": "20% CIRCUIT BREAK",
+     "figure": "20%"
+    },
+    {
+     "say": "Trading in the dark exposes capital to sharp gaps without automated protection. Follow for tomorrow's update.",
+     "show": "UNPROTECTED GAP",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario",
+   "source_video": "Wall Street aperta 23 ore:i tuoi soldi rendono meno (cosi dicono)",
+   "narration": "Overnight trading disables stop-loss orders across extended sessions. Major exchanges are expanding to 23 hours, but execution mechanics change completely. Platforms only accept limit orders, while spreads widen by roughly 7 cents per share. Any stock swinging more than 20% faces an immediate trading halt until the regular open. Trading in the dark exposes capital to sharp gaps without automated protection. Follow for tomorrow's update.",
+   "ticker": null,
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Extended overnight sessions bring wider spreads and disabled stop-losses. Follow for tomorrow's update.",
+   "hashtags": [
+    "#OvernightTrading",
+    "#WallStreet",
+    "#TradingRules",
+    "#StockMarket",
+    "#RiskManagement"
+   ]
+  }
+ ],
+ "carousels": {
+  "it": {
+   "topic": "La trappola del trading notturno",
+   "caption": "I mercati azionari si espandono a 23 ore, ma i dati storici dimostrano che i rendimenti notturni si stanno azzerando. Segui per l'aggiornamento di domani.",
+   "sentiment": "neutral",
+   "ticker": "^GSPC",
+   "slides": [
+    {
+     "title": "Wall Street a 23 ore: rendimenti a rischio",
+     "body": "Le borse mondiali aprono di notte, ma i dati storici smentiscono i presunti facili guadagni.",
+     "say": "I mercati azionari puntano alle 23 ore su 24, eppure i numeri smentiscono l'illusione di guadagni facili."
+    },
+    {
+     "title": "Dieci anni di divario",
+     "body": "Sul S&P 500 diecimila dollari notturni sono arrivati a 29.500 dollari, contro 13.100 dollari di giorno.",
+     "say": "In dieci anni l'indice americano ha generato più del doppio durante la notte rispetto alla sessione diurna."
+    },
+    {
+     "title": "Volatilità quasi identica",
+     "body": "Il rischio notturno non scompare: la volatilità al buio tocca l'85% di quella registrata durante il giorno.",
+     "say": "Questa differenza non era priva di rischi, perché la notte ha registrato quasi tutta la volatilità del giorno."
+    },
+    {
+     "title": "L'anomalia si è chiusa",
+     "body": "Dal 2021 il guadagno notturno medio del 3,7% annuo è crollato vicino allo zero con il dimezzamento degli ordini a chiusura.",
+     "say": "Dal 2021 questo vantaggio statistico è svanito del tutto, azzerato dal calo degli squilibri a fine seduta."
+    },
+    {
+     "title": "Nessuna protezione automatica",
+     "body": "Nelle sessioni notturne gli stop-loss non funzionano, lo spread costa 7 centesimi in più e i titoli oltre il 20% vengono congelati.",
+     "say": "Chi decide comunque di operare fuori orario affronta costi maggiorati e l'impossibilità di attivare ordini protettivi automatici."
+    },
+    {
+     "title": "Il rischio non dorme",
+     "body": "Allungare gli orari non aumenta i profitti: frammenta la liquidità ed espone a rischi sprovvisti di tutele.",
+     "say": "Mercati sempre aperti offrono comodità, ma tolgono il premio al rischio. Segui per l'aggiornamento."
+    }
+   ],
+   "hashtags": [
+    "#SP500",
+    "#WallStreet",
+    "#TradingNotturno",
+    "#BorsaAmericana",
+    "#Investimenti",
+    "#FinanzaOperativa",
+    "#MercatiFinanziari",
+    "#EducazioneFinanziaria"
+   ]
+  },
+  "en": {
+   "topic": "The 23-Hour Trading Reality",
+   "caption": "Equities are moving toward 23-hour continuous trading, but historical data shows the overnight premium has vanished. Follow for tomorrow's update.",
+   "sentiment": "neutral",
+   "ticker": "^GSPC",
+   "slides": [
+    {
+     "title": "Wall Street at 23 hours: shrinking returns",
+     "body": "Exchanges are launching overnight sessions, but historical data shows the night premium is disappearing.",
+     "say": "Continuous equity trading is expanding worldwide, yet real data exposes the flaws behind overnight profitability."
+    },
+    {
+     "title": "Ten-year performance gap",
+     "body": "On the S&P 500, ten thousand dollars invested overnight grew to $29,500, versus $13,100 during the day.",
+     "say": "Over the past decade, holding the benchmark index exclusively overnight produced more than double the daytime gains."
+    },
+    {
+     "title": "Risk never sleeps",
+     "body": "Overnight volatility reaches 85% of regular daytime trading, debunking the idea of a quiet, risk-free session.",
+     "say": "That outperformance was never free, carrying nearly the same violent volatility observed during regular market hours."
+    },
+    {
+     "title": "The drift collapsed",
+     "body": "Since 2021, the historical 3.7% annual overnight gain collapsed toward zero as closing order imbalances halved.",
+     "say": "After 2021 the statistical premium disappeared entirely once closing order imbalances dropped by half."
+    },
+    {
+     "title": "No stop-loss protection",
+     "body": "Overnight trading blocks market orders, disables stop-losses, widens spreads by 7 cents, and halts moves over 20%.",
+     "say": "Trading overnight now means paying wider spreads without the safety net of automated stop-loss execution."
+    },
+    {
+     "title": "Convenience versus edge",
+     "body": "Extended hours dilute liquidity and eliminate structural advantages instead of creating easy returns.",
+     "say": "Continuous market access brings convenience, not free returns. Follow for tomorrow's update."
+    }
+   ],
+   "hashtags": [
+    "#SP500",
+    "#WallStreet",
+    "#StockMarket",
+    "#OvernightTrading",
+    "#Investing",
+    "#TradingStrategy",
+    "#MarketStructure",
+    "#RiskManagement"
+   ]
+  }
+ }
+}

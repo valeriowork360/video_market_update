@@ -1,0 +1,302 @@
+{
+ "it": [
+  {
+   "levels": [
+    47446.0,
+    40000.0
+   ],
+   "history": null,
+   "title": "Bitcoin a 47.446 $: la prova del supporto a 40.000 $",
+   "hook": "Bitcoin A 47.446 $",
+   "beats": [
+    {
+     "say": "Bitcoin a 47.446 dollari affronta il bivio più rischioso delle ultime settimane.",
+     "show": "Bitcoin A 47.446 $",
+     "figure": "47.446 $"
+    },
+    {
+     "say": "Il prezzo rimbalza dal supporto a 40.000 dollari dopo una violenta discesa.",
+     "show": "RIMBALZO DA 40.000 $",
+     "figure": "40.000 $"
+    },
+    {
+     "say": "La risalita attuale manca di basi solide e si scontra con una forte resistenza.",
+     "show": "MANCANO I FONDAMENTALI",
+     "figure": ""
+    },
+    {
+     "say": "Se Bitcoin tiene quota 40.000 dollari, può tentare un nuovo attacco verso l'alto.",
+     "show": "TENUTA DEI 40.000 $",
+     "figure": "40.000 $"
+    },
+    {
+     "say": "Se perde quota 40.000 dollari, il quadro tecnico si deteriora verso nuovi minimi.",
+     "show": "RISCHIO ROTTURA MINIMI",
+     "figure": "40.000 $"
+    },
+    {
+     "say": "A 47.446 dollari la prudenza domina la scena. Segui per domani.",
+     "show": "PRUDENZA SUL PREZZO",
+     "figure": "47.446 $"
+    }
+   ],
+   "origin": "MindTheChart",
+   "source_video": "SPUTO FATTI SU BITCOIN CHE NESSUNO HA LE PALLE DI DIRE..",
+   "narration": "Bitcoin a 47.446 dollari affronta il bivio più rischioso delle ultime settimane. Il prezzo rimbalza dal supporto a 40.000 dollari dopo una violenta discesa. La risalita attuale manca di basi solide e si scontra con una forte resistenza. Se Bitcoin tiene quota 40.000 dollari, può tentare un nuovo attacco verso l'alto. Se perde quota 40.000 dollari, il quadro tecnico si deteriora verso nuovi minimi. A 47.446 dollari la prudenza domina la scena. Segui per domani.",
+   "ticker": "BTC-USD",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Bitcoin rimbalza fino a 47.446 dollari dopo il test dei 40.000 dollari. La tenuta del supporto resta decisiva per evitare nuovi minimi.",
+   "hashtags": [
+    "#bitcoin",
+    "#btc",
+    "#criptovalute",
+    "#trading",
+    "#finanza",
+    "#mercati"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Bitcoin a 500.000 $: la scommessa contro l'S&P 500",
+   "hook": "Bitcoin A 500.000 $",
+   "beats": [
+    {
+     "say": "Bitcoin a 500.000 dollari resta una promessa priva di qualsiasi rendimento.",
+     "show": "Bitcoin A 500.000 $",
+     "figure": "500.000 $"
+    },
+    {
+     "say": "Mentre l'indice S&P 500 genera utili reali, la tecnologia crypto accumula ritardi.",
+     "show": "S&P 500 VS CRYPTO",
+     "figure": ""
+    },
+    {
+     "say": "La custodia personale non offre tutele se le chiavi vengono compromesse.",
+     "show": "RISCHIO AUTOCUSTODIA TOTALE",
+     "figure": ""
+    },
+    {
+     "say": "Senza dividendi e senza garanzie legali, l'esposizione al settore va ridimensionata.",
+     "show": "ZERO DIVIDENDI GARANTITI",
+     "figure": ""
+    },
+    {
+     "say": "I capitali cercano fatti concreti invece della fede. Segui per domani.",
+     "show": "FATTI CONTRO FEDE",
+     "figure": ""
+    }
+   ],
+   "origin": "MindTheChart",
+   "source_video": "SPUTO FATTI SU BITCOIN CHE NESSUNO HA LE PALLE DI DIRE..",
+   "narration": "Bitcoin a 500.000 dollari resta una promessa priva di qualsiasi rendimento. Mentre l'indice S&P 500 genera utili reali, la tecnologia crypto accumula ritardi. La custodia personale non offre tutele se le chiavi vengono compromesse. Senza dividendi e senza garanzie legali, l'esposizione al settore va ridimensionata. I capitali cercano fatti concreti invece della fede. Segui per domani.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Un target a 500.000 dollari per Bitcoin si scontra con l'assenza di dividendi e i rischi dell'autocustodia rispetto all'S&P 500.",
+   "hashtags": [
+    "#bitcoin",
+    "#sp500",
+    "#investimenti",
+    "#crypto",
+    "#finanza",
+    "#patrimonio"
+   ]
+  }
+ ],
+ "en": [
+  {
+   "levels": [
+    47446.0,
+    40000.0
+   ],
+   "history": null,
+   "title": "Bitcoin at $47,446: Testing Crucial $40,000 Support",
+   "hook": "Bitcoin AT $47,446",
+   "beats": [
+    {
+     "say": "Bitcoin at $47,446 faces its most critical test in weeks.",
+     "show": "Bitcoin AT $47,446",
+     "figure": "$47,446"
+    },
+    {
+     "say": "The market just bounced off the $40,000 support following a steep drop.",
+     "show": "BOUNCE OFF $40,000",
+     "figure": "$40,000"
+    },
+    {
+     "say": "This rebound lacks strong fundamental backing and faces heavy overhead resistance.",
+     "show": "WEAK REBOUND FOUNDATION",
+     "figure": ""
+    },
+    {
+     "say": "If Bitcoin holds $40,000, it can attempt a retest of higher resistance.",
+     "show": "HOLDING $40,000 SUPPORT",
+     "figure": "$40,000"
+    },
+    {
+     "say": "If it loses $40,000, expect a deeper slide toward new lows.",
+     "show": "RISK OF BREAKDOWN",
+     "figure": "$40,000"
+    },
+    {
+     "say": "Caution rules until key levels break. Follow for tomorrow's update.",
+     "show": "WAIT FOR BREAKOUT",
+     "figure": ""
+    }
+   ],
+   "origin": "MindTheChart",
+   "source_video": "SPUTO FATTI SU BITCOIN CHE NESSUNO HA LE PALLE DI DIRE..",
+   "narration": "Bitcoin at $47,446 faces its most critical test in weeks. The market just bounced off the $40,000 support following a steep drop. This rebound lacks strong fundamental backing and faces heavy overhead resistance. If Bitcoin holds $40,000, it can attempt a retest of higher resistance. If it loses $40,000, expect a deeper slide toward new lows. Caution rules until key levels break. Follow for tomorrow's update.",
+   "ticker": "BTC-USD",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Bitcoin rebounds to $47,446 after testing key support at $40,000. Holding this level is essential to prevent a deeper decline.",
+   "hashtags": [
+    "#bitcoin",
+    "#btc",
+    "#crypto",
+    "#trading",
+    "#investing",
+    "#macro"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "Bitcoin at $500,000: Zero Yields Against the S&P 500",
+   "hook": "Bitcoin AT $500,000",
+   "beats": [
+    {
+     "say": "Bitcoin at $500,000 remains a long-term target with zero actual yield.",
+     "show": "Bitcoin AT $500,000",
+     "figure": "$500,000"
+    },
+    {
+     "say": "While the S&P 500 generates steady cash flow, legacy crypto tech lags.",
+     "show": "S&P 500 CASHFLOW",
+     "figure": ""
+    },
+    {
+     "say": "Holding coins offers zero dividends and leaves complete risk on self-custody.",
+     "show": "ZERO DIVIDEND PROTECTION",
+     "figure": ""
+    },
+    {
+     "say": "Without empirical proof or safety nets, capital flows to productive assets.",
+     "show": "CAPITAL ROTATION SHIFT",
+     "figure": ""
+    },
+    {
+     "say": "Conviction requires concrete results rather than blind faith. Follow for updates.",
+     "show": "RESULTS OVER FAITH",
+     "figure": ""
+    }
+   ],
+   "origin": "MindTheChart",
+   "source_video": "SPUTO FATTI SU BITCOIN CHE NESSUNO HA LE PALLE DI DIRE..",
+   "narration": "Bitcoin at $500,000 remains a long-term target with zero actual yield. While the S&P 500 generates steady cash flow, legacy crypto tech lags. Holding coins offers zero dividends and leaves complete risk on self-custody. Without empirical proof or safety nets, capital flows to productive assets. Conviction requires concrete results rather than blind faith. Follow for updates.",
+   "ticker": "BTC-USD",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "The long-term $500,000 projection for Bitcoin faces harsh reality checks against income-generating assets like the S&P 500.",
+   "hashtags": [
+    "#bitcoin",
+    "#sp500",
+    "#investing",
+    "#crypto",
+    "#finance",
+    "#wealth"
+   ]
+  }
+ ],
+ "carousels": {
+  "it": {
+   "topic": "Analisi Bitcoin tra 40.000 e 47.446 $",
+   "caption": "Bitcoin testa la resistenza a 47.446 dollari dopo il rimbalzo da 40.000 dollari. Tra ritardi tecnologici e zero dividendi, l'esposizione richiede cautela. Segui per l'aggiornamento di domani.",
+   "sentiment": "neutral",
+   "ticker": "BTC-USD",
+   "slides": [
+    {
+     "title": "Bitcoin a 47.446 $: Verità Scomode",
+     "body": "Ecco cosa rivelano il grafico giornaliero e i dati macroeconomici sul futuro della regina delle crypto.",
+     "say": "Bitcoin scambia a 47.446 dollari, ma sotto la superficie si nascondono criticità tecniche e strutturali che molti investitori scelgono di ignorare."
+    },
+    {
+     "title": "Supporto Chiave a 40.000 $",
+     "body": "La discesa dai massimi ha trovato un rimbalzo immediato. Se questo pavimento cede, si aprono spazi per ribassi ben più profondi.",
+     "say": "La recente discesa ha testato con precisione la soglia dei 40.000 dollari. Una tenuta permette di respirare, ma la rottura spalancherebbe le porte a una discesa ben peggiore."
+    },
+    {
+     "title": "Dipendenza Macro e Ritardo Tecnologico",
+     "body": "L'asset non si muove più isolato: tassi Fed e rendimenti obbligazionari pesano, mentre i capitali migrano verso l'intelligenza artificiale.",
+     "say": "Invece di agire come copertura indipendente, il mercato replica i titoli tecnologici tradizionali, soffrendo la concorrenza diretta dei settori più innovativi legati all'intelligenza artificiale."
+    },
+    {
+     "title": "Zero Dividendi e Autocustodia",
+     "body": "A differenza dell'S&P 500, non esistono flussi di cassa o garanzie esterne: ogni errore di gestione ricade interamente sull'investitore.",
+     "say": "Non ci sono utili aziendali o dividendi distribuiti. L'unica protezione è la custodia personale, dove un errore o una violazione comporta la perdita irrevocabile del capitale."
+    },
+    {
+     "title": "Obiettivo 500.000 $ tra Prudenza",
+     "body": "Il traguardo di lungo termine resta possibile, ma oggi servono conferme concrete prima di aumentare l'esposizione. Segui per l'aggiornamento di domani.",
+     "say": "Un target a 500.000 dollari richiede prove sul campo e non semplice fiducia. Fino a nuovi segnali la prudenza resta d'obbligo. Segui per domani."
+    }
+   ],
+   "hashtags": [
+    "#bitcoin",
+    "#btc",
+    "#criptovalute",
+    "#sp500",
+    "#investimenti",
+    "#finanza",
+    "#mercatifinanziari",
+    "#tradingitalia"
+   ]
+  },
+  "en": {
+   "topic": "Bitcoin Outlook from $40,000 to $47,446",
+   "caption": "Bitcoin tests resistance near $47,446 following a bounce off $40,000 support. Between tech lag and zero yields, caution is warranted. Follow for tomorrow's update.",
+   "sentiment": "neutral",
+   "ticker": "BTC-USD",
+   "slides": [
+    {
+     "title": "Bitcoin at $47,446: Uncomfortable Truths",
+     "body": "Here is what the daily chart and macroeconomic data reveal about the actual future of crypto.",
+     "say": "Bitcoin trades near $47,446, but beneath the surface lie technical and structural hurdles that many retail investors choose to ignore."
+    },
+    {
+     "title": "Crucial $40,000 Support Level",
+     "body": "The steep fall found an immediate bounce. If this floor breaks, room opens for substantially deeper market declines.",
+     "say": "The recent drop tested the key $40,000 zone. Holding this floor offers temporary breathing room, but losing it opens the door to severe downside acceleration."
+    },
+    {
+     "title": "Macro Dependence and Tech Lag",
+     "body": "The asset no longer moves alone: Fed rate decisions dictate momentum while capital shifts aggressively toward artificial intelligence.",
+     "say": "Far from being an independent hedge, crypto now trades alongside risk assets, losing investor attention to rapidly advancing technology sectors like artificial intelligence."
+    },
+    {
+     "title": "Zero Yield and Custody Risk",
+     "body": "Unlike the S&P 500, there are no cash flows or guarantees: any security breach falls entirely on the individual.",
+     "say": "There are no earnings or dividend payouts here. Personal security remains the sole defense, meaning a single wallet compromise results in complete and unrecoverable loss."
+    },
+    {
+     "title": "$500,000 Target Demands Proof",
+     "body": "Long-term upside remains on the table, but current conditions demand strict empirical evidence before adding risk. Follow for tomorrow's update.",
+     "say": "Reaching a $500,000 target requires measurable proof rather than optimism. Until fundamentals confirm strength, caution remains the priority. Follow for updates."
+    }
+   ],
+   "hashtags": [
+    "#bitcoin",
+    "#btc",
+    "#crypto",
+    "#sp500",
+    "#investing",
+    "#financialmarkets",
+    "#trading",
+    "#macroeconomics"
+   ]
+  }
+ }
+}

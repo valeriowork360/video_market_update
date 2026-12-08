@@ -1,0 +1,620 @@
+{
+ "it": [
+  {
+   "levels": [
+    26000.0,
+    22.0
+   ],
+   "history": null,
+   "title": "Nasdaq a 26.000: il supporto decisivo con VIX a 22",
+   "hook": "Nasdaq 26.000",
+   "beats": [
+    {
+     "say": "I future del Nasdaq scendono a testare il supporto chiave di 26.000 punti.",
+     "show": "Nasdaq 26.000",
+     "figure": "26.000"
+    },
+    {
+     "say": "La correzione in corso ha riportato l'indice sui minimi di fine novembre.",
+     "show": "TEST MINIMI",
+     "figure": ""
+    },
+    {
+     "say": "La media mobile a 200 periodi fa da resistenza e respinge i tentativi di rimbalzo.",
+     "show": "MEDIA 200",
+     "figure": ""
+    },
+    {
+     "say": "Nel frattempo il VIX si mantiene sopra quota 22 indicando forte avversione al rischio.",
+     "show": "VIX SOPRA 22",
+     "figure": "22"
+    },
+    {
+     "say": "Se il livello di 26.000 cede, la discesa proseguirà verso nuovi minimi.",
+     "show": "RISCHIO ROTTURA",
+     "figure": "26.000"
+    },
+    {
+     "say": "Tenere questo pavimento è indispensabile per tentare una stabilizzazione. Segui per l'aggiornamento.",
+     "show": "LIVELLO CHIAVE",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Perché il tuo PAC non fa il 7% ogni anno: l'errore sull'Interesse Composto",
+   "narration": "I future del Nasdaq scendono a testare il supporto chiave di 26.000 punti. La correzione in corso ha riportato l'indice sui minimi di fine novembre. La media mobile a 200 periodi fa da resistenza e respinge i tentativi di rimbalzo. Nel frattempo il VIX si mantiene sopra quota 22 indicando forte avversione al rischio. Se il livello di 26.000 cede, la discesa proseguirà verso nuovi minimi. Tenere questo pavimento è indispensabile per tentare una stabilizzazione. Segui per l'aggiornamento.",
+   "ticker": "NQ=F",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Nasdaq sotto pressione sul supporto di 26.000 punti con VIX sopra quota 22. Segui per l'aggiornamento.",
+   "hashtags": [
+    "#Nasdaq",
+    "#VIX",
+    "#Borsa",
+    "#Trading",
+    "#MercatiFinanziari"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "^GSPC",
+    "start": "2026-10",
+    "end": "2026-11"
+   },
+   "title": "S&P 500 crolla del 12%: l'illusione della curva a campana",
+   "hook": "S&P 500 SHOCK",
+   "beats": [
+    {
+     "say": "Sull'S&P 500 un crollo giornaliero del 5,9% è accaduto 50 volte dal 1950.",
+     "show": "S&P 500 SHOCK",
+     "figure": "-5,9%"
+    },
+    {
+     "say": "I modelli gaussiani considerano un ribasso simile possibile solo una volta ogni 13.900 anni.",
+     "show": "MODELLO SBAGLIATO",
+     "figure": "13.900"
+    },
+    {
+     "say": "I mercati finanziari hanno code grasse: gli eventi estremi capitano con frequenza spietata.",
+     "show": "CODE GRASSE",
+     "figure": ""
+    },
+    {
+     "say": "Tra ottobre e novembre 2026 l'indice è precipitato da 7.812 a 6.910 punti.",
+     "show": "DA 7.812 A 6.910",
+     "figure": "6.910"
+    },
+    {
+     "say": "Una perdita del 12% concentrata in appena un mese di contrattazioni.",
+     "show": "-12% IN 1 MESE",
+     "figure": "-12%"
+    },
+    {
+     "say": "I crolli violenti non sono anomalie statistiche ma la norma. Segui per l'aggiornamento.",
+     "show": "GESTIONE RISCHIO",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Perché il tuo PAC non fa il 7% ogni anno: l'errore sull'Interesse Composto",
+   "narration": "Sull'S&P 500 un crollo giornaliero del 5,9% è accaduto 50 volte dal 1950. I modelli gaussiani considerano un ribasso simile possibile solo una volta ogni 13.900 anni. I mercati finanziari hanno code grasse: gli eventi estremi capitano con frequenza spietata. Tra ottobre e novembre 2026 l'indice è precipitato da 7.812 a 6.910 punti. Una perdita del 12% concentrata in appena un mese di contrattazioni. I crolli violenti non sono anomalie statistiche ma la norma. Segui per l'aggiornamento.",
+   "ticker": "^GSPC",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "I modelli di rischio statistici sottostimano sistematicamente i grandi crolli dell'S&P 500. Segui per l'aggiornamento di domani.",
+   "hashtags": [
+    "#SP500",
+    "#Borsa",
+    "#Crollo",
+    "#Mercati",
+    "#Investimenti"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "^GSPC",
+    "start": "2021-12",
+    "end": "2022-10"
+   },
+   "title": "S&P 500 a -25%: la vera durata di un mercato orso",
+   "hook": "RECUPERO 54 MESI",
+   "beats": [
+    {
+     "say": "Il tempo medio di recupero nei mercati ribassisti americani è di 54 mesi.",
+     "show": "RECUPERO 54 MESI",
+     "figure": "54"
+    },
+    {
+     "say": "Su 30 cicli storici dal 1835 al 2022, la mediana si ferma a 29 mesi.",
+     "show": "MEDIANA 29 MESI",
+     "figure": "29"
+    },
+    {
+     "say": "Pochi crolli catastrofici allungano la media, mentre 21 mercati hanno recuperato più in fretta.",
+     "show": "21 SU 30",
+     "figure": ""
+    },
+    {
+     "say": "Da dicembre 2021 a ottobre 2022 l'indice è sceso da 4.766 a 3.583 punti.",
+     "show": "CROLLO DEL 25%",
+     "figure": "-25%"
+    },
+    {
+     "say": "Una caduta del 25% in 9 mesi ha richiesto anni prima di rivedere i massimi.",
+     "show": "9 MESI DI CALO",
+     "figure": "9"
+    },
+    {
+     "say": "Comprare sui massimi impone orizzonti di recupero pluriennali. Segui per l'aggiornamento.",
+     "show": "TEMPO DI ATTESA",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Perché il tuo PAC non fa il 7% ogni anno: l'errore sull'Interesse Composto",
+   "narration": "Il tempo medio di recupero nei mercati ribassisti americani è di 54 mesi. Su 30 cicli storici dal 1835 al 2022, la mediana si ferma a 29 mesi. Pochi crolli catastrofici allungano la media, mentre 21 mercati hanno recuperato più in fretta. Da dicembre 2021 a ottobre 2022 l'indice è sceso da 4.766 a 3.583 punti. Una caduta del 25% in 9 mesi ha richiesto anni prima di rivedere i massimi. Comprare sui massimi impone orizzonti di recupero pluriennali. Segui per l'aggiornamento.",
+   "ticker": "^GSPC",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "I mercati ribassisti dell'S&P 500 richiedono spesso anni per recuperare. Segui per l'aggiornamento di domani.",
+   "hashtags": [
+    "#SP500",
+    "#BearMarket",
+    "#BorsaUSA",
+    "#Investire",
+    "#Trading"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "S&P 500 a -3%: la probabilità schizza dal 0,3% al 5,2%",
+   "hook": "RISCHIO X16",
+   "beats": [
+    {
+     "say": "Un ribasso del 3% sull'S&P 500 moltiplica per sedici la probabilità di un altro crollo.",
+     "show": "RISCHIO X16",
+     "figure": "16"
+    },
+    {
+     "say": "Nelle fasi calme di mercato, una perdita giornaliera del 3% avviene solo nello 0,3% dei casi.",
+     "show": "CALMA ALLO 0,3%",
+     "figure": "0,3%"
+    },
+    {
+     "say": "Se si è verificato un calo nelle 20 sedute precedenti, la frequenza sale al 5,2%.",
+     "show": "SALITA AL 5,2%",
+     "figure": "5,2%"
+    },
+    {
+     "say": "I giorni peggiori non avvengono a caso: si concentrano tutti nello stesso periodo di panico.",
+     "show": "EFFETTO CLUSTER",
+     "figure": ""
+    },
+    {
+     "say": "Questa volatilità a grappolo distrugge la tenuta emotiva degli investitori. Segui per l'aggiornamento.",
+     "show": "NON CEDERE",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Perché il tuo PAC non fa il 7% ogni anno: l'errore sull'Interesse Composto",
+   "narration": "Un ribasso del 3% sull'S&P 500 moltiplica per sedici la probabilità di un altro crollo. Nelle fasi calme di mercato, una perdita giornaliera del 3% avviene solo nello 0,3% dei casi. Se si è verificato un calo nelle 20 sedute precedenti, la frequenza sale al 5,2%. I giorni peggiori non avvengono a caso: si concentrano tutti nello stesso periodo di panico. Questa volatilità a grappolo distrugge la tenuta emotiva degli investitori. Segui per l'aggiornamento.",
+   "ticker": "^GSPC",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "La volatilità sull'S&P 500 non è distribuita a caso: i grandi crolli si concentrano a catena. Segui per l'aggiornamento.",
+   "hashtags": [
+    "#SP500",
+    "#Volatilita",
+    "#Finanza",
+    "#Trading",
+    "#Investimenti"
+   ]
+  },
+  {
+   "levels": [
+    46900.0
+   ],
+   "history": null,
+   "title": "Bitcoin a 46.900 dollari: giù del 62% tra allarmismi",
+   "hook": "Bitcoin 46.900 $",
+   "beats": [
+    {
+     "say": "Bitcoin tratta a 46.900 dollari, segnando un ribasso di oltre il 60% dai massimi.",
+     "show": "Bitcoin 46.900 $",
+     "figure": "46.900 $"
+    },
+    {
+     "say": "La forte correzione ha riacceso narrazioni catastrofiche sulle reti sociali.",
+     "show": "CORREZIONE -62%",
+     "figure": "-62%"
+    },
+    {
+     "say": "Le voci su intelligenze artificiali capaci di violare la crittografia privata restano prive di fondamento.",
+     "show": "FALSI ALLARMI",
+     "figure": ""
+    },
+    {
+     "say": "Gli standard di sicurezza attuali rendono questi attacchi del tutto improbabili.",
+     "show": "RETI SICURE",
+     "figure": ""
+    },
+    {
+     "say": "Le vendite guidate dal panico ignorano i fondamentali tecnici. Segui per l'aggiornamento.",
+     "show": "MANTIENI LA ROTTA",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Perché il tuo PAC non fa il 7% ogni anno: l'errore sull'Interesse Composto",
+   "narration": "Bitcoin tratta a 46.900 dollari, segnando un ribasso di oltre il 60% dai massimi. La forte correzione ha riacceso narrazioni catastrofiche sulle reti sociali. Le voci su intelligenze artificiali capaci di violare la crittografia privata restano prive di fondamento. Gli standard di sicurezza attuali rendono questi attacchi del tutto improbabili. Le vendite guidate dal panico ignorano i fondamentali tecnici. Segui per l'aggiornamento.",
+   "ticker": "BTC-USD",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Bitcoin scende a 46.900 dollari mentre circolano falsi allarmi sulla sicurezza crittografica. Segui per l'aggiornamento di domani.",
+   "hashtags": [
+    "#Bitcoin",
+    "#BTC",
+    "#Criptovalute",
+    "#Blockchain",
+    "#Mercati"
+   ]
+  }
+ ],
+ "en": [
+  {
+   "levels": [
+    26000.0,
+    22.0
+   ],
+   "history": null,
+   "title": "Nasdaq at 26,000: Critical Support Tested with VIX at 22",
+   "hook": "Nasdaq 26,000",
+   "beats": [
+    {
+     "say": "Nasdaq futures are dropping to test crucial support around 26,000 points.",
+     "show": "Nasdaq 26,000",
+     "figure": "26,000"
+    },
+    {
+     "say": "The ongoing correction has pushed prices back toward the late November lows.",
+     "show": "TESTING LOWS",
+     "figure": ""
+    },
+    {
+     "say": "The 200-period moving average acts as stiff resistance against every rebound.",
+     "show": "200-DAY MA",
+     "figure": ""
+    },
+    {
+     "say": "Meanwhile, the VIX volatility gauge holds above 22, confirming elevated risk-off sentiment.",
+     "show": "VIX ABOVE 22",
+     "figure": "22"
+    },
+    {
+     "say": "If 26,000 fails to hold, further downside acceleration will follow quickly.",
+     "show": "BREAKDOWN RISK",
+     "figure": "26,000"
+    },
+    {
+     "say": "Holding this level remains the only path toward price stabilization. Follow for updates.",
+     "show": "KEY LEVEL",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Perché il tuo PAC non fa il 7% ogni anno: l'errore sull'Interesse Composto",
+   "narration": "Nasdaq futures are dropping to test crucial support around 26,000 points. The ongoing correction has pushed prices back toward the late November lows. The 200-period moving average acts as stiff resistance against every rebound. Meanwhile, the VIX volatility gauge holds above 22, confirming elevated risk-off sentiment. If 26,000 fails to hold, further downside acceleration will follow quickly. Holding this level remains the only path toward price stabilization. Follow for updates.",
+   "ticker": "NQ=F",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Nasdaq futures retest the 26,000 support level as VIX holds above 22. Follow for tomorrow's update.",
+   "hashtags": [
+    "#Nasdaq",
+    "#VIX",
+    "#StockMarket",
+    "#Trading",
+    "#SP500"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "^GSPC",
+    "start": "2026-10",
+    "end": "2026-11"
+   },
+   "title": "S&P 500 Drops 12%: Why Market Crash Models Fail",
+   "hook": "S&P 500 SHOCK",
+   "beats": [
+    {
+     "say": "A 5.9% daily drop in the S&P 500 happened 50 times since 1950.",
+     "show": "S&P 500 SHOCK",
+     "figure": "-5.9%"
+    },
+    {
+     "say": "Normal statistical models claim this should happen only once every 13,900 years.",
+     "show": "MODELS FAILED",
+     "figure": "13,900"
+    },
+    {
+     "say": "Financial markets have fat tails, meaning catastrophic sell-offs occur far more often.",
+     "show": "FAT TAILS",
+     "figure": ""
+    },
+    {
+     "say": "Between October and November 2026, the index fell from 7,812 to 6,910.",
+     "show": "7,812 TO 6,910",
+     "figure": "6,910"
+    },
+    {
+     "say": "That is a sudden 12% crash in just one single month.",
+     "show": "-12% IN 1 MONTH",
+     "figure": "-12%"
+    },
+    {
+     "say": "Extreme downside is a recurring market reality, not an anomaly. Follow for updates.",
+     "show": "REAL RISK",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Perché il tuo PAC non fa il 7% ogni anno: l'errore sull'Interesse Composto",
+   "narration": "A 5.9% daily drop in the S&P 500 happened 50 times since 1950. Normal statistical models claim this should happen only once every 13,900 years. Financial markets have fat tails, meaning catastrophic sell-offs occur far more often. Between October and November 2026, the index fell from 7,812 to 6,910. That is a sudden 12% crash in just one single month. Extreme downside is a recurring market reality, not an anomaly. Follow for updates.",
+   "ticker": "^GSPC",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Normal distributions drastically underestimate market crash frequencies on the S&P 500. Follow for tomorrow's update.",
+   "hashtags": [
+    "#SP500",
+    "#StockMarket",
+    "#MarketCrash",
+    "#Investing",
+    "#Volatility"
+   ]
+  },
+  {
+   "levels": [],
+   "history": {
+    "symbol": "^GSPC",
+    "start": "2021-12",
+    "end": "2022-10"
+   },
+   "title": "S&P 500 Drops 25%: How Long Bear Markets Really Last",
+   "hook": "54 MONTH WAIT",
+   "beats": [
+    {
+     "say": "The average recovery time for US bear markets stands at 54 months.",
+     "show": "54 MONTH WAIT",
+     "figure": "54"
+    },
+    {
+     "say": "Across 30 historical cycles since 1835, the median recovery is just 29 months.",
+     "show": "MEDIAN 29 MONTHS",
+     "figure": "29"
+    },
+    {
+     "say": "Severe historical outliers distort the average, whereas 21 cycles recovered much faster.",
+     "show": "OUTLIERS SKEW",
+     "figure": ""
+    },
+    {
+     "say": "From December 2021 to October 2022, the index dropped from 4,766 to 3,583.",
+     "show": "4,766 TO 3,583",
+     "figure": "3,583"
+    },
+    {
+     "say": "That 25% decline in 9 months locked capital into multi-year recovery phases.",
+     "show": "-25% IN 9 MONTHS",
+     "figure": "-25%"
+    },
+    {
+     "say": "Buying peaks requires patience through multi-year drawdowns. Follow for updates.",
+     "show": "PATIENCE WINS",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Perché il tuo PAC non fa il 7% ogni anno: l'errore sull'Interesse Composto",
+   "narration": "The average recovery time for US bear markets stands at 54 months. Across 30 historical cycles since 1835, the median recovery is just 29 months. Severe historical outliers distort the average, whereas 21 cycles recovered much faster. From December 2021 to October 2022, the index dropped from 4,766 to 3,583. That 25% decline in 9 months locked capital into multi-year recovery phases. Buying peaks requires patience through multi-year drawdowns. Follow for updates.",
+   "ticker": "^GSPC",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Historical data reveals how long S&P 500 bear markets actually take to recover. Follow for tomorrow's update.",
+   "hashtags": [
+    "#SP500",
+    "#BearMarket",
+    "#Stocks",
+    "#Investing",
+    "#GoldmanSachs"
+   ]
+  },
+  {
+   "levels": [],
+   "history": null,
+   "title": "S&P 500 Drops 3%: Crash Probability Jumps to 5.2%",
+   "hook": "16X CRASH RISK",
+   "beats": [
+    {
+     "say": "A 3% drop in the S&P 500 increases the chance of another drop sixteen-fold.",
+     "show": "16X CRASH RISK",
+     "figure": "16"
+    },
+    {
+     "say": "During calm markets, a 3% loss happens on merely 0.3% of trading days.",
+     "show": "0.3% NORMAL DAYS",
+     "figure": "0.3%"
+    },
+    {
+     "say": "If a drawdown occurred in the last 20 sessions, that likelihood surges to 5.2%.",
+     "show": "SURGE TO 5.2%",
+     "figure": "5.2%"
+    },
+    {
+     "say": "Severe down days never occur randomly: they arrive clustered together during panic phases.",
+     "show": "VOLATILITY CLUSTER",
+     "figure": ""
+    },
+    {
+     "say": "Surviving these volatility clusters requires strict discipline. Follow for updates.",
+     "show": "STAY DISCIPLINED",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Perché il tuo PAC non fa il 7% ogni anno: l'errore sull'Interesse Composto",
+   "narration": "A 3% drop in the S&P 500 increases the chance of another drop sixteen-fold. During calm markets, a 3% loss happens on merely 0.3% of trading days. If a drawdown occurred in the last 20 sessions, that likelihood surges to 5.2%. Severe down days never occur randomly: they arrive clustered together during panic phases. Surviving these volatility clusters requires strict discipline. Follow for updates.",
+   "ticker": "^GSPC",
+   "sentiment": "bearish",
+   "sources": [],
+   "caption": "Bad days on the S&P 500 cluster together during market stress. Follow for tomorrow's update.",
+   "hashtags": [
+    "#SP500",
+    "#StockMarket",
+    "#Volatility",
+    "#Trading",
+    "#Investing"
+   ]
+  },
+  {
+   "levels": [
+    46900.0
+   ],
+   "history": null,
+   "title": "Bitcoin at $46,900: Down 62% as FUD Circulates",
+   "hook": "Bitcoin $46,900",
+   "beats": [
+    {
+     "say": "Bitcoin trades around $46,900, down over 60% from its record peak.",
+     "show": "Bitcoin $46,900",
+     "figure": "$46,900"
+    },
+    {
+     "say": "This steep pullback triggered widespread panic and rumors across financial media.",
+     "show": "-62% CORRECTION",
+     "figure": "-62%"
+    },
+    {
+     "say": "Claims that artificial intelligence will break Bitcoin cryptography are entirely unfounded.",
+     "show": "UNFOUNDED FEAR",
+     "figure": ""
+    },
+    {
+     "say": "Modern cryptographic protections make private key decryption practically impossible today.",
+     "show": "KEYS ARE SAFE",
+     "figure": ""
+    },
+    {
+     "say": "Emotional selling during deep corrections usually ignores technical realities. Follow for updates.",
+     "show": "IGNORE NOISE",
+     "figure": ""
+    }
+   ],
+   "origin": "Marco Casario EXTRA",
+   "source_video": "Perché il tuo PAC non fa il 7% ogni anno: l'errore sull'Interesse Composto",
+   "narration": "Bitcoin trades around $46,900, down over 60% from its record peak. This steep pullback triggered widespread panic and rumors across financial media. Claims that artificial intelligence will break Bitcoin cryptography are entirely unfounded. Modern cryptographic protections make private key decryption practically impossible today. Emotional selling during deep corrections usually ignores technical realities. Follow for updates.",
+   "ticker": "BTC-USD",
+   "sentiment": "neutral",
+   "sources": [],
+   "caption": "Bitcoin sits at $46,900 down 62% as baseless cryptography rumors spread. Follow for tomorrow's update.",
+   "hashtags": [
+    "#Bitcoin",
+    "#BTC",
+    "#Crypto",
+    "#Blockchain",
+    "#Cryptocurrency"
+   ]
+  }
+ ],
+ "carousels": {
+  "it": {
+   "topic": "La verita sui crolli di borsa",
+   "caption": "Perché le proiezioni standard falliscono quando arrivano i veri ribassi di mercato. Ecco i numeri storici da conoscere. Segui per l'aggiornamento di domani.",
+   "sentiment": "bearish",
+   "ticker": "^GSPC",
+   "slides": [
+    {
+     "title": "S&P 500: L'illusione dei guadagni facili",
+     "body": "I calcoli teorici promettono rendimenti lineari, ma i crolli reali distruggono il capitale molto più spesso del previsto.",
+     "say": "Molti piani di accumulo promettono crescite costanti, ma dimenticano l'impatto devastante che le grandi crisi hanno sul capitale reale."
+    },
+    {
+     "title": "Code grasse sui mercati",
+     "body": "Un crollo giornaliero del 5,9% sull'S&P 500 è avvenuto 50 volte dal 1950. La statistica teorica lo prevedeva una volta ogni 13.900 anni.",
+     "say": "I modelli matematici tradizionali sottostimano i crolli: perdite estreme capitano decine di volte più spesso di quanto previsto dalla curva gaussiana."
+    },
+    {
+     "title": "La trappola dei cluster",
+     "body": "Dopo una discesa recente, la probabilità di un calo del 3% balza dallo 0,3% al 5,2%. I crolli non capitano mai da soli.",
+     "say": "Quando la volatilità esplode, le giornate peggiori si concentrano in grappoli serrati, moltiplicando la pressione emotiva su chi investe."
+    },
+    {
+     "title": "I tempi del recupero",
+     "body": "Un mercato ribassista americano richiede in media 54 mesi per risalire. Tra il 2021 e il 2022 l'indice ha perso il 25% in 9 mesi.",
+     "say": "Uscire da un mercato orso richiede anni di pazienza: la media storica per tornare ai massimi supera i quattro anni."
+    },
+    {
+     "title": "La regola della tempesta",
+     "body": "Raddoppiare la perdita massima tollerabile fissa il limite di azioni in portafoglio. Mai vendere dopo un -3% giornaliero.",
+     "say": "Fissare regole chiare prima della crisi protegge il portafoglio: definisci in anticipo quanto capitale azionario puoi tollerare. Segui per l'aggiornamento."
+    }
+   ],
+   "hashtags": [
+    "#SP500",
+    "#MercatiFinanziari",
+    "#Borsa",
+    "#Investimenti",
+    "#Trading",
+    "#Economia",
+    "#PAC",
+    "#GestioneRischio"
+   ]
+  },
+  "en": {
+   "topic": "The reality of market crashes",
+   "caption": "Standard financial projections fail to prepare investors for real market drawdowns. Here is what history teaches. Follow for tomorrow's update.",
+   "sentiment": "bearish",
+   "ticker": "^GSPC",
+   "slides": [
+    {
+     "title": "S&P 500: The Linear Return Trap",
+     "body": "Retirement calculators promise smooth compounding, but real market drawdowns destroy capital far more frequently than models admit.",
+     "say": "Standard investment models promise steady compounding, but they ignore the devastating impact of major crashes on your actual wealth."
+    },
+    {
+     "title": "Fat Tails Everywhere",
+     "body": "A 5.9% daily drop in the S&P 500 occurred 50 times since 1950. Normal distribution models predicted it once every 13,900 years.",
+     "say": "Standard bell curves fail to predict reality: severe market plunges happen dozens of times more frequently than textbook statistics assume."
+    },
+    {
+     "title": "Clustered Market Pain",
+     "body": "After a recent down day, the probability of a 3% crash surges from 0.3% to 5.2%. Large losses arrive grouped together.",
+     "say": "Violent sell-offs do not happen randomly; they cluster together during panic cycles, severely testing your discipline."
+    },
+    {
+     "title": "Years to Recover",
+     "body": "The average US bear market takes 54 months to regain prior highs. From 2021 to 2022 the market lost 25% across 9 months.",
+     "say": "Recovering from market peaks requires long holding periods: historical bear markets often demand over four years to break even."
+    },
+    {
+     "title": "The Storm Rule",
+     "body": "Double your maximum tolerable loss to set your equity limit. Define strict execution protocols before volatility arrives.",
+     "say": "Protect your investments by deciding your equity exposure in calm times rather than panicking in the middle of a storm. Follow for updates."
+    }
+   ],
+   "hashtags": [
+    "#SP500",
+    "#StockMarket",
+    "#Investing",
+    "#BearMarket",
+    "#Trading",
+    "#Finance",
+    "#RiskManagement",
+    "#Portfolio"
+   ]
+  }
+ }
+}
