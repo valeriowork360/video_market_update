@@ -934,5 +934,23 @@
   "first_seen": "2026-12-08T08:37:19.414253+00:00",
   "tries": 1,
   "done_at": "2026-12-08T08:38:26.865811+00:00"
+ },
+ "443JtQKkICM": {
+  "status": "done",
+  "attempts": 0,
+  "channel": "Financial Education",
+  "title": "The FASTEST WAY to Become a GREAT INVESTOR!",
+  "first_seen": "2026-12-08T20:53:27.672019+00:00",
+  "tries": 1,
+  "done_at": "2026-12-08T20:54:27.409558+00:00"
+ },
+ "rgWfapLhV7Y": {
+  "status": "done",
+  "attempts": 0,
+  "channel": "MindTheChart",
+  "title": "RISPONDO AI VOSTRI COMMENTI DEL VIDEO SU BITCOIN",
+  "first_seen": "2026-12-08T20:54:27.410717+00:00",
+  "tries": 1,
+  "done_at": "2026-12-08T20:55:38.244191+00:00"
  }
 }
