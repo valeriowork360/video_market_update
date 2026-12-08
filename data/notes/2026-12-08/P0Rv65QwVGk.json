@@ -1,0 +1,529 @@
+{
+ "market_relevance": 10,
+ "scope": "global",
+ "kind": "market update",
+ "summary": "Jeremy review current market conditions, highlighting heavy selling across AI and tech stocks while comparing the correction to 2018. He examines how retail investors destroy portfolios through poor timing and excessive margin debt despite flat indices. Long-term compounding and disciplined patience are presented as the true keys to weathering extreme sentiment volatility. Finally, he ranks his top stock picks and AI opportunities for 2027, highlighting both low-risk compounds and high-reward speculations.",
+ "digest_it": "L'autore analizza la forte svendita dei titoli tecnologici e legati all'intelligenza artificiale, confrontando la situazione con il 2018 ed evidenziando i pericoli derivanti dall'uso eccessivo della leva finanziaria. Spiega come la pazienza a lungo termine e la diversificazione siano essenziali per proteggere il capitale durante le fasi di panico dei mercati. Infine, presenta una classifica dettagliata dei suoi titoli preferiti e delle opportunità nel settore IA per il 2027.",
+ "author_tone": "cautious",
+ "tone_evidence": "He warns against excessive margin debt and late entry into crowded trades while advising patience until total sentiment capitulation.",
+ "key_points": [
+  {
+   "point": "Leveraged tech and AI ETFs show severe losses, with SNXX down 22% and SOXL down significantly from highs.",
+   "timestamp": "00:38"
+  },
+  {
+   "point": "The author compares current market corrections to 2018, noting similar drawdowns across major tech stocks.",
+   "timestamp": "09:52"
+  },
+  {
+   "point": "S&P 500 and Nasdaq are up roughly 4% for the year, yet many investors destroyed their portfolios through poor timing.",
+   "timestamp": "12:35"
+  },
+  {
+   "point": "Margin debt increased roughly 50% in one year, jumping from around $1 trillion in June 2025 to over $1.5 trillion in June 2026.",
+   "timestamp": "13:58"
+  },
+  {
+   "point": "Sofi shares traded under $7 in 2024 and over $30 in 2025 with the same business model.",
+   "timestamp": "24:07"
+  },
+  {
+   "point": "Since 2000, JPMorgan rose 485%, Walmart 588%, Microsoft 837%, and Amazon 7,800%.",
+   "timestamp": "26:17"
+  },
+  {
+   "point": "AI trade plays for 2027 include Micron and Caterpillar under $500, and AMD.",
+   "timestamp": "34:20"
+  },
+  {
+   "point": "Netflix is ranked number one as a low risk and high reward stock for the next 3 to 4 years.",
+   "timestamp": "38:13"
+  }
+ ],
+ "moments": [
+  {
+   "timestamp": "00:38",
+   "topic": "AI and Tech ETF Selloff",
+   "claim": "Leveraged AI and semiconductor exchange traded funds are experiencing severe double-digit losses.",
+   "details": "Sandisk 2x leverage drops 22 percent, Micron 2x drops 15.5 percent, and the 3x semiconductor ETF is down heavily from previous highs.",
+   "surprise": "SOXL is down roughly 90 percent from its historical highs.",
+   "kind": "setup",
+   "ticker": "SOXL",
+   "scenario": "Continued selling pressure in leveraged tech instruments before finding a sustainable floor.",
+   "conclusion": "The entire AI trade has experienced severe damage during this correction cycle.",
+   "reasoning": "Panic selling -> broad liquidation of tech shares -> steeper losses in leveraged products -> validation requires stabilization in broader indexes.",
+   "correlation": "Leveraged semiconductor ETFs move inversely and with magnified amplitude relative to underlying chip manufacturers.",
+   "question": "Are current valuations in AI stocks discounting all future growth?",
+   "levels": [
+    {
+     "value": 33.25,
+     "label": "low"
+    }
+   ]
+  },
+  {
+   "timestamp": "08:04",
+   "topic": "Semiconductor Performance Comparison",
+   "claim": "Semiconductor and AI stocks have suffered deep drawdowns since their September peaks.",
+   "details": "Advanced Micro Devices declines 19 percent, Nvidia drops 33 percent, and Oracle falls 38 percent from late summer highs.",
+   "surprise": "Iren is down 72 percent since the September peak sentiment period.",
+   "kind": "reasoning",
+   "ticker": "NVDA",
+   "scenario": "Extended consolidation before a renewed upward trend resumes in semiconductor equities.",
+   "conclusion": "The correction in AI-adjacent equities represents a massive sentiment reset rather than structural failure.",
+   "reasoning": "Peak valuation -> sentiment shift -> sector-wide liquidation -> stabilization after capitulation.",
+   "correlation": "Semiconductor demand links directly to datacenter buildout pacing and broader technology sector sentiment.",
+   "question": "Will semiconductor demand recover faster than general software sectors?"
+  },
+  {
+   "timestamp": "09:52",
+   "topic": "Historical Parallel with 2018",
+   "claim": "The current market environment closely mirrors the late 2018 correction phase.",
+   "details": "Between September and December 2018, Meta dropped 16 percent, Amazon fell 19 percent, and Nvidia declined 47 percent before experiencing further holiday losses.",
+   "surprise": "Nvidia dropped 47 percent during the final quarter of 2018 alone.",
+   "kind": "history",
+   "ticker": "META",
+   "scenario": "A parallel trajectory to 2018 suggests potential further downside pressure through the holiday period.",
+   "conclusion": "History shows that corrections can extend further than expected before establishing a durable bottom.",
+   "reasoning": "Historical similarity -> recurring investor panic -> extended holiday selloff -> eventual multi-year recovery.",
+   "correlation": "Monetary tightening cycles historically trigger similar valuation compressions across high-growth tech stocks.",
+   "question": "Could current macroeconomic conditions trigger a repeat of the late 2018 cascade?",
+   "history": {
+    "symbol": "META",
+    "start": "2018-09",
+    "end": "2018-12",
+    "story": "Meta dropped 16 percent, Amazon fell 19 percent, and Nvidia lost 47 percent through the first week of December, followed by an additional wave of selling near Christmas.",
+    "parallel": "Current technical damage and sentiment deterioration match the exact progression seen in late 2018."
+   }
+  },
+  {
+   "timestamp": "12:00",
+   "topic": "Stock market performance versus portfolio destruction",
+   "claim": "Indices are positive for the year while many retail portfolios are destroyed by poor execution.",
+   "details": "The author highlights that while the S&P 500 and Nasdaq are up about 4%, many investors managed to destroy their entire portfolios. He argues that while a 30% to 50% market decline can explain portfolio losses, being down when the broader market is positive shows reckless behavior and a lack of understanding.",
+   "surprise": "Investors destroying portfolios while the broader market is positive.",
+   "kind": "reasoning",
+   "ticker": "^GSPC",
+   "conclusion": "Portfolio destruction in an up market indicates reckless behavior and poor risk management.",
+   "reasoning": "Market up -> portfolio destroyed -> extreme recklessness or lack of knowledge.",
+   "question": "How can portfolios be destroyed when indices are positive?"
+  },
+  {
+   "timestamp": "13:54",
+   "topic": "Explosion in margin debt",
+   "claim": "Margin debt increased by roughly 50% in one year, reaching over $1.5 trillion.",
+   "details": "Using a data table, the author demonstrates that margin debt jumped from roughly $1 trillion in June 2025 to over $1.5 trillion in June 2026, representing a $500 billion increase in twelve months. On a two-year basis, margin debt nearly doubled from $800 billion in June 2024. He warns that using leverage during market tops always ends badly.",
+   "surprise": "Margin debt increasing by $500 billion in a single year to $1.5 trillion.",
+   "kind": "reasoning",
+   "conclusion": "Using margin leverage near market peaks inevitably leads to severe financial damage.",
+   "reasoning": "Rising margin debt -> increased leverage -> severe vulnerability during pullbacks.",
+   "correlation": "Margin debt expansion correlates with retail FOMO chasing overheated momentum stocks.",
+   "question": "Why do investors continue to use high leverage near market peaks?"
+  },
+  {
+   "timestamp": "15:43",
+   "topic": "Overcrowding in AI and semiconductor trades",
+   "claim": "Investors piled into AI stocks after they had already surged 500% to 2000%.",
+   "details": "The author explains that retail investors and hedge funds heavily concentrated capital into AI and semiconductor stocks like AMD, Nvidia, Oracle, Micron, and Super Micro Computer after those assets had already experienced massive multi-hundred percent gains, leading to sharp losses when sentiment shifted.",
+   "surprise": "Institutional money chasing stocks up to 2000% after the major move has passed.",
+   "kind": "reasoning",
+   "ticker": "NVDA",
+   "conclusion": "Chasing parabolic momentum assets late in their cycle results in severe underperformance.",
+   "reasoning": "Massive prior gains -> late institutional and retail entry -> sharp corrections.",
+   "correlation": "Chasing past performance correlates with buying tops and suffering subsequent drawdowns.",
+   "question": "Why do investors buy momentum assets after outsized moves?"
+  },
+  {
+   "timestamp": "16:21",
+   "topic": "The protective power of diversified portfolios",
+   "claim": "Growth, value, and dividend portfolios protect capital during market drawdowns.",
+   "details": "The author recommends maintaining a diversified portfolio blending growth, value, and dividends to buffer against 15% to 50% drawdowns in the Nasdaq. This diversification helps investors weather market corrections without panic selling.",
+   "surprise": "Diversification acting as the primary defense against severe sector drawdowns.",
+   "kind": "reasoning",
+   "conclusion": "Diversified growth and dividend holdings are essential for surviving market volatility.",
+   "reasoning": "Sector concentration risk -> portfolio drawdowns -> diversification provides stability.",
+   "correlation": "Portfolio diversification correlates with reduced emotional panic during sector corrections.",
+   "question": "How can investors protect themselves from sector-specific crashes?"
+  },
+  {
+   "timestamp": "17:48",
+   "topic": "Six-month performance divergence across asset classes",
+   "claim": "Defensive growth and dividend stocks outperformed overcrowded tech trades over six months.",
+   "details": "Reviewing a 6-month chart comparison, the author shows that Celsius is up 27.5%, Estee Lauder up 34%, Kering up 54%, and ELF Beauty up 124%. Conversely, popular semiconductor and AI trades experienced double-digit pullbacks, with AMD down 12%, Micron down 30%, Nvidia down 37%, and Nebius down nearly 60%.",
+   "surprise": "Lagging consumer stocks significantly outperforming previous market darlings over six months.",
+   "kind": "reasoning",
+   "ticker": "CELH",
+   "conclusion": "Diversified non-tech equities have offered superior relative performance in recent months.",
+   "reasoning": "Rotation out of crowded tech -> capital flows into undervalued growth and value stocks.",
+   "correlation": "Sector rotation correlates with alternating periods of leadership between tech and consumer names.",
+   "question": "Which sectors provide better risk-adjusted returns during tech consolidation?"
+  },
+  {
+   "timestamp": "19:35",
+   "topic": "Timing entry points on individual equities like ELF Beauty",
+   "claim": "Buying quality stocks early at attractive prices yields compounding returns.",
+   "details": "The author shares portfolio execution details for ELF Beauty, showing share purchases made at $49.09 in June 2025 and $74.58 in July 2026, with current values sitting near $119 per share. He stresses that timing and early accumulation dictate ultimate profitability.",
+   "surprise": "Substantial unrealized gains achieved by accumulating shares well before broad market attention.",
+   "kind": "reasoning",
+   "ticker": "ELF",
+   "conclusion": "Timing and low entry cost are critical for successful individual stock investing.",
+   "reasoning": "Early accumulation at support -> price appreciation -> profitable position during broader hype.",
+   "correlation": "Early entry price correlates with higher safety margin and overall profitability.",
+   "question": "How does entry timing impact long-term stock market success?"
+  },
+  {
+   "timestamp": "21:04",
+   "topic": "Case study on AMD entry pricing",
+   "claim": "Buying AMD under $100 produced millions in gains compared to chasing at higher prices.",
+   "details": "Reviewing AMD purchase history from previous years under $100 per share, the author notes that patient accumulation yielded significant gains while late buyers paying over $600 experienced painful drawdowns. He argues that fundamental research prevents buying near cycle tops.",
+   "surprise": "Massive return disparity between early buyers under $100 and late buyers above $600.",
+   "kind": "history",
+   "conclusion": "Early accumulation based on fundamental research is the primary driver of exceptional investment returns.",
+   "history": {
+    "symbol": "AMD",
+    "start": "2024-06",
+    "end": "2026-03",
+    "story": "Accumulated under $100 in 2025 while others sold, subsequently appreciating as chip demand and market share expanded.",
+    "parallel": "Early fundamental research provides an advantage similar to past cyclical semiconductor booms."
+   }
+  },
+  {
+   "timestamp": "24:07",
+   "topic": "Sofi stock valuation contrast",
+   "claim": "The same business traded under $7 and above $30 in consecutive years.",
+   "details": "In 2024 people sold Sofi under $7, while in 2025 buyers paid over $30 for the exact same company and CEO. A share bought at $6.93 in March 2024 is now valued at $12.69, showing short-term irrationality.",
+   "surprise": "The price multiplied by more than four in one year with no change in business model.",
+   "kind": "reasoning",
+   "ticker": "SOFI",
+   "conclusion": "Short-term stock prices are irrational noise.",
+   "reasoning": "same business model -> market pricing shifts wildly -> short-term valuation is irrational",
+   "correlation": "company fundamentals to market sentiment fluctuations",
+   "question": "Why do market participants value the exact same company so differently across years?"
+  },
+  {
+   "timestamp": "26:00",
+   "topic": "Long-term returns since 2000",
+   "claim": "Great companies deliver massive multi-thousand percent returns over long horizons despite short-term crashes.",
+   "details": "Looking at returns since 2000, JPMorgan gained 485%, Walmart 588%, Goldman Sachs 774%, Microsoft 837%, Waste Management 1,300%, Costco 2,100%, Toll Brothers 3,300%, Amazon 7,800%, Apple 37,000%, and Monster Energy 192,000%.",
+   "surprise": "Monster Energy returned 192,000% since 2000.",
+   "kind": "history",
+   "ticker": "^GSPC",
+   "conclusion": "Holding great companies through short-term mess is how fortunes are made.",
+   "reasoning": "great companies survive recessions -> long-term compounding overcomes short-term chaos -> massive gains",
+   "correlation": "time horizon to total portfolio performance",
+   "question": "Can you hold through severe downturns to capture long-term compounding?",
+   "history": {
+    "symbol": "^GSPC",
+    "start": "2000-01",
+    "end": "2024-00",
+    "story": "Major companies survived multiple recessions, inflations, and doubts to yield thousands of percent in gains.",
+    "parallel": "Today's stocks will face similar short-term turmoil before rewarding patient investors."
+   }
+  },
+  {
+   "timestamp": "30:27",
+   "topic": "AI trade sentiment and bottoming",
+   "claim": "The AI trade can become the dominant play again by 2027 only after much worse sentiment and damage.",
+   "details": "Retail investors bought the dip on Nvidia after the Jensen pullback, but true bottoms require total despair where no one is proud to buy and holders are ashamed to admit ownership, just like Palantir at $7 and Meta under $100.",
+   "surprise": "Investors feel ashamed to buy at true market bottoms.",
+   "kind": "opinion",
+   "ticker": "NVDA",
+   "conclusion": "We need deeper sentiment damage before a genuine bottom in AI stocks.",
+   "reasoning": "extreme downward pressure -> total loss of confidence -> absolute bottom -> new bull cycle",
+   "correlation": "investor shame to market bottom formation",
+   "question": "Are you willing to buy when everyone else calls the stock garbage?"
+  },
+  {
+   "timestamp": "34:00",
+   "topic": "Favorite AI trade stocks for 2027",
+   "claim": "Micron, Caterpillar, and AMD are top AI trade picks if bought at lower price targets.",
+   "details": "For 2027 plays, AMD is a known favorite. Micron is targeted below $500 and Caterpillar under $500. For high-risk, high-reward plays, Oracle, CoreWeave, and Nvidia are highlighted, though Oracle and CoreWeave carry bankruptcy risks.",
+   "surprise": "Oracle and CoreWeave carry a non-zero bankruptcy risk.",
+   "kind": "stock pick",
+   "ticker": "AMD",
+   "scenario": "If Micron drops under 500 and Caterpillar under 500, they become strong accumulation buys.",
+   "conclusion": "Micron, Caterpillar, and AMD lead the preferred 2027 AI basket.",
+   "reasoning": "strong semiconductor and industrial demand -> attractive entry dips -> outsized returns by 2027",
+   "correlation": "valuation dips to future compounding potential",
+   "question": "Which cyclical tech stocks offer the best risk-reward ratio at major support?",
+   "levels": [
+    {
+     "value": 500.0,
+     "label": "target"
+    }
+   ]
+  },
+  {
+   "timestamp": "36:44",
+   "topic": "AMD vs Nvidia in AI",
+   "claim": "AMD is a safer AI bet than Nvidia because it avoids bankruptcy risks and complex partnerships.",
+   "details": "The speaker argues that AMD does not carry the baggage or bankruptcy fears associated with companies like CoreWeave or Oracle. Furthermore, other big tech companies are incentivized to invest in AMD, unlike Nvidia which operates more as an independent investor.",
+   "surprise": "AMD benefits from major tech companies becoming its investors rather than competitors.",
+   "kind": "reasoning",
+   "ticker": "AMD",
+   "conclusion": "AMD is the preferred play for investors seeking lower risk in the AI sector.",
+   "reasoning": "Comparison of business models -> AMD partners with tech giants while Nvidia invests in them -> AMD is less risky in the AI space.",
+   "correlation": "Tech company spending directly supports AMD stock performance.",
+   "question": "Will Nvidia maintain its dominance or will AMD capture more market share through partnerships?"
+  },
+  {
+   "timestamp": "38:13",
+   "topic": "Netflix Stock Review",
+   "claim": "Netflix is ranked first among favorite stock picks due to low risk and high reward potential.",
+   "details": "With a market cap of 242.19 billion dollars, Netflix may face more tax loss harvesting in the near term. However, over a three to four-year horizon, its low risk and high reward profile make it a top choice.",
+   "surprise": "Netflix is expected to drop further in the short term before recovering.",
+   "kind": "setup",
+   "ticker": "NFLX",
+   "scenario": "Short term drop followed by multi-year appreciation.",
+   "conclusion": "Netflix remains a top long-term pick despite potential short-term weakness.",
+   "reasoning": "Current market cap -> short-term tax loss harvesting -> multi-year reward potential.",
+   "correlation": "Market sentiment affects short-term price action.",
+   "question": "Have we seen the absolute lows for Netflix stock yet?",
+   "levels": [
+    {
+     "value": 242.19,
+     "label": "high"
+    }
+   ]
+  },
+  {
+   "timestamp": "39:00",
+   "topic": "RH Stock Potential",
+   "claim": "RH is ranked second because it offers an asymmetric risk-reward profile over thirty months.",
+   "details": "RH has a market cap of 1.71 billion dollars and trades around 90 dollars. Over thirty months, the stock could either go to zero if the housing market remains depressed or exceed 300 dollars if interest rates drop and housing recovers.",
+   "surprise": "The binary outcome of either complete failure or tripling in value.",
+   "kind": "setup",
+   "ticker": "RH",
+   "scenario": "Drop to zero or rise above 300 dollars depending on housing market recovery.",
+   "conclusion": "RH is an attractive high-risk, high-reward play.",
+   "reasoning": "Housing market downturn -> potential bankruptcy or recovery -> binary stock outcome.",
+   "correlation": "Housing market health directly dictates RH valuation.",
+   "question": "Will the housing market recover in time to save RH?",
+   "levels": [
+    {
+     "value": 90.39,
+     "label": "low"
+    },
+    {
+     "value": 300.0,
+     "label": "target"
+    }
+   ]
+  },
+  {
+   "timestamp": "40:24",
+   "topic": "American Express Analysis",
+   "claim": "American Express is ranked third as a reliable, sleep-well stock with steady spending trends.",
+   "details": "AXP has a market cap of 206.82 billion dollars and trades at 308.43 dollars. It may experience minor tax-loss harvesting but offers steady performance regardless of broader economic fluctuations.",
+   "surprise": "Its resilience across different economic cycles.",
+   "kind": "reasoning",
+   "ticker": "AXP",
+   "conclusion": "American Express is a secure, low-stress investment.",
+   "reasoning": "Stable business model -> consistent consumer spending -> steady long-term returns.",
+   "correlation": "Consumer spending habits correlate directly with AXP revenue.",
+   "question": "Can AXP maintain its premium valuation during a recession?",
+   "levels": [
+    {
+     "value": 308.43,
+     "label": "high"
+    }
+   ]
+  },
+  {
+   "timestamp": "40:45",
+   "topic": "Celsius Holdings Growth",
+   "claim": "Celsius Holdings is ranked fourth due to rapid market share gains in the energy drink sector.",
+   "details": "With a market cap of 8.94 billion dollars and shares around 35.69 dollars, Celsius holds about 20 percent of the US energy drink market share. International expansion provides a massive runway for future revenue and earnings growth.",
+   "surprise": "Celsius already captures twenty percent of the US energy drink category.",
+   "kind": "reasoning",
+   "ticker": "CELH",
+   "conclusion": "Celsius offers exceptional growth potential over the next five years.",
+   "reasoning": "Growing market share -> international expansion -> rising earnings per share.",
+   "correlation": "Brand popularity drives retail shelf space and market share.",
+   "question": "How quickly can Celsius replicate its US success internationally?",
+   "levels": [
+    {
+     "value": 35.69,
+     "label": "low"
+    }
+   ]
+  },
+  {
+   "timestamp": "41:24",
+   "topic": "SoFi Financial Growth",
+   "claim": "SoFi is ranked fifth as a future financial giant with strong balance sheet management.",
+   "details": "SoFi has a market cap of 16.46 billion dollars. Anthony Noto's disciplined approach prevents overleveraging, positioning the company to potentially grow its market cap tenfold over the long term.",
+   "surprise": "The potential to grow from 16 billion to 160 billion in market capitalization.",
+   "kind": "reasoning",
+   "ticker": "SOFI",
+   "conclusion": "SoFi is a top long-term growth pick in fintech.",
+   "reasoning": "Conservative balance sheet -> financial sector disruption -> massive market cap expansion.",
+   "correlation": "Interest rate environment impacts digital banking growth.",
+   "question": "Can SoFi execute its growth strategy without taking on excessive credit risk?",
+   "levels": [
+    {
+     "value": 16.46,
+     "label": "low"
+    }
+   ]
+  },
+  {
+   "timestamp": "41:52",
+   "topic": "Amazon and Meta Short-Term Caution",
+   "claim": "Amazon and Meta are ranked sixth and seventh as great long-term buys despite Q1-Q2 risks.",
+   "details": "Amazon has a market cap of 2.76 trillion dollars and Meta sits at 1.69 trillion. The speaker warns that hyper-scaler stocks might experience a rotation out of non-chip tech stocks into semiconductor stocks in early 2027.",
+   "surprise": "Potential capital rotation away from megacap tech into chips in early 2027.",
+   "kind": "reasoning",
+   "ticker": "AMZN",
+   "scenario": "Short-term drop in Q1 and Q2 followed by long-term recovery.",
+   "conclusion": "Both stocks are excellent long-term investments despite expected near-term volatility.",
+   "reasoning": "Cap-ex spending shifts -> short-term price pressure -> long-term recovery.",
+   "correlation": "Semiconductor demand influences broader tech sector rotation.",
+   "question": "Will capital rotation cause a significant correction in Amazon and Meta?",
+   "levels": [
+    {
+     "value": 255.26,
+     "label": "high"
+    }
+   ]
+  },
+  {
+   "timestamp": "43:46",
+   "topic": "Wynn Resorts Valuation",
+   "claim": "Wynn Resorts is ranked eighth because its asset valuation makes it exceptionally cheap.",
+   "details": "Wynn has an 8.54 billion dollar market cap while its properties in Las Vegas, Macau, Boston, and the Middle East are more valuable than ever. The valuation is near historical lows relative to asset value.",
+   "surprise": "Market cap sits below 9 billion while underlying resort assets are at peak value.",
+   "kind": "reasoning",
+   "ticker": "WYNN",
+   "conclusion": "Wynn Resorts represents a deeply undervalued bet on global luxury hospitality.",
+   "reasoning": "High asset value -> low market cap -> significant upside upon market recovery.",
+   "correlation": "Tourism and travel demand drive resort property valuations.",
+   "question": "Will the market eventually reprice Wynn Resorts based on asset value?",
+   "levels": [
+    {
+     "value": 8.54,
+     "label": "low"
+    }
+   ],
+   "history": {
+    "symbol": "WYNN",
+    "start": "2002-01",
+    "end": "2026-12",
+    "story": "Market cap fluctuated up to 25 billion dollars and currently rests around 8.5 billion dollars.",
+    "parallel": "Current valuation is the cheapest relative to property assets in the company's history."
+   }
+  },
+  {
+   "timestamp": "44:47",
+   "topic": "Salesforce Investment Case",
+   "claim": "Salesforce is ranked ninth as a steady SaaS compounder trading at a reasonable forward P/E.",
+   "details": "Salesforce has a market cap under 150 billion dollars and trades at a forward P/E between 11 and 13. Steady double-digit growth makes it a reliable long-term investment.",
+   "surprise": "Salesforce trades at a remarkably low forward P/E relative to its growth.",
+   "kind": "reasoning",
+   "ticker": "CRM",
+   "conclusion": "Salesforce is a solid, low-risk addition to a long-term portfolio.",
+   "reasoning": "Consistent earnings -> low forward multiple -> steady compounding returns.",
+   "correlation": "Enterprise software spending trends dictate Salesforce revenue.",
+   "question": "Can Salesforce accelerate its growth rate to justify a higher multiple?",
+   "levels": [
+    {
+     "value": 148.31,
+     "label": "low"
+    }
+   ]
+  },
+  {
+   "timestamp": "45:34",
+   "topic": "The Honest Company Review",
+   "claim": "The Honest Company is ranked tenth with a 514 million dollar market cap and strong fundamentals.",
+   "details": "Under Carla's leadership, the company boasts strong income statements and a clean balance sheet. The speaker expects the stock to push towards 5 to 7 dollars.",
+   "surprise": "The small market cap of just 514 million dollars for a strong consumer brand.",
+   "kind": "reasoning",
+   "ticker": "HNST",
+   "scenario": "Price appreciation from current levels towards 7 dollars.",
+   "conclusion": "Honest Company remains an attractive small-cap turnaround play.",
+   "reasoning": "Effective management -> improving margins -> stock price appreciation.",
+   "correlation": "Consumer product demand impacts quarterly revenue growth.",
+   "question": "Will Honest Company reach the 7 dollar price target?",
+   "levels": [
+    {
+     "value": 4.73,
+     "label": "low"
+    },
+    {
+     "value": 7.0,
+     "label": "target"
+    }
+   ]
+  },
+  {
+   "timestamp": "46:07",
+   "topic": "Nike Valuation Shift",
+   "claim": "Nike is ranked eleventh as a legacy brand facing continued valuation contraction.",
+   "details": "Nike has a 50.78 billion dollar market cap and trades around 34 dollars. Wall Street previously paid 150 dollars for the stock but is unwilling to pay 34 dollars today, reflecting shifting sentiment.",
+   "surprise": "Wall Street willingness to abandon a premier brand at much lower valuations.",
+   "kind": "reasoning",
+   "ticker": "NKE",
+   "scenario": "Potential further drop toward 31 dollars before stabilization.",
+   "conclusion": "Nike is undergoing a painful valuation reset.",
+   "reasoning": "Declining margins -> negative sentiment -> multiple contraction.",
+   "correlation": "Retail inventory levels and consumer demand affect footwear sales.",
+   "question": "Has Nike found a definitive bottom or will it drop further?",
+   "levels": [
+    {
+     "value": 34.19,
+     "label": "low"
+    },
+    {
+     "value": 50.78,
+     "label": "high"
+    }
+   ]
+  }
+ ],
+ "tickers": [
+  "SNXX",
+  "SOXL",
+  "MU",
+  "SNDK",
+  "BE",
+  "GEV",
+  "IREN",
+  "NBIS",
+  "NVDA",
+  "AMD"
+ ],
+ "predictions": [
+  "Expect continued volatility in leveraged AI and semiconductor ETFs near term.",
+  "Semiconductor and AI stocks will experience further volatility and potential tax-loss selling pressure over the near term.",
+  "AI trade will become the dominant play again by 2027 after severe sentiment damage",
+  "Micron and Caterpillar will reach attractive entry points below $500",
+  "Netflix will face tax loss harvesting in the short term before multi-year recovery.",
+  "RH will either drop to zero or rise above 300 dollars over thirty months.",
+  "Amazon and Meta may experience short-term Q1-Q2 headwinds from capital rotation.",
+  "Honest Company stock will push toward 5 to 7 dollars."
+ ],
+ "catalysts": [
+  "Holiday trading volume shifts and year-end portfolio rebalancing",
+  "Upcoming tax-loss selling period over the next two weeks",
+  "Q1 and Q2 tech sector capital rotation"
+ ],
+ "rumors": [],
+ "curiosities": [
+  "The author mentions ongoing mechanical issues with his Ferrari while discussing luxury asset performance.",
+  "Total US margin debt reaching $1.5 trillion in June 2026.",
+  "Monster Energy returned 192,000% since 2000 despite multiple major market crashes.",
+  "RH stock outcome is described as a binary event of either complete failure or tripling in value."
+ ],
+ "promo": true,
+ "language": "en",
+ "video_id": "P0Rv65QwVGk",
+ "title": "They are Panic Selling at any price!",
+ "author": "Jeremy Lefebvre Makes Money",
+ "url": "https://www.youtube.com/watch?v=P0Rv65QwVGk",
+ "published": "2026-12-08T00:37:59+00:00",
+ "duration_min": 47,
+ "partial": false,
+ "analysed_at": "2026-12-08T08:40:04.964391+00:00",
+ "model": "gemini-3.5-flash-lite"
+}

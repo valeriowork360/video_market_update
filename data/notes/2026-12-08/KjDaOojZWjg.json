@@ -1,0 +1,161 @@
+{
+ "market_relevance": 10,
+ "scope": "global",
+ "kind": "market update",
+ "summary": "Michael Pizzino reviews the current market conditions for Bitcoin, S&P 500, Nasdaq, Gold, Oil, and the US Dollar. He notes that Bitcoin has experienced extreme sell-off behavior and volume, resembling past market bottoms, though it lacks confirmation from price action and higher time frame trends. The S&P 500 and Nasdaq are showing selling pressure from their midpoints, while Gold holds above key support levels. He emphasizes that upcoming macroeconomic data, such as FOMC and CPI releases, will likely drive volatility.",
+ "digest_it": "Michael Pizzino analizza i mercati evidenziando che Bitcoin mostra segnali tipici di minimo con volumi elevati ma senza conferma della tendenza. S&P 500 e Nasdaq registrano pressioni ribassiste, mentre l'oro e il petrolio mostrano rispettivamente tenuta e debolezza.",
+ "author_tone": "cautious",
+ "tone_evidence": "He speaks in a measured and analytical tone, advising viewers to watch for confirmation rather than rushing into trades.",
+ "key_points": [
+  {
+   "point": "Bitcoin has seen extreme sell-off behavior and high volume, resembling past market bottoms, but lacks trend confirmation.",
+   "timestamp": "00:50"
+  },
+  {
+   "point": "S&P 500 price was rejected away from its midpoint at 7,400 points on low volume, indicating ongoing selling pressure.",
+   "timestamp": "03:45"
+  },
+  {
+   "point": "Gold is holding above $3,600 per ounce, with potential for further re-accumulation if price action stays above support.",
+   "timestamp": "05:40"
+  },
+  {
+   "point": "Crude oil is showing continued weakness, which helps relieve broader inflation headwinds for other markets.",
+   "timestamp": "06:36"
+  }
+ ],
+ "moments": [
+  {
+   "timestamp": "00:48",
+   "topic": "Bitcoin Market Bottom Analysis",
+   "claim": "Bitcoin exhibits capitulation and high volume typical of major bottoms, but lacks confirmed trend reversal.",
+   "details": "The speaker points out that while the volume and excessive behavior resemble previous bottoms like February 6, the overarching downtrend remains unbroken. Price needs to reclaim $55,000 and the trend line connecting February 6 to July 1 to provide stronger bullish confirmation.",
+   "surprise": "Despite massive liquidation volume, there is still no confirmation that the absolute bottom is in.",
+   "kind": "setup",
+   "ticker": "BTC-USD",
+   "scenario": "Drop to consolidation near 40,000, retest, and condition upon breaking above 55,000 for trend reversal.",
+   "conclusion": "Maintain downside targets around 38,000 until confirmed higher lows form above 55,000.",
+   "reasoning": "High volume capitulation -> lack of price trend confirmation -> expectation of consolidation before potential reversal.",
+   "question": "Will Bitcoin consolidate around the $40,000 to $45,000 range before establishing a durable bottom?",
+   "levels": [
+    {
+     "value": 55000.0,
+     "label": "resistance"
+    },
+    {
+     "value": 40000.0,
+     "label": "support"
+    },
+    {
+     "value": 38000.0,
+     "label": "low"
+    }
+   ]
+  },
+  {
+   "timestamp": "03:44",
+   "topic": "S&P 500 Selling Pressure",
+   "claim": "The S&P 500 experienced selling pressure after being rejected from its midpoint at 7,400 points on low volume.",
+   "details": "The speaker notes that low volume rallies are warning signs that bears are regaining control. Price is currently trapped in no-man's-land between higher and lower timeframe 50% levels.",
+   "surprise": "The rejection occurred on very low volume compared to previous market moves.",
+   "kind": "setup",
+   "ticker": "ES=F",
+   "scenario": "Chop within the current range until a break and hold above 7,400 or below 7,100 occurs.",
+   "conclusion": "Expect choppy price action within the range until a decisive breakout or breakdown is confirmed.",
+   "reasoning": "Low volume rally -> bear takeover -> price pushed lower into range bound chop.",
+   "question": "Will the S&P 500 break above 7,400 or break below 7,100 to set the next clear trend?",
+   "levels": [
+    {
+     "value": 7400.0,
+     "label": "resistance"
+    },
+    {
+     "value": 7100.0,
+     "label": "support"
+    }
+   ]
+  },
+  {
+   "timestamp": "05:40",
+   "topic": "Gold Strength and Support",
+   "claim": "Gold continues to show relative strength, holding above $3,600 per ounce.",
+   "details": "The speaker explains that as long as gold holds above $3,600, further re-accumulation and moves higher toward $3,900 to $4,000 are anticipated. Invalidation occurs if lower highs form beneath the 50% retracement level.",
+   "surprise": "Gold maintains its robust position despite broader macroeconomic pressures.",
+   "kind": "setup",
+   "ticker": "GC=F",
+   "scenario": "Hold above 3,600, re-accumulate, and test overhead resistance at 3,900-4,000.",
+   "conclusion": "Expect continued upside strength as long as support at 3,600 holds.",
+   "reasoning": "Holding above support -> re-accumulation -> testing overhead resistance at $3,900-$4,000.",
+   "question": "Can gold break past $4,000 resistance given current macroeconomic conditions?",
+   "levels": [
+    {
+     "value": 3600.0,
+     "label": "support"
+    },
+    {
+     "value": 3900.0,
+     "label": "resistance"
+    },
+    {
+     "value": 4000.0,
+     "label": "resistance"
+    }
+   ]
+  },
+  {
+   "timestamp": "06:36",
+   "topic": "Crude Oil and US Dollar Trends",
+   "claim": "Crude oil and the US Dollar are showing signs of weakness and potential trend changes that benefit other asset classes.",
+   "details": "Crude oil is tracking weekly closes beneath $80 per barrel, which eases inflation concerns. Meanwhile, the US Dollar is showing initial signs of a daily change in trend beneath 104.5, which could provide relief tailwinds for other markets.",
+   "surprise": "Oil breaking down below $80 helps alleviate major inflationary headwinds.",
+   "kind": "reasoning",
+   "ticker": "CL=F",
+   "scenario": "Oil closes below 80 leading to further downside; US Dollar shows downtrend confirmation below 104.5.",
+   "conclusion": "Continued weakness in oil and the dollar will likely remove key headwinds for global markets.",
+   "reasoning": "Oil and Dollar weakness -> reduced inflation headwinds -> tailwinds for broader markets.",
+   "correlation": "Lower oil prices and a weaker US dollar reduce inflationary pressures, providing breathing room for stocks and crypto.",
+   "question": "Will sustained weakness in oil and the dollar provide enough momentum to push risk assets higher?",
+   "levels": [
+    {
+     "value": 80.0,
+     "label": "resistance"
+    },
+    {
+     "value": 104.5,
+     "label": "resistance"
+    }
+   ]
+  }
+ ],
+ "tickers": [
+  "BTC-USD",
+  "ES=F",
+  "NQ=F",
+  "GC=F",
+  "CL=F",
+  "DX=F",
+  "NVDA"
+ ],
+ "predictions": [
+  "Bitcoin may consolidate or form a double bottom around $40,000 before establishing a confirmed trend reversal.",
+  "S&P 500 will likely trade choppy within its current range until breaking 7,400 or 7,100.",
+  "Gold is expected to re-accumulate and test $3,900-$4,000 resistance while holding above $3,600."
+ ],
+ "catalysts": [
+  "FOMC meetings",
+  "CPI data releases"
+ ],
+ "rumors": [],
+ "curiosities": [],
+ "promo": false,
+ "language": "en",
+ "video_id": "KjDaOojZWjg",
+ "title": "Bitcoin and Stocks Are Sending Very Different Signals",
+ "author": "Michael Pizzino",
+ "url": "https://www.youtube.com/watch?v=KjDaOojZWjg",
+ "published": "2026-12-08T02:23:31+00:00",
+ "duration_min": 10,
+ "partial": false,
+ "analysed_at": "2026-12-08T08:37:19.412605+00:00",
+ "model": "gemini-3.5-flash-lite"
+}

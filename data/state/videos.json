@@ -907,5 +907,32 @@
   "first_seen": "2026-12-07T23:37:00.948503+00:00",
   "tries": 1,
   "done_at": "2026-12-07T23:37:15.846971+00:00"
+ },
+ "P0Rv65QwVGk": {
+  "status": "done",
+  "attempts": 0,
+  "channel": "Financial Education 2",
+  "title": "They are Panic Selling at any price!",
+  "done_at": "2026-12-08T08:40:04.965164+00:00",
+  "duplicate": true,
+  "tries": 1
+ },
+ "KjDaOojZWjg": {
+  "status": "done",
+  "attempts": 0,
+  "channel": "Michael Pizzino",
+  "title": "Bitcoin and Stocks Are Sending Very Different Signals",
+  "first_seen": "2026-12-08T08:36:57.910023+00:00",
+  "tries": 1,
+  "done_at": "2026-12-08T08:37:19.413118+00:00"
+ },
+ "-jNl_AAK02k": {
+  "status": "done",
+  "attempts": 0,
+  "channel": "Jason Pizzino",
+  "title": "Don't Buy Gold and Silver Until You See This Shocking Truth",
+  "first_seen": "2026-12-08T08:37:19.414253+00:00",
+  "tries": 1,
+  "done_at": "2026-12-08T08:38:26.865811+00:00"
  }
 }
