@@ -51,14 +51,19 @@ La versione precedente non ha mai consegnato un video. I motivi, e cosa è cambi
 
 Le riserve entrano in gioco solo se tutti i modelli Gemini sono occupati. Basta aggiungere il segreto: nessun'altra modifica.
 
+## Piu' canali
+
+Un repository, tanti canali. Ogni canale ha la sua cartella `channels/<nome>/channel.yaml` (nome, tema, fonti, lingue, stile, orari, Telegram, YouTube) e i suoi dati in `data/<nome>/`. Il codice e' comune.
+**Nuovo canale**: copia `channels/_template/` in `channels/<nome>/`, compila `channel.yaml`, aggiungi i segreti indicati (vedi PUBBLICAZIONE.md) e metti `enabled: true`. Niente da cambiare nei workflow: ogni scatto guarda tutti i canali e lancia un job per quello che ha lavoro. Per i comandi a mano usa `MP_CHANNEL=<nome>` o il campo *canale* dei workflow.
+
 ## Impostazioni
 
-Tutto in `config.yaml`: canali, feed di notizie, lunghezza dei video, numero di short, voci, colori e nome del canale.
+Comuni a tutti in `config.yaml` (AI, voci, quote, video). Per canale in `channels/<nome>/channel.yaml` (sovrascrive il comune): fonti, feed di notizie, lingue, orari, colori, nome.
 Gli orari sono nella sezione `schedule`, nel tuo fuso.
 
 ## Pubblicazione automatica
 
-Instagram (Reel e caroselli) e YouTube (video lungo e Shorts) vengono pubblicati da soli, un account per lingua, appena aggiungi le chiavi. YouTube resta spento finché Google non approva il progetto. Tutti i passaggi sono in [PUBBLICAZIONE.md](PUBBLICAZIONE.md).
+Instagram (Reel e caroselli) e YouTube (solo Shorts, con coda) vengono pubblicati da soli, un account per lingua, appena aggiungi le chiavi. YouTube resta spento finché Google non approva il progetto. Tutti i passaggi sono in [PUBBLICAZIONE.md](PUBBLICAZIONE.md).
 
 ## Account X
 
@@ -74,7 +79,9 @@ Per ora spenti: X non offre più un accesso gratuito per leggere i post. L'elenc
 ## Struttura
 
 ```
-config.yaml          impostazioni
+config.yaml          impostazioni comuni
+channels/<nome>/channel.yaml   impostazioni di un canale
+mp/ytqueue.py        coda e caricamento Shorts su YouTube
 mp/collect.py        raccolta ogni 4 ore (coda, tentativi, riassunto su Telegram)
 mp/youtube.py        video nuovi dei canali (pagine + RSS)
 mp/watch.py          da video a nota: contenuto, tono, previsioni, rumor

@@ -59,7 +59,7 @@ def one_video(note, st, offline):
                 mp4.with_suffix(".txt").write_text(cap, encoding="utf-8")
                 telegram.video(mp4, f"📱 Short · {origin} · {len(s['beats'])} punti\n\n{cap}", 1080, 1920, secs)
                 sent.append(f"{lang}:h")
-                publish.short(f"{day}_social", lang, f"{vid}-h", s, mp4)
+                publish.short(f"{day}_social", lang, f"{vid}-h", s, mp4, published=note.get("published"))
             except Exception as e:
                 problems.append(f"short {lang}: {str(e)[:90]}")
                 log(f"    short {lang} saltato: {str(e)[:160]}")
@@ -72,7 +72,7 @@ def one_video(note, st, offline):
                 mp4.with_suffix(".txt").write_text(cap, encoding="utf-8")
                 telegram.video(mp4, f"📱 Short {i}/{len(shorts)} · {origin}\n\n{cap}", 1080, 1920, secs)
                 sent.append(f"{lang}:s{i}")
-                publish.short(f"{day}_social", lang, f"{vid}-{i}", s, mp4)
+                publish.short(f"{day}_social", lang, f"{vid}-{i}", s, mp4, published=note.get("published"))
             except Exception as e:
                 problems.append(f"short {lang} {i}: {str(e)[:90]}")
                 log(f"    short {lang} {i} saltato: {str(e)[:160]}")
@@ -96,6 +96,9 @@ def one_video(note, st, offline):
                 mp4.with_suffix(".txt").write_text(cap, encoding="utf-8")
                 telegram.video(mp4, f"🎞 Video del carosello · {origin}\n\n{cap}", 1080, 1920, secs)
                 sent.append(f"{lang}:cv")
+                if CFG.get("youtube", {}).get("upload_carousel_video", False):     # decided per channel
+                    publish.short(f"{day}_social", lang, f"{vid}-cv", {"title": car["topic"], "caption": car["caption"],
+                                  "hashtags": car["hashtags"]}, mp4, published=note.get("published"))
             except Exception as e:
                 problems.append(f"video carosello {lang}: {str(e)[:90]}")
                 log(f"    video carosello {lang} saltato: {str(e)[:160]}")

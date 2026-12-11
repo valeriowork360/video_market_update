@@ -18,10 +18,11 @@ from pathlib import Path
 import requests
 from PIL import Image
 
-from .core import CFG, STATE, log, now, parse_iso, read_json, secret, write_json
+from .core import CFG, STATE, log, now, parse_iso, read_json, secret, slug, write_json
 
 P = CFG.get("publish", {})
 IG, YT = P.get("instagram", {}), P.get("youtube", {})
+YTC = CFG.get("youtube", {})       # this channel's YouTube destinations (names of secrets, never values)
 LEDGER = STATE / "published.json"
 _errors = {}
 
@@ -234,24 +235,45 @@ def ig_reel(lang, mp4, caption, tag):
 
 
 # ================================================================ YouTube
+class YTLimit(Exception):
+    """YouTube said "not today": a quota or upload limit. Not a bug: the item waits in the queue."""
+    def __init__(self, reason, text=""):
+        super().__init__(f"{reason} {text}"[:200])
+        self.reason = reason
+
+
+def slug_ref(x):
+    return slug(x, 80)
+
+
+def secret_name(what, lang=None):
+    """Name of the GitHub secret this channel uses (set in channels/<name>/channel.yaml)."""
+    if what == "client_id":
+        return YTC.get("client_id_secret", "YT_CLIENT_ID")
+    if what == "client_secret":
+        return YTC.get("client_secret_secret", "YT_CLIENT_SECRET")
+    return (YTC.get("targets", {}).get(lang, {}) or {}).get("refresh_token_secret", "")
+
+
 def yt_ready(lang):
-    return all(secret(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", f"YT_REFRESH_TOKEN_{lang.upper()}"))
+    rt = secret_name("refresh", lang)
+    return bool(rt and secret(secret_name("client_id")) and secret(secret_name("client_secret")) and secret(rt))
 
 
 def yt_mode():
-    m = str(YT.get("mode", "off")).lower()
+    m = str(YTC.get("mode") or YT.get("mode", "off")).lower()
     return m if m in ("off", "private", "public") else "off"
 
 
 def _yt_access(lang):
     r = _http("POST", "https://oauth2.googleapis.com/token", timeout=60, data={
-        "grant_type": "refresh_token", "client_id": secret("YT_CLIENT_ID"),
-        "client_secret": secret("YT_CLIENT_SECRET"),
-        "refresh_token": secret(f"YT_REFRESH_TOKEN_{lang.upper()}")})
+        "grant_type": "refresh_token", "client_id": secret(secret_name("client_id")),
+        "client_secret": secret(secret_name("client_secret")),
+        "refresh_token": secret(secret_name("refresh", lang))})
     j = r.json()
     if "access_token" not in j:
         raise RuntimeError(f"YouTube: accesso rifiutato ({j.get('error_description') or j.get('error')}). "
-                           f"Rigenera YT_REFRESH_TOKEN_{lang.upper()}.")
+                           f"Rigenera il segreto {secret_name('refresh', lang)}.")
     return j["access_token"]
 
 
@@ -263,6 +285,17 @@ def yt_whoami(lang):
     if not items:
         raise RuntimeError(f"YouTube: nessun canale collegato a questo accesso ({r.text[:120]})")
     return items[0]["snippet"]["title"]
+
+
+def _yt_error(r, what):
+    try:
+        errs = r.json().get("error", {}).get("errors", [])
+        reason = (errs[0].get("reason") if errs else "") or ""
+    except Exception:
+        reason = ""
+    if reason in ("quotaExceeded", "uploadLimitExceeded", "dailyLimitExceeded", "userRateLimitExceeded"):
+        return YTLimit("quotaExceeded" if reason in ("quotaExceeded", "dailyLimitExceeded") else reason, r.text[:80])
+    return RuntimeError(f"{what}: {r.status_code} {r.text[:200]}")
 
 
 def yt_upload(lang, mp4, title, description, tags, short=False, thumb=None):
@@ -288,11 +321,11 @@ def yt_upload(lang, mp4, title, description, tags, short=False, thumb=None):
               headers={**auth, "X-Upload-Content-Type": "video/mp4",
                        "X-Upload-Content-Length": str(mp4.stat().st_size)})
     if r.status_code != 200 or "Location" not in r.headers:
-        raise RuntimeError(f"YouTube non ha accettato il video: {r.text[:200]}")
+        raise _yt_error(r, "YouTube non ha accettato il video")
     with open(mp4, "rb") as f:
         up = _http("PUT", r.headers["Location"], data=f, headers={**auth, "Content-Type": "video/mp4"}, timeout=1800)
     if up.status_code not in (200, 201):
-        raise RuntimeError(f"YouTube: caricamento interrotto ({up.status_code}: {up.text[:160]})")
+        raise _yt_error(up, "YouTube: caricamento interrotto")
     vid = up.json()["id"]
     if thumb:
         try:
@@ -306,12 +339,11 @@ def yt_upload(lang, mp4, title, description, tags, short=False, thumb=None):
 
 # ================================================================ what goes where
 def long_video(key, lang, script, mp4, thumb):
-    if yt_ready(lang) and yt_mode() != "off":
-        _attempt(key + "_" + lang, lang, "yt:long", "YouTube, video lungo",
-                 lambda: yt_upload(lang, mp4, script["title"], script["description"], script["tags"], thumb=thumb))
+    """Long videos go to Telegram only: on YouTube we publish Shorts, nothing else."""
+    return None
 
 
-def short(key, lang, i, s, mp4):
+def short(key, lang, i, s, mp4, published=None):
     k = key + "_" + lang
     text = f"{s['caption']}\n\n{' '.join(s['hashtags'])}"
     if ig_token(lang):
@@ -320,12 +352,10 @@ def short(key, lang, i, s, mp4):
                 raise Skip("raggiunto il numero di Reel al giorno (config.yaml)")
             return ig_reel(lang, mp4, f"{s['title']}\n\n{text}", f"{k}/reel{i}")
         _attempt(k, lang, f"ig:reel{i}", f"Instagram, Reel {i}", reel)
-    if yt_ready(lang) and yt_mode() != "off":
-        def yshort():
-            if _count(k, "yt:short") >= YT.get("shorts_per_day", 3):
-                raise Skip("raggiunto il numero di Shorts al giorno (config.yaml)")
-            return yt_upload(lang, mp4, s["title"], text, [h.lstrip("#") for h in s["hashtags"]], short=True)
-        _attempt(k, lang, f"yt:short{i}", f"YouTube, Short {i}", yshort)
+    if yt_ready(lang) and yt_mode() != "off":      # the queue decides when, within the daily limits
+        from . import ytqueue
+        ytqueue.enqueue(lang, mp4, s["title"], text, [h.lstrip("#") for h in s["hashtags"]],
+                        published=published, ref=f"{key}-{lang}-{i}")
 
 
 def carousel(key, lang, i, c, images):
@@ -356,7 +386,7 @@ def report(key, lang):
         if yt_mode() == "off":
             lines.append("YouTube: in attesa dell'approvazione di Google (spento)")
         else:
-            lines.append(f"YouTube: {n('yt:long')} video lungo, {n('yt:short')} Shorts ({yt_mode()})")
+            lines.append(f"YouTube: Shorts in coda o caricati ({yt_mode()}), vedi messaggio dedicato")
     bad = _errors.pop((key + "_" + lang, lang), []) + _errors.pop(("token", lang), [])
     if bad:
         lines += ["", "Non riusciti:"] + [f"- {b}" for b in bad[:6]]

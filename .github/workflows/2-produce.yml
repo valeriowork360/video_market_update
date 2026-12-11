@@ -4,6 +4,10 @@ name: 2 - Produzione (a mano)
 on:
   workflow_dispatch:
     inputs:
+      canale:
+        description: "Canale (nome della cartella in channels/)"
+        type: string
+        default: coin-ticker-360
       kind:
         description: "Cosa produrre"
         type: choice
@@ -51,27 +55,15 @@ jobs:
       - name: Copioni, voce, video, short e caroselli
         id: run
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          CURSOR_API_KEY: ${{ secrets.CURSOR_API_KEY }}
-          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
-          IG_TOKEN_IT: ${{ secrets.IG_TOKEN_IT }}
-          IG_TOKEN_EN: ${{ secrets.IG_TOKEN_EN }}
-          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
-          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          YT_REFRESH_TOKEN_IT: ${{ secrets.YT_REFRESH_TOKEN_IT }}
-          YT_REFRESH_TOKEN_EN: ${{ secrets.YT_REFRESH_TOKEN_EN }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ALL_SECRETS: ${{ toJSON(secrets) }}
+          MP_CHANNEL: ${{ inputs.canale }}
           MP_SILENT: ${{ inputs.silent && '1' || '' }}
           MP_PREVIEW: ${{ inputs.preview && '1' || '' }}
         run: python -m mp.produce ${{ steps.k.outputs.kind }} ${{ steps.k.outputs.force }}
       - name: Salva copioni e stato
         if: always()
         run: |
-          scripts/save.sh "dati: produzione ${{ steps.k.outputs.kind }} $(date -u +%F_%H%M)"
+          scripts/save.sh "dati ${{ inputs.canale }}: produzione ${{ steps.k.outputs.kind }} $(date -u +%F_%H%M)"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

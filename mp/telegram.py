@@ -7,13 +7,15 @@ from pathlib import Path
 
 import requests
 
-from .core import log, secret
+from .core import CFG, log, secret
 
 LIMIT = 49 * 1024 * 1024       # bots can upload up to ~50 MB
 
 
 def _api(method, files=None, **data):
-    tok, chat = secret("TELEGRAM_BOT_TOKEN"), secret("TELEGRAM_CHAT_ID")
+    tg = CFG.get("telegram", {})
+    tok = secret(tg.get("bot_secret", "TELEGRAM_BOT_TOKEN"))
+    chat = secret(tg.get("chat_secret", "TELEGRAM_CHAT_ID"))
     if os.environ.get("MP_SILENT") or not tok or not chat:
         log(f"  [telegram non inviato] {method}: {str(data.get('text') or data.get('caption') or '')[:90]}")
         return None

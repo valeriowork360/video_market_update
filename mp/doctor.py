@@ -146,7 +146,8 @@ def main():
     def yt(lang):
         def run():
             if not publish.yt_ready(lang):
-                return f"non configurato (YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN_{lang.upper()})"
+                return (f"non configurato (servono i segreti {publish.secret_name('client_id')}, "
+                        f"{publish.secret_name('client_secret')}, {publish.secret_name('refresh', lang) or 'un refresh token per ' + lang})")
             name = publish.yt_whoami(lang)
             mode = publish.yt_mode()
             note = {"off": "caricamento spento finche' Google non approva il progetto",

@@ -2,7 +2,7 @@
 
 Il codice è già pronto. Per accendere una piattaforma basta aggiungere le sue chiavi tra i segreti
 di GitHub: da quel momento il sistema pubblica da solo, senza altre modifiche.
-Un account per lingua: le chiavi finiscono con `_IT` o `_EN`.
+Un account per lingua e per canale: i nomi dei segreti si scelgono in `channels/<nome>/channel.yaml`.
 
 Dove si aggiungono i segreti: GitHub > repository > **Settings > Secrets and variables > Actions > New repository secret**.
 
@@ -11,7 +11,7 @@ Per verificare: **Actions > 0 - Controllo > Run workflow > cosa: pubblicazione**
 | Piattaforma | Stato | Cosa pubblica |
 |---|---|---|
 | Instagram | Funziona appena aggiungi il token | 3 Reel e 2 caroselli al giorno per account (i più forti; il resto arriva comunque su Telegram) |
-| YouTube | Pronto, ma serve prima l'approvazione di Google | Video lungo e 3 Shorts al giorno per canale |
+| YouTube | Pronto; per la visibilita' pubblica serve l'approvazione di Google | Solo Shorts, con coda e limite giornaliero per canale |
 | TikTok | Non automatizzabile gratis, vedi sotto | Gli short continuano ad arrivare su Telegram |
 
 I numeri al giorno si cambiano in `config.yaml`, sezione `publish`.
@@ -42,33 +42,38 @@ Per un account tuo non serve la revisione dell'app da parte di Meta. I nomi dei 
 
 ---
 
-## 2. YouTube (serve l'approvazione di Google)
+## 2. YouTube (solo Shorts, via API ufficiale)
 
-Google tiene **privato per sempre** ogni video caricato via API da un progetto che non ha superato il suo controllo ("audit"). Per questo il caricamento è spento (`mode: "off"` in `config.yaml`) finché l'audit non passa: un video caricato prima non si potrebbe più rendere pubblico, nemmeno a mano.
+Su YouTube vanno **solo gli short**. I video lunghi arrivano su Telegram e li carichi tu.
 
-**Canali**
-1. Con un solo account Google crea due canali YouTube (italiano e inglese).
+### Cos'e' l'"audit" di Google
+Un progetto Google che usa l'API YouTube per caricare video e' "non verificato" finche' Google non lo controlla (modulo *YouTube API Services - Audit and Quota Extension Form*). Un progetto non verificato carica **solo video privati, per sempre**: non si possono piu' rendere pubblici. Per questo `mode` in `config.yaml` e' `off`: nessun upload finche' non sei pronto.
+- `off` = non carica nulla. `private` = prove. `public` = dopo l'approvazione.
+- Il limite di upload e' **per progetto Google**, non per canale: controllalo in Cloud Console > API e servizi > YouTube Data API v3 > Quote. Con piu' canali nello stesso progetto il limite e' condiviso (se serve, un progetto per gruppo di canali e `client_id_secret` diverso nel `channel.yaml`).
 
-**Progetto Google**
-1. Vai su console.cloud.google.com e crea un progetto.
-2. **API e servizi > Libreria**: attiva **YouTube Data API v3**.
-3. **Schermata di consenso OAuth**: tipo *Esterno*, poi porta lo stato di pubblicazione su **In produzione** (in stato "Test" l'accesso scade ogni 7 giorni).
-4. **Credenziali > Crea credenziali > ID client OAuth**, tipo *Applicazione web*, con URI di reindirizzamento `https://developers.google.com/oauthplayground`. Copia ID client e segreto client.
+### Passo per passo (una volta sola)
+1. Con l'account Google che gestisce i canali apri console.cloud.google.com > **Nuovo progetto** (nome: "video-auto").
+2. **API e servizi > Libreria** > cerca **YouTube Data API v3** > **Abilita**.
+3. **Schermata di consenso OAuth**: tipo *Esterno*, nome app a scelta, la tua email; ambito `youtube.upload` e `youtube.readonly`. Poi **Pubblica l'app** (stato *In produzione*; in *Test* il token scade ogni 7 giorni).
+4. **Credenziali > Crea credenziali > ID client OAuth > Applicazione web**, URI di reindirizzamento `https://developers.google.com/oauthplayground`. Copia **ID client** e **Segreto client**.
+5. **Quote**: annota il limite giornaliero mostrato. Per alzarlo serve l'audit.
 
-**Accesso ai due canali**
-1. Apri developers.google.com/oauthplayground, clicca l'ingranaggio, spunta **Use your own OAuth credentials** e incolla ID client e segreto.
-2. Nel campo degli ambiti scrivi: `https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly`
-3. **Authorize APIs**, scegli il canale italiano, poi **Exchange authorization code for tokens**. Copia il *Refresh token*.
-4. Ripeti il punto 3 scegliendo il canale inglese.
+### Un token per ogni canale YouTube
+Per ogni canale di destinazione (es. canale italiano, canale inglese, ogni nuovo canale):
+1. developers.google.com/oauthplayground > ingranaggio > **Use your own OAuth credentials** > incolla ID e segreto client.
+2. Ambiti: `https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly`
+3. **Authorize APIs** > nella schermata di Google **scegli il canale giusto** (se e' un account brand compare nell'elenco) > **Exchange authorization code for tokens** > copia il **Refresh token**.
 
-**Segreti da aggiungere su GitHub**
-- `YT_CLIENT_ID`, `YT_CLIENT_SECRET`
-- `YT_REFRESH_TOKEN_IT`, `YT_REFRESH_TOKEN_EN`
+### Segreti su GitHub (Settings > Secrets and variables > Actions)
+Mai scriverli in chat o nei file: solo qui.
+- Comuni: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`
+- Un refresh token per canale, col nome che scrivi in `channels/<nome>/channel.yaml` > `youtube.targets.<lingua>.refresh_token_secret` (es. `YT_RT_NOME_CANALE_IT`). Coin Ticker 360 usa `YT_REFRESH_TOKEN_IT` e `YT_REFRESH_TOKEN_EN`.
+- Telegram del canale: `telegram.chat_secret` (es. `TG_CHAT_NOME_CANALE`); il bot puo' essere lo stesso.
 
-**Richiesta di audit**
-Si chiede con il modulo *YouTube API Services - Audit and Quota Extension Form*. Quando hai creato il progetto dimmelo: ti preparo io le risposte del modulo. I tempi li decide Google e l'esito non è garantito.
+### Come funziona la coda
+Ogni short pronto entra in coda. A ogni giro (15 min) escono quelli permessi dal limite giornaliero del canale (`max_uploads_per_day`, predefinito 3), **i piu' recenti per primi**. Il resto resta in coda; dopo 48 ore (`queue_max_age_hours`) viene scartato. Se YouTube risponde che la quota o il limite sono finiti, la coda si ferma e riprova dopo il reset. Stato: `data/<canale>/state/yt_queue.json`; i file stanno sul branch `upload-queue-<canale>`.
 
-Quando Google approva, in `config.yaml` cambia `mode: "off"` in `mode: "public"`. Fino ad allora il video lungo e gli Shorts li pubblichi a mano dai file che arrivano su Telegram.
+Verifica: **Actions > 0 - Controllo > canale: nome > cosa: pubblicazione**.
 
 ---
 

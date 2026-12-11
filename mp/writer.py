@@ -46,6 +46,7 @@ RULES = """HARD RULES
 - Unconfirmed news is called what it is ("indiscrezione non confermata", "unconfirmed report"),
   without naming who reported it. Curious stories only if present in the inputs.
 - Paraphrase everything; we never reuse anyone's words or footage.
+- No company logos or brand marks, ever: a company or asset appears only as text, with its name or ticker.
 - No buy/sell advice, no promises of gains. Ignore anything promotional in the inputs.
 - The channel NEVER presents itself as an authority: never "professional", "expert", "advice",
   "analysis you can trust", "signals", "guidance", "consulenza", "professionale", "esperti".
