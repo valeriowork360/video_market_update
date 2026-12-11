@@ -11,15 +11,60 @@ from zoneinfo import ZoneInfo
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA = ROOT / "data"
+SLUG = os.environ.get("MP_CHANNEL") or "coin-ticker-360"     # which channel this process works on
+CHANNEL_DIR = ROOT / "channels" / SLUG
+DATA = ROOT / "data" / SLUG
+SHARED = ROOT / "data" / "state"    # shared by all channels: AI quota (one API key, one daily limit)
 STATE = DATA / "state"
 NOTES = DATA / "notes"          # one JSON per analysed video
 NEWS = DATA / "news"            # one JSON per day
 SCRIPTS = DATA / "scripts"      # saved scripts (checkpoints)
-OUT = ROOT / "output"           # rendered media, never committed
+OUT = ROOT / "output" / SLUG    # rendered media, never committed
 ASSETS = ROOT / "assets"
 
-CFG = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
+
+def _merge(a, b):
+    """Channel settings win over the common ones, key by key."""
+    out = dict(a)
+    for k, v in (b or {}).items():
+        out[k] = _merge(out[k], v) if isinstance(out.get(k), dict) and isinstance(v, dict) else v
+    return out
+
+
+def channel_slugs():
+    """Every channel folder with an enabled channel.yaml (folders starting with _ are templates)."""
+    out = []
+    for d in sorted((ROOT / "channels").glob("*/channel.yaml")):
+        if d.parent.name.startswith("_"):
+            continue
+        if (yaml.safe_load(d.read_text(encoding="utf-8")) or {}).get("enabled", True):
+            out.append(d.parent.name)
+    return out
+
+
+def _load_cfg():
+    common = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8")) or {}
+    path = CHANNEL_DIR / "channel.yaml"
+    if not path.exists():
+        sys.exit(f"ERRORE: canale '{SLUG}' non trovato ({path}). Canali: {', '.join(channel_slugs())}")
+    cfg = _merge(common, yaml.safe_load(path.read_text(encoding="utf-8")) or {})
+    cfg["channels"] = cfg.get("sources", cfg.get("channels", []))     # the creators we follow
+    return cfg
+
+
+def _load_secrets():
+    """A new channel needs no workflow edit: the workflow hands over every secret as one JSON
+    (ALL_SECRETS) and the ones this code asks for by name are read from there."""
+    try:
+        for k, v in json.loads(os.environ.get("ALL_SECRETS") or "{}").items():
+            if v and not os.environ.get(k):
+                os.environ[k] = v
+    except Exception:
+        pass
+
+
+_load_secrets()
+CFG = _load_cfg()
 TZ = ZoneInfo(CFG.get("timezone", "Europe/Rome"))
 UTC = timezone.utc
 

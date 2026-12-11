@@ -47,13 +47,13 @@ def complete(produced, key, langs):
     return all(rec.get(l, {}).get("long") and rec.get(l, {}).get("social") for l in langs)
 
 
-def decide(now_utc, cfg_text, clock, produced):
+def decide(now_utc, cfg_text, clock, produced, queue_len=0):
     tz = ZoneInfo(setting(cfg_text, "timezone", "Europe/Rome"))
     langs = [x.strip() for x in setting(cfg_text, "languages", "[it, en]").strip("[]").split(",")]
     every = float(setting(cfg_text, "collect_every_hours", "4"))
     late = float(setting(cfg_text, "late_hours", "9"))
     now = now_utc.astimezone(tz)
-    out = {"collect": False, "produce": "", "day": ""}
+    out = {"collect": False, "produce": "", "day": "", "upload": queue_len > 0}
     retry_ok = age_minutes(clock.get("last_produce_try", ""), now_utc) >= 40
 
     def window(day, at, key=""):
@@ -90,13 +90,43 @@ def decide(now_utc, cfg_text, clock, produced):
     since_try = age_minutes(clock.get("last_collect_try", ""), now_utc)
     if since_try >= 40 and (since_ok >= every * 60 - 10 or (out["produce"] == "daily" and since_ok >= 90)):
         out["collect"] = True
-    out["work"] = bool(out["collect"] or out["produce"])
+    out["work"] = bool(out["collect"] or out["produce"] or out["upload"])
     return out
 
 
+def channel_slugs():
+    out = []
+    for f in sorted((ROOT / "channels").glob("*/channel.yaml")):
+        if f.parent.name.startswith("_"):
+            continue
+        if setting(f.read_text(encoding="utf-8"), "enabled", "true").lower() != "false":
+            out.append(f.parent.name)
+    return out
+
+
+def for_channel(slug, now_utc):
+    text = (ROOT / "channels" / slug / "channel.yaml").read_text(encoding="utf-8") + "\n" + \
+        (ROOT / "config.yaml").read_text(encoding="utf-8")
+    base = ROOT / "data" / slug / "state"
+    q = load(base / "yt_queue.json", {})
+    tz = ZoneInfo(setting(text, "timezone", "Europe/Rome"))
+    day = now_utc.astimezone(tz).strftime("%Y-%m-%d")
+    cap = int(setting(text, "max_uploads_per_day", setting(text, "shorts_per_day", "3")))
+    waiting = 0
+    for lang in {i.get("lang") for i in q.get("items", [])}:
+        until = q.get("blocked", {}).get(lang, "")
+        blocked = bool(until) and age_minutes(until, now_utc) < 0          # a block still in the future
+        if not blocked and q.get("uploaded", {}).get(f"{day}:{lang}", 0) < cap:
+            waiting += 1
+    d = decide(now_utc, text, load(base / "clock.json", {}), load(base / "produced.json", {}), waiting)
+    d["slug"] = slug
+    return d
+
+
 if __name__ == "__main__":
-    d = decide(datetime.now(timezone.utc), (ROOT / "config.yaml").read_text(encoding="utf-8"),
-               load(ROOT / "data/state/clock.json", {}), load(ROOT / "data/state/produced.json", {}))
-    for k, v in d.items():
-        print(f"{k}={str(v).lower() if isinstance(v, bool) else v}")
-    print(f"decisione: {d}", file=sys.stderr)
+    # one line of JSON for the workflow matrix: the channels that have something to do right now
+    now_utc = datetime.now(timezone.utc)
+    todo = [d for d in (for_channel(s, now_utc) for s in channel_slugs()) if d["work"]]
+    print("matrix=" + json.dumps({"include": todo}))
+    print("any=" + ("true" if todo else "false"))
+    print(f"decisione: {todo}", file=sys.stderr)

@@ -1,0 +1,191 @@
+# ============================================================
+#  CANALE: Coin Ticker 360
+#  Tutto cio' che e' specifico del canale sta qui. Le impostazioni
+#  comuni (AI, voci, quote, video) sono in /config.yaml: quello che
+#  scrivi qui sopra le sovrascrive.
+#  Per un nuovo canale: copia channels/_template/ in channels/<nome>/.
+# ============================================================
+slug: coin-ticker-360
+enabled: true
+theme: >
+  Stock-market, crypto and macro news for retail investors (US, Europe, Italy).
+  Faceless channel, plain affirmative voice, never financial advice.
+# Regole visive valide per tutti i canali
+visual_rules:
+  - no company logos anywhere: show only the name or the ticker as text
+
+# Dove arriva tutto: SOLO i NOMI dei segreti GitHub, mai i valori.
+telegram:
+  bot_secret: TELEGRAM_BOT_TOKEN
+  chat_secret: TELEGRAM_CHAT_ID
+youtube:
+  client_id_secret: YT_CLIENT_ID
+  client_secret_secret: YT_CLIENT_SECRET
+  targets:                      # un canale YouTube di destinazione per lingua
+    it: {refresh_token_secret: YT_REFRESH_TOKEN_IT}
+    en: {refresh_token_secret: YT_REFRESH_TOKEN_EN}
+
+# ============================================================
+#  MARKET PULSE - tutte le impostazioni sono in questo file.
+#  Non serve toccare il codice.
+# ============================================================
+
+brand:
+  name: Coin Ticker 360         # nome del canale, appare in video e caroselli
+  handle: ""                    # es. "@marketpulse" (appare nell'ultima slide), facoltativo
+  background: "#0B0F14"
+  panel: "#131A23"
+  text: "#F2F5F8"
+  muted: "#8B98A8"
+  accent: "#00D1A0"
+  bullish: "#00D1A0"
+  bearish: "#FF4D5E"
+  neutral: "#F5B83D"
+
+timezone: Asia/Bangkok          # il "giorno" e le date seguono questo fuso
+languages: [it, en]
+
+# ------------------------------------------------------------
+#  Orari (nel fuso qui sopra). GitHub non e' puntuale: il sistema
+#  controlla ogni 15 minuti cosa c'e' da fare e parte appena puo'
+#  dopo l'orario indicato. Se GitHub ritarda molto, produce comunque
+#  entro "late_hours" ore, senza rubare il posto al giorno dopo.
+# ------------------------------------------------------------
+schedule:
+  collect_every_hours: 3
+  daily_time: "11:30"            # = 04:30 UTC
+  weekly_day: saturday
+  weekly_time: "14:00"           # = 07:00 UTC
+  late_hours: 9
+
+# ------------------------------------------------------------
+#  Canali YouTube seguiti. "id" e' l'identificativo del canale
+#  (inizia con UC). Per aggiungerne uno basta nome + url:
+#  l'id viene trovato da solo al primo giro.
+#  "hint" e' un suggerimento per l'analisi (facoltativo).
+# ------------------------------------------------------------
+# "color" = colore degli short nati dai video di quel canale (cosi' riconosci l'origine a colpo d'occhio).
+# "group" = canali dello stesso autore, trattati come uno solo (stesso colore, stessa origine).
+# "style" = come si raccontano i suoi video:
+#    levels    = livelli chiave sul grafico e il pensiero dell'autore (predefinito)
+#    reasoning = niente livelli: i ragionamenti che fanno pensare chi guarda, i salti nel passato
+#                per spiegare il presente e le correlazioni. Nessun FOMO.
+# "shorts_mode" / "shorts_per_video" = come il valore generale piu' sotto, ma solo per quel canale.
+sources:
+  - name: Jason Pizzino
+    color: "#FF6B35"
+    id: UCIb34uXDsfTq4PJKW0eztkA
+    url: https://www.youtube.com/@JasonPizzinoOfficial
+    style: reasoning
+    shorts_mode: single           # ogni short racconta un ragionamento intero, non solo l'apertura
+    shorts_per_video: 3
+  - name: Michael Pizzino
+    color: "#FFC233"
+    id: UCz2wzs4KacqHth7R_N5grgA
+    url: https://www.youtube.com/@MichaelPizzino
+    style: levels
+  - name: Marco Casario
+    color: "#2EC4FF"
+    id: UCZp2KqGRkO1goEAaxX5Huyg
+    url: https://www.youtube.com/@MarcoCasario
+    hint: Italian creator. Some videos concern only Italy (Italian taxes, pensions, BTP, Italian politics) - mark those as scope "italy".
+  - name: Marco Casario EXTRA
+    color: "#8B6CFF"
+    id: UCngfIs8G9JHVTeyXPEyb_tQ
+    url: https://www.youtube.com/@MarcoCasarioEXTRA
+    hint: Italian creator. Some videos concern only Italy - mark those as scope "italy".
+  - name: Financial Education
+    color: "#00D68F"
+    group: Jeremy Lefebvre
+    id: UCCmJVw9xQfYuuAAwZGedKRg
+    url: https://www.youtube.com/@FinancialEducation
+    hint: Jeremy Lefebvre. Titles are hype-heavy; report the actual stock thesis and numbers, ignore the hype.
+  - name: Jeremy Lefebvre Clips
+    color: "#00D68F"
+    group: Jeremy Lefebvre
+    id: UC_xMKlHYdRNXLX9XzuOLjsg
+    url: https://www.youtube.com/@jeremylefebvre-clips
+    hint: Short clips of Jeremy Lefebvre. Titles are hype-heavy; report only the substance.
+  - name: Jeremy Lefebvre Makes Money
+    color: "#00D68F"
+    group: Jeremy Lefebvre
+    url: https://www.youtube.com/@jeremylefebvremakesmoney7934
+    hint: Jeremy Lefebvre. Titles are hype-heavy; report the actual thesis and numbers, ignore the hype.
+  - name: Financial Education 2
+    color: "#00D68F"
+    group: Jeremy Lefebvre
+    url: https://www.youtube.com/@FinancialEducation2
+    hint: Jeremy Lefebvre. Titles are hype-heavy; report the actual thesis and numbers, ignore the hype.
+  - name: MindTheChart
+    color: "#FF3D81"
+    id: UChkzwqfPPTPnuSef26idqcg
+    url: https://www.youtube.com/@MindTheChart
+  - name: 0xTalks
+    color: "#00E5D4"
+    id: UCzqvRwYvABKPwhw8hgH5ugA
+    url: https://www.youtube.com/@0xTalks
+
+# ------------------------------------------------------------
+#  Notizie (feed RSS gratuiti). scope "italy" = solo edizione italiana.
+# ------------------------------------------------------------
+news:
+  max_age_hours: 30
+  feeds:
+    - {name: MarketWatch, url: "https://feeds.content.dowjones.io/public/rss/mw_topstories"}
+    - {name: CNBC, url: "https://www.cnbc.com/id/100003114/device/rss/rss.html"}
+    - {name: CNBC Finance, url: "https://www.cnbc.com/id/10000664/device/rss/rss.html"}
+    - {name: CNBC Economy, url: "https://www.cnbc.com/id/20910258/device/rss/rss.html"}
+    - {name: Yahoo Finance, url: "https://feeds.finance.yahoo.com/rss/2.0/headline?s=%5EGSPC&region=US&lang=en-US"}
+    - {name: Investing.com, url: "https://www.investing.com/rss/news_25.rss"}
+    - {name: CoinDesk, url: "https://www.coindesk.com/arc/outboundfeeds/rss/"}
+    - {name: ANSA Economia, url: "https://www.ansa.it/sito/notizie/economia/economia_rss.xml", scope: italy}
+    - {name: Il Sole 24 Ore, url: "https://www.ilsole24ore.com/rss/finanza.xml", scope: italy}
+  # Calendario economico della settimana (eventi che possono muovere il mercato)
+  calendar_url: "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+  calendar_currencies: [USD, EUR]
+
+# Prezzi verificati da Yahoo Finance: l'AI puo' citare solo questi numeri.
+market:
+  - {symbol: "^GSPC", name: S&P 500}
+  - {symbol: "^IXIC", name: Nasdaq Composite}
+  - {symbol: "^DJI", name: Dow Jones}
+  - {symbol: "FTSEMIB.MI", name: FTSE MIB}
+  - {symbol: "^STOXX50E", name: Euro Stoxx 50}
+  - {symbol: "^VIX", name: VIX}
+  - {symbol: "^TNX", name: US 10Y yield}
+  - {symbol: "EURUSD=X", name: EUR/USD}
+  - {symbol: "GC=F", name: Gold}
+  - {symbol: "CL=F", name: Crude oil WTI}
+  - {symbol: "BTC-USD", name: Bitcoin}
+  - {symbol: "ETH-USD", name: Ethereum}
+
+# ------------------------------------------------------------
+#  Autori: le loro analisi alimentano i video, ma la voce non li nomina mai
+#  e non dice mai "secondo gli analisti": parla in prima persona, con frasi affermative.
+#  never_say = nomi che non devono comparire in narrazione, short e caroselli.
+#  on_screen = piccola riga "Fonti" in basso nei video (true/false).
+#  Il credito agli autori resta nella descrizione di YouTube.
+# ------------------------------------------------------------
+credits:
+  on_screen: false
+  never_say: [Pizzino, Casario, Financial Education, Lefebvre, MindTheChart, Mind The Chart, 0xTalks, 0x Talks]
+
+shorts_mode: hooks              # hooks = UN solo short per video con l'apertura di ogni punto; single = uno short per punto
+
+daily:
+  minutes: 6                    # durata indicativa del video lungo
+  shorts_per_video: 15          # tetto di sicurezza: uno short per ogni parte saliente del video, mai riempitivi
+  max_shorts_total: 40          # tetto di short al giorno per lingua
+  shorts_min: 3
+  shorts_max: 7
+  max_carousels: 6
+weekly:
+  minutes: 10
+
+# ------------------------------------------------------------
+#  Account X: per ora spenti (X non ha un accesso gratuito).
+#  L'elenco resta qui pronto per quando lo attiveremo.
+# ------------------------------------------------------------
+x:
+  enabled: false
+  accounts: [holysmokas, amitisinvesting, intheassembly, nolimitgains, willywoo, jasonpizzino]

@@ -221,7 +221,9 @@ def test_schedule():
     spec = importlib.util.spec_from_file_location("due", Path(__file__).parent.parent / "scripts" / "due.py")
     due = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(due)
-    cfg = (Path(__file__).parent.parent / "config.yaml").read_text(encoding="utf-8")   # Bangkok, 17:30, 9h
+    root = Path(__file__).parent.parent
+    cfg = (root / "channels/coin-ticker-360/channel.yaml").read_text(encoding="utf-8") + "\n" + \
+        (root / "config.yaml").read_text(encoding="utf-8")   # Bangkok, 11:30, 9h
 
     def at(y, m, d, hh, mm):          # local Bangkok time -> UTC
         return datetime(y, m, d, hh, mm, tzinfo=due.ZoneInfo("Asia/Bangkok")).astimezone(timezone.utc)
@@ -323,12 +325,68 @@ def test_publish():
     assert key + "_en" not in publish._ledger()
     publish.YT["mode"] = "public"                            # after Google's approval
     publish.long_video(key, "it", {"title": "L", "description": "D", "tags": ["x"]}, mp4, None)
-    assert publish._ledger()[key + "_it"]["yt:long"] == "ytid"
+    assert "yt:long" not in publish._ledger()[key + "_it"]   # long videos never go to YouTube
     publish.YT["mode"] = "off"
     rep = publish.report(key, "it")
     assert "3 Reel, 2 caroselli" in rep and "ig-token" not in rep
     assert publish._safe("errore con ig-token-123456789 dentro") == "errore con *** dentro"
     print("publish ok")
+
+
+def test_ytqueue():
+    """Queue: newest first, daily cap per channel, expiry, stop on YouTube limits, never twice."""
+    from datetime import timedelta
+    from mp import publish, ytqueue
+    ytqueue.QUEUE = TMP / "yt_queue.json"
+    ytqueue.BLOCKS = TMP / "yt_blocks.json"
+    ytqueue._sync = lambda items: None
+    ytqueue._fetch = lambda: None
+    ytqueue._has = lambda blob: True
+    ytqueue._write_out = lambda item, dest: Path(dest).write_bytes(b"0")
+    publish._git = lambda *a, **k: "blob" + str(len(a))
+    publish.YT["mode"] = "public"
+    os.environ.update(YT_CLIENT_ID="id", YT_CLIENT_SECRET="secret-abcdefghijk", YT_REFRESH_TOKEN_IT="refresh-abcdefghijk")
+    os.environ.pop("MP_SILENT", None)
+    ytqueue.telegram.message = lambda *a, **k: None
+    sent = []
+
+    def up(lang, path, title, desc, tags, short=False, thumb=None):
+        assert short and lang == "it"
+        sent.append(title)
+        if len(sent) == 4 and ytqueue.FAIL:
+            raise publish.YTLimit("quotaExceeded")
+        return "vid" + str(len(sent))
+
+    ytqueue.FAIL = False
+    publish.yt_upload = up
+    base = ytqueue.now()
+    for n in range(6):                                         # video n is n hours old
+        ytqueue.enqueue("it", TMP / "v.mp4", f"short{n}", "d", ["t"],
+                        published=(base - timedelta(hours=n)).isoformat(), ref=f"r{n}")
+    assert ytqueue.enqueue("it", TMP / "v.mp4", "dup", "d", [], ref="r0") is False
+    ytqueue.drain()
+    assert sent == ["short0", "short1", "short2"], sent        # cap 3/day, newest first
+    ytqueue.drain()
+    assert len(sent) == 3                                      # same day: nothing more
+    q = ytqueue._q()
+    assert len(q["items"]) == 3
+    q["uploaded"] = {}                                         # next day, but YouTube refuses
+    ytqueue._save(q)
+    ytqueue.FAIL = True
+    ytqueue.drain()
+    assert sent[3:] == ["short3"]
+    assert ytqueue._blocked(ytqueue._q(), "it")                # blocked until the quota resets
+    ytqueue.drain()
+    assert len(sent) == 4                                      # blocked: does not even try
+    q = ytqueue._q()
+    q["items"][0]["published"] = (base - timedelta(hours=100)).isoformat()   # too old: expires
+    ytqueue._save(q)
+    (ytqueue.BLOCKS).unlink()
+    ytqueue.FAIL = False
+    ytqueue.drain()
+    assert all("short" in t for t in sent) and len(ytqueue._q()["items"]) <= 1
+    publish.YT["mode"] = "off"
+    print("ytqueue ok")
 
 
 def test_video_shorts():
@@ -435,4 +493,5 @@ if __name__ == "__main__":
     test_writer()
     test_video_shorts()
     test_publish()
+    test_ytqueue()
     print("TUTTO OK")

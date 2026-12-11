@@ -11,7 +11,7 @@ import time
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
-from .core import STATE, read_json, write_json
+from .core import SHARED as STATE, SLUG, read_json, write_json
 
 ROLE = os.environ.get("MP_ROLE", "local")
 _PT = ZoneInfo("America/Los_Angeles")
@@ -27,7 +27,7 @@ def _blank():
 
 
 def _mine():
-    d = read_json(STATE / f"quota_{ROLE}.json") or _blank()
+    d = read_json(STATE / f"quota_{ROLE}_{SLUG}.json") or _blank()
     return d if d.get("day") == _day() else _blank()
 
 
@@ -41,7 +41,7 @@ def _all():
 
 
 def _save(d):
-    write_json(STATE / f"quota_{ROLE}.json", d)
+    write_json(STATE / f"quota_{ROLE}_{SLUG}.json", d)
 
 
 def used(model):
